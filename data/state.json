@@ -1,7 +1,7 @@
 {
-  "round": 135,
+  "round": 136,
   "year": 2041,
-  "month": 3,
+  "month": 4,
   "activeFactionsCount": 442,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 135,
-    "date": "Maret 2041",
-    "monthNumber": 3,
+    "round": 136,
+    "date": "April 2041",
+    "monthNumber": 4,
     "yearNumber": 2041,
     "atkFaction": {
-      "id": 254,
-      "name": "Pesisir Barat",
-      "province": "Lampung",
-      "color": "#b74738",
-      "count": 2
+      "id": 273,
+      "name": "Halmahera Tengah",
+      "province": "Maluku Utara",
+      "color": "#549433",
+      "count": 1
     },
     "defFaction": {
-      "id": 473,
-      "name": "Ogan Komering Ulu Selatan",
-      "province": "Sumatera Selatan",
-      "color": "#3f3db3",
-      "count": 0
+      "id": 278,
+      "name": "Kota Tidore Kepulauan",
+      "province": "Maluku Utara",
+      "color": "#a8b738",
+      "count": 1
     },
     "atkTerritory": {
-      "id": 254,
-      "name": "Pesisir Barat",
-      "province": "Lampung",
+      "id": 273,
+      "name": "Halmahera Tengah",
+      "province": "Maluku Utara",
       "cScreen": [
-        334.7,
-        533.5
+        1050,
+        367.2
       ]
     },
     "defTerritory": {
-      "id": 473,
-      "name": "Ogan Komering Ulu Selatan",
-      "province": "Sumatera Selatan",
+      "id": 278,
+      "name": "Kota Tidore Kepulauan",
+      "province": "Maluku Utara",
       "cScreen": [
-        327.2,
-        513.6
+        1028.5,
+        363.3
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 473,
-      "name": "Ogan Komering Ulu Selatan",
-      "province": "Sumatera Selatan"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 442,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita.",
-      "story": "Armada kapal pendarat Pesisir Barat menyamar sebagai rombongan ziarah wali sanga dan sukses merapat di pelabuhan Ogan Komering Ulu Selatan. Sebelum satpol PP sadar, seluruh dermaga dan pos karcis telah diambil alih.\n\n💀 NASIB AKHIR:\nFaksi Ogan Komering Ulu Selatan resmi BUBAR! Seluruh warga Ogan Komering Ulu Selatan kini wajib ganti KTP, bayar retribusi ke dinasti Pesisir Barat, dan dilarang membanggakan kuliner asalnya.",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Ogan Komering Ulu Selatan Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Warga murka kabut asap pekat karhutla ...] Pesisir Barat menjebol Ogan Komering Ulu Selatan! 💀 Ogan Komering Ulu Selatan RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Gegara tergiur skandal Zarof Ricar, bupati menyerbu kota tetangga demi mencari tumpukan uang tunai 1 triliun dan 51 kg emas batangan Antam.",
+      "story": "Konvoi tempur Halmahera Tengah dihadang razia Bea Cukai perbatasan yang mengenakan denda pajak impor alutsista sebesar 200%.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Gegara tergiur skandal Zarof Ricar, bu...] Kota Tidore Kepulauan sukses menghalau serbuan Halmahera Tengah!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 136,
+      "date": "April 2041",
+      "atk": "Halmahera Tengah",
+      "def": "Kota Tidore Kepulauan",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Gegara tergiur skandal Zarof Ricar, bupati menyerbu kota tetangga demi mencari tumpukan uang tunai 1 triliun dan 51 kg emas batangan Antam."
+    },
     {
       "round": 135,
       "date": "Maret 2041",
@@ -6131,16 +6137,6 @@
       "elim": "Penukal Abab Lematang Ilir",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Penukal Abab Lematang Ilir Runtuh & Lenyap dari Peta",
       "casusBelli": "Dinas PUPR kota sebelah salah pasang plang batas wilayah sejauh 5 kilometer ke arah sawah warga."
-    },
-    {
-      "round": 86,
-      "date": "Februari 2037",
-      "atk": "Bengkayang",
-      "def": "Landak",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Warga geram diekspor kabut asap karhutla tiap kemarau lalu melancarkan serangan balasan ke sumber titik api perbatasan."
     }
   ]
 }
