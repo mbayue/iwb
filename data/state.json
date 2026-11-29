@@ -1,8 +1,8 @@
 {
-  "round": 134,
+  "round": 135,
   "year": 2041,
-  "month": 2,
-  "activeFactionsCount": 443,
+  "month": 3,
+  "activeFactionsCount": 442,
   "territoryOwner": [
     0,
     1,
@@ -477,7 +477,7 @@
     470,
     471,
     472,
-    473,
+    254,
     474,
     469,
     477,
@@ -3058,7 +3058,7 @@
       "name": "Pesisir Barat",
       "province": "Lampung",
       "color": "#b74738",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5248,10 +5248,10 @@
       "name": "Ogan Komering Ulu Selatan",
       "province": "Sumatera Selatan",
       "color": "#3f3db3",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 135,
+      "eliminatedBy": 254
     },
     {
       "id": 474,
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 134,
-    "date": "Februari 2041",
-    "monthNumber": 2,
+    "round": 135,
+    "date": "Maret 2041",
+    "monthNumber": 3,
     "yearNumber": 2041,
     "atkFaction": {
-      "id": 415,
-      "name": "Kolaka",
-      "province": "Sulawesi Tenggara",
-      "color": "#2fa0ac",
+      "id": 254,
+      "name": "Pesisir Barat",
+      "province": "Lampung",
+      "color": "#b74738",
       "count": 2
     },
     "defFaction": {
-      "id": 416,
-      "name": "Kolaka Timur",
-      "province": "Sulawesi Tenggara",
-      "color": "#ae4284",
+      "id": 473,
+      "name": "Ogan Komering Ulu Selatan",
+      "province": "Sumatera Selatan",
+      "color": "#3f3db3",
       "count": 0
     },
     "atkTerritory": {
-      "id": 415,
-      "name": "Kolaka",
-      "province": "Sulawesi Tenggara",
+      "id": 254,
+      "name": "Pesisir Barat",
+      "province": "Lampung",
       "cScreen": [
-        847.3,
-        497.6
+        334.7,
+        533.5
       ]
     },
     "defTerritory": {
-      "id": 416,
-      "name": "Kolaka Timur",
-      "province": "Sulawesi Tenggara",
+      "id": 473,
+      "name": "Ogan Komering Ulu Selatan",
+      "province": "Sumatera Selatan",
       "cScreen": [
-        850.1,
-        489.3
+        327.2,
+        513.6
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 416,
-      "name": "Kolaka Timur",
-      "province": "Sulawesi Tenggara"
+      "id": 473,
+      "name": "Ogan Komering Ulu Selatan",
+      "province": "Sumatera Selatan"
     },
-    "activeFactionsCount": 443,
+    "activeFactionsCount": 442,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Pejabat perbatasan dipaksa ikut retret ala Akmil Magelang dan push-up di tengah sawah berlumpur.",
-      "story": "Konvoi pick-up dan motor brong Kolaka menerobos gerbang batas teritorial Kolaka Timur saat subuh. Pasukan pertahanan Kolaka Timur tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.\n\n💀 NASIB AKHIR:\nKas daerah Kolaka Timur bangkrut total akibat bupati terjebak anjloknya bursa saham IHSG dan kurs Rupiah; seluruh aset dinas resmi disita faksi Kolaka!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kolaka Timur Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Pejabat perbatasan dipaksa ikut retret...] Kolaka menjebol Kolaka Timur! 💀 Kolaka Timur RUNTUH!",
+      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita.",
+      "story": "Armada kapal pendarat Pesisir Barat menyamar sebagai rombongan ziarah wali sanga dan sukses merapat di pelabuhan Ogan Komering Ulu Selatan. Sebelum satpol PP sadar, seluruh dermaga dan pos karcis telah diambil alih.\n\n💀 NASIB AKHIR:\nFaksi Ogan Komering Ulu Selatan resmi BUBAR! Seluruh warga Ogan Komering Ulu Selatan kini wajib ganti KTP, bayar retribusi ke dinasti Pesisir Barat, dan dilarang membanggakan kuliner asalnya.",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Ogan Komering Ulu Selatan Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Warga murka kabut asap pekat karhutla ...] Pesisir Barat menjebol Ogan Komering Ulu Selatan! 💀 Ogan Komering Ulu Selatan RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 135,
+      "date": "Maret 2041",
+      "atk": "Pesisir Barat",
+      "def": "Ogan Komering Ulu Selatan",
+      "success": true,
+      "elim": "Ogan Komering Ulu Selatan",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Ogan Komering Ulu Selatan Runtuh & Lenyap dari Peta",
+      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita."
+    },
     {
       "round": 134,
       "date": "Februari 2041",
@@ -6131,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Warga geram diekspor kabut asap karhutla tiap kemarau lalu melancarkan serangan balasan ke sumber titik api perbatasan."
-    },
-    {
-      "round": 85,
-      "date": "Januari 2037",
-      "atk": "Bangka Selatan",
-      "def": "Belitung",
-      "success": true,
-      "elim": "Belitung",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Belitung Runtuh & Lenyap dari Peta",
-      "casusBelli": "Sengketa pembagian royalti tambang timah 300 triliun dan perebutan kapal isap pasir timah ilegal."
     }
   ]
 }
