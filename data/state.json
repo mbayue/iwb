@@ -1,7 +1,7 @@
 {
-  "round": 137,
+  "round": 138,
   "year": 2041,
-  "month": 5,
+  "month": 6,
   "activeFactionsCount": 441,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 137,
-    "date": "Mei 2041",
-    "monthNumber": 5,
+    "round": 138,
+    "date": "Juni 2041",
+    "monthNumber": 6,
     "yearNumber": 2041,
     "atkFaction": {
-      "id": 404,
-      "name": "Morowali Utara",
-      "province": "Sulawesi Tengah",
-      "color": "#4eae42",
+      "id": 387,
+      "name": "Maros",
+      "province": "Sulawesi Selatan",
+      "color": "#942b9c",
       "count": 2
     },
     "defFaction": {
-      "id": 397,
-      "name": "Banggai",
-      "province": "Sulawesi Tengah",
-      "color": "#3849a3",
-      "count": 0
+      "id": 393,
+      "name": "Takalar",
+      "province": "Sulawesi Selatan",
+      "color": "#947533",
+      "count": 2
     },
     "atkTerritory": {
-      "id": 404,
-      "name": "Morowali Utara",
-      "province": "Sulawesi Tengah",
+      "id": 387,
+      "name": "Maros",
+      "province": "Sulawesi Selatan",
       "cScreen": [
-        844.1,
-        432.1
+        794.7,
+        524.1
       ]
     },
     "defTerritory": {
-      "id": 397,
-      "name": "Banggai",
-      "province": "Sulawesi Tengah",
+      "id": 381,
+      "name": "Kota Makassar",
+      "province": "Sulawesi Selatan",
       "cScreen": [
-        879.5,
-        406.7
+        786.4,
+        529
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 397,
-      "name": "Banggai",
-      "province": "Sulawesi Tengah"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 441,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Pungli karcis masuk pulau wisata pantai pasir putih naik 5 kali lipat secara sepihak.",
-      "story": "Armada kapal pendarat Morowali Utara menyamar sebagai rombongan ziarah wali sanga dan sukses merapat di pelabuhan Banggai. Sebelum satpol PP sadar, seluruh dermaga dan pos karcis telah diambil alih.\n\n💀 NASIB AKHIR:\nFaksi Banggai resmi BUBAR! Seluruh warga Banggai kini wajib ganti KTP, bayar retribusi ke dinasti Morowali Utara, dan dilarang membanggakan kuliner asalnya.",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Banggai Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Pungli karcis masuk pulau wisata panta...] Morowali Utara menjebol Banggai! 💀 Banggai RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Server pertahanan perbatasan lumpuh total gara-gara password admin diganti jadi \"Admin#1234\".",
+      "story": "Konvoi tempur Maros dipukul mundur secara memalukan oleh barisan emak-emak naik motor matic sein kiri tapi belok kanan.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Server pertahanan perbatasan lumpuh to...] Kota Makassar sukses menghalau serbuan Maros!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 138,
+      "date": "Juni 2041",
+      "atk": "Maros",
+      "def": "Kota Makassar",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Server pertahanan perbatasan lumpuh total gara-gara password admin diganti jadi \"Admin#1234\"."
+    },
     {
       "round": 137,
       "date": "Mei 2041",
@@ -6131,16 +6137,6 @@
       "elim": "Luwu",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Luwu Runtuh & Lenyap dari Peta",
       "casusBelli": "Warga marah postingan lawas akun Kaskus \"Fufufafa\" terbongkar dan membongkar aib tokoh perbatasan."
-    },
-    {
-      "round": 88,
-      "date": "April 2037",
-      "atk": "Boalemo",
-      "def": "Pohuwato",
-      "success": true,
-      "elim": "Pohuwato",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Pohuwato Runtuh & Lenyap dari Peta",
-      "casusBelli": "Warga geram diekspor kabut asap karhutla tiap kemarau lalu melancarkan serangan balasan ke sumber titik api perbatasan."
     }
   ]
 }
