@@ -1,7 +1,7 @@
 {
-  "round": 139,
+  "round": 140,
   "year": 2041,
-  "month": 7,
+  "month": 8,
   "activeFactionsCount": 440,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 139,
-    "date": "Juli 2041",
-    "monthNumber": 7,
+    "round": 140,
+    "date": "Agustus 2041",
+    "monthNumber": 8,
     "yearNumber": 2041,
     "atkFaction": {
-      "id": 339,
-      "name": "Pegunungan Bintang",
-      "province": "Papua Pegunungan",
-      "color": "#2b9c93",
-      "count": 2
+      "id": 28,
+      "name": "Karangasem",
+      "province": "Bali",
+      "color": "#4d3c9f",
+      "count": 1
     },
     "defFaction": {
-      "id": 341,
-      "name": "Yahukimo",
-      "province": "Papua Pegunungan",
-      "color": "#78b33d",
-      "count": 0
+      "id": 27,
+      "name": "Jembrana",
+      "province": "Bali",
+      "color": "#399c2b",
+      "count": 2
     },
     "atkTerritory": {
-      "id": 339,
-      "name": "Pegunungan Bintang",
-      "province": "Papua Pegunungan",
+      "id": 28,
+      "name": "Karangasem",
+      "province": "Bali",
       "cScreen": [
-        1403.9,
-        503.1
+        670.3,
+        624.7
       ]
     },
     "defTerritory": {
-      "id": 341,
-      "name": "Yahukimo",
-      "province": "Papua Pegunungan",
+      "id": 25,
+      "name": "Buleleng",
+      "province": "Bali",
       "cScreen": [
-        1379.4,
-        508.7
+        652.1,
+        619.2
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 341,
-      "name": "Yahukimo",
-      "province": "Papua Pegunungan"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 440,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Gegara tergiur skandal Zarof Ricar, bupati menyerbu kota tetangga demi mencari tumpukan uang tunai 1 triliun dan 51 kg emas batangan Antam.",
-      "story": "Laskar Pegunungan Bintang memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Yahukimo. Tanpa stok sambal dan amunisi cadangan, garnisun Yahukimo lumpuh total dan menyatakan menyerah sukarela.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Yahukimo resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Yahukimo resmi disita dan diubah jadi gerai Mie Gacoan cabang Pegunungan Bintang!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Yahukimo Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Gegara tergiur skandal Zarof Ricar, bu...] Pegunungan Bintang menjebol Yahukimo! 💀 Yahukimo RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Pegawai Komdigi perbatasan ketahuan membekingi situs slot online kakek zeus milik bandar kota sebelah.",
+      "story": "Pasukan penyerbu Karangasem kehilangan semangat tempur dan mogok setelah tahu dana pensiun tentara ludes nyangkut di saham gorengan ARB 7 hari berturut-turut.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Pegawai Komdigi perbatasan ketahuan me...] Buleleng sukses menghalau serbuan Karangasem!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 140,
+      "date": "Agustus 2041",
+      "atk": "Karangasem",
+      "def": "Buleleng",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Pegawai Komdigi perbatasan ketahuan membekingi situs slot online kakek zeus milik bandar kota sebelah."
+    },
     {
       "round": 139,
       "date": "Juli 2041",
@@ -6131,16 +6137,6 @@
       "elim": "Pangkajene Kepulauan",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Pangkajene Kepulauan Runtuh & Lenyap dari Peta",
       "casusBelli": "Skandal suap vonis bebas 3 hakim perbatasan terbongkar; kardus isi uang miliaran disita berujung perang terbuka antar-daerah."
-    },
-    {
-      "round": 90,
-      "date": "Juni 2037",
-      "atk": "Rokan Hulu",
-      "def": "Kampar",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Warga marah postingan lawas akun Kaskus \"Fufufafa\" terbongkar dan membongkar aib tokoh perbatasan."
     }
   ]
 }
