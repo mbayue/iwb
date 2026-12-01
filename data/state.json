@@ -1,7 +1,7 @@
 {
-  "round": 140,
+  "round": 141,
   "year": 2041,
-  "month": 8,
+  "month": 9,
   "activeFactionsCount": 440,
   "territoryOwner": [
     0,
@@ -5585,40 +5585,40 @@
     }
   ],
   "lastBattle": {
-    "round": 140,
-    "date": "Agustus 2041",
-    "monthNumber": 8,
+    "round": 141,
+    "date": "September 2041",
+    "monthNumber": 9,
     "yearNumber": 2041,
     "atkFaction": {
-      "id": 28,
-      "name": "Karangasem",
-      "province": "Bali",
-      "color": "#4d3c9f",
+      "id": 135,
+      "name": "Temanggung",
+      "province": "Jawa Tengah",
+      "color": "#2b709c",
       "count": 1
     },
     "defFaction": {
-      "id": 27,
-      "name": "Jembrana",
-      "province": "Bali",
-      "color": "#399c2b",
-      "count": 2
+      "id": 108,
+      "name": "Boyolali",
+      "province": "Jawa Tengah",
+      "color": "#629037",
+      "count": 1
     },
     "atkTerritory": {
-      "id": 28,
-      "name": "Karangasem",
-      "province": "Bali",
+      "id": 135,
+      "name": "Temanggung",
+      "province": "Jawa Tengah",
       "cScreen": [
-        670.3,
-        624.7
+        512,
+        591
       ]
     },
     "defTerritory": {
-      "id": 25,
-      "name": "Buleleng",
-      "province": "Bali",
+      "id": 124,
+      "name": "Magelang",
+      "province": "Jawa Tengah",
       "cScreen": [
-        652.1,
-        619.2
+        515.8,
+        598
       ]
     },
     "success": false,
@@ -5627,10 +5627,10 @@
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Pegawai Komdigi perbatasan ketahuan membekingi situs slot online kakek zeus milik bandar kota sebelah.",
-      "story": "Pasukan penyerbu Karangasem kehilangan semangat tempur dan mogok setelah tahu dana pensiun tentara ludes nyangkut di saham gorengan ARB 7 hari berturut-turut.",
+      "casusBelli": "Magelang melancarkan invasi setelah para menteri kabinet selesai digembleng baris-berbaris di Akmil.",
+      "story": "Operasi invasi Temanggung macet total karena harga bensin impor melambung tinggi akibat kurs Rupiah jebol, membuat konvoi mogok massal di SPBU.",
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Pegawai Komdigi perbatasan ketahuan me...] Buleleng sukses menghalau serbuan Karangasem!",
+      "bannerText": "🛡️ [PEMICU: Magelang melancarkan invasi setelah pa...] Magelang sukses menghalau serbuan Temanggung!",
       "impact": "Kerugian Logistik Penyerbu",
       "atmosphere": "Garnisun Sukses Bertahan"
     }
@@ -5638,6 +5638,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 141,
+      "date": "September 2041",
+      "atk": "Temanggung",
+      "def": "Magelang",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Magelang melancarkan invasi setelah para menteri kabinet selesai digembleng baris-berbaris di Akmil."
+    },
     {
       "round": 140,
       "date": "Agustus 2041",
@@ -6127,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Kepanikan di kawasan SCBD setelah IHSG anjlok bebas dan aturan bursa FCA bikin investor ritel demo di depan gedung BEI."
-    },
-    {
-      "round": 91,
-      "date": "Juli 2037",
-      "atk": "Maros",
-      "def": "Pangkajene Kepulauan",
-      "success": true,
-      "elim": "Pangkajene Kepulauan",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Pangkajene Kepulauan Runtuh & Lenyap dari Peta",
-      "casusBelli": "Skandal suap vonis bebas 3 hakim perbatasan terbongkar; kardus isi uang miliaran disita berujung perang terbuka antar-daerah."
     }
   ]
 }
