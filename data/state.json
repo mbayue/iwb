@@ -1,7 +1,7 @@
 {
-  "round": 141,
+  "round": 142,
   "year": 2041,
-  "month": 9,
+  "month": 10,
   "activeFactionsCount": 440,
   "territoryOwner": [
     0,
@@ -331,7 +331,7 @@
     324,
     328,
     326,
-    333,
+    328,
     328,
     329,
     330,
@@ -3798,7 +3798,7 @@
       "name": "Teluk Wondama",
       "province": "Papua Barat",
       "color": "#599f3c",
-      "territoryCount": 2,
+      "territoryCount": 3,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -3848,7 +3848,7 @@
       "name": "Sorong Selatan",
       "province": "Papua Barat Daya",
       "color": "#849433",
-      "territoryCount": 2,
+      "territoryCount": 1,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,59 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 141,
-    "date": "September 2041",
-    "monthNumber": 9,
+    "round": 142,
+    "date": "Oktober 2041",
+    "monthNumber": 10,
     "yearNumber": 2041,
     "atkFaction": {
-      "id": 135,
-      "name": "Temanggung",
-      "province": "Jawa Tengah",
-      "color": "#2b709c",
-      "count": 1
+      "id": 328,
+      "name": "Teluk Wondama",
+      "province": "Papua Barat",
+      "color": "#599f3c",
+      "count": 3
     },
     "defFaction": {
-      "id": 108,
-      "name": "Boyolali",
-      "province": "Jawa Tengah",
-      "color": "#629037",
+      "id": 333,
+      "name": "Sorong Selatan",
+      "province": "Papua Barat Daya",
+      "color": "#849433",
       "count": 1
     },
     "atkTerritory": {
-      "id": 135,
-      "name": "Temanggung",
-      "province": "Jawa Tengah",
+      "id": 328,
+      "name": "Teluk Wondama",
+      "province": "Papua Barat",
       "cScreen": [
-        512,
-        591
+        1226.2,
+        453.4
       ]
     },
     "defTerritory": {
-      "id": 124,
-      "name": "Magelang",
-      "province": "Jawa Tengah",
+      "id": 327,
+      "name": "Teluk Bintuni",
+      "province": "Papua Barat",
       "cScreen": [
-        515.8,
-        598
+        1203.9,
+        445.8
       ]
     },
-    "success": false,
+    "success": true,
     "eliminated": null,
     "activeFactionsCount": 440,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Magelang melancarkan invasi setelah para menteri kabinet selesai digembleng baris-berbaris di Akmil.",
-      "story": "Operasi invasi Temanggung macet total karena harga bensin impor melambung tinggi akibat kurs Rupiah jebol, membuat konvoi mogok massal di SPBU.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Magelang melancarkan invasi setelah pa...] Magelang sukses menghalau serbuan Temanggung!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Dana investor asing kabur massal dari bursa efek, memicu krisis likuiditas dan penjarahan kas pemda perbatasan.",
+      "story": "Konvoi pick-up dan motor brong Teluk Wondama menerobos gerbang batas teritorial Teluk Bintuni saat subuh. Pasukan pertahanan Teluk Bintuni tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.",
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "bannerText": "⚔️ [PEMICU: Dana investor asing kabur massal dari ...] Teluk Wondama berhasil menaklukkan sektor Teluk Bintuni!",
+      "impact": "Wilayah Berpindah Tangan",
+      "atmosphere": "Penyerbuan Berhasil"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 142,
+      "date": "Oktober 2041",
+      "atk": "Teluk Wondama",
+      "def": "Teluk Bintuni",
+      "success": true,
+      "elim": null,
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "casusBelli": "Dana investor asing kabur massal dari bursa efek, memicu krisis likuiditas dan penjarahan kas pemda perbatasan."
+    },
     {
       "round": 141,
       "date": "September 2041",
@@ -6127,16 +6137,6 @@
       "elim": "Kota Tanjung Pinang",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Tanjung Pinang Runtuh & Lenyap dari Peta",
       "casusBelli": "Pasukan penyerbu marah besar kena potongan Tapera dan rencana PPN naik 12%, lalu melampiaskannya ke kota sebelah."
-    },
-    {
-      "round": 92,
-      "date": "Agustus 2037",
-      "atk": "Kota Tangerang",
-      "def": "Kota Administrasi Jakarta Selatan",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Kepanikan di kawasan SCBD setelah IHSG anjlok bebas dan aturan bursa FCA bikin investor ritel demo di depan gedung BEI."
     }
   ]
 }
