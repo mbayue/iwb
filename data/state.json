@@ -1,7 +1,7 @@
 {
-  "round": 142,
+  "round": 143,
   "year": 2041,
-  "month": 10,
+  "month": 11,
   "activeFactionsCount": 440,
   "territoryOwner": [
     0,
@@ -5585,59 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 142,
-    "date": "Oktober 2041",
-    "monthNumber": 10,
+    "round": 143,
+    "date": "November 2041",
+    "monthNumber": 11,
     "yearNumber": 2041,
     "atkFaction": {
-      "id": 328,
-      "name": "Teluk Wondama",
-      "province": "Papua Barat",
-      "color": "#599f3c",
-      "count": 3
+      "id": 382,
+      "name": "Kota Palopo",
+      "province": "Sulawesi Selatan",
+      "color": "#a83472",
+      "count": 2
     },
     "defFaction": {
-      "id": 333,
-      "name": "Sorong Selatan",
-      "province": "Papua Barat Daya",
-      "color": "#849433",
-      "count": 1
+      "id": 390,
+      "name": "Sidenreng Rappang",
+      "province": "Sulawesi Selatan",
+      "color": "#982f44",
+      "count": 2
     },
     "atkTerritory": {
-      "id": 328,
-      "name": "Teluk Wondama",
-      "province": "Papua Barat",
+      "id": 384,
+      "name": "Luwu",
+      "province": "Sulawesi Selatan",
       "cScreen": [
-        1226.2,
-        453.4
+        807.1,
+        469.3
       ]
     },
     "defTerritory": {
-      "id": 327,
-      "name": "Teluk Bintuni",
-      "province": "Papua Barat",
+      "id": 390,
+      "name": "Sidenreng Rappang",
+      "province": "Sulawesi Selatan",
       "cScreen": [
-        1203.9,
-        445.8
+        802.3,
+        489.4
       ]
     },
-    "success": true,
+    "success": false,
     "eliminated": null,
     "activeFactionsCount": 440,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Dana investor asing kabur massal dari bursa efek, memicu krisis likuiditas dan penjarahan kas pemda perbatasan.",
-      "story": "Konvoi pick-up dan motor brong Teluk Wondama menerobos gerbang batas teritorial Teluk Bintuni saat subuh. Pasukan pertahanan Teluk Bintuni tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.",
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "bannerText": "⚔️ [PEMICU: Dana investor asing kabur massal dari ...] Teluk Wondama berhasil menaklukkan sektor Teluk Bintuni!",
-      "impact": "Wilayah Berpindah Tangan",
-      "atmosphere": "Penyerbuan Berhasil"
+      "casusBelli": "Rebutan kuota program Makan Bergizi Gratis (MBG) yang jatah susunya tertukar dengan susu kedelai basi.",
+      "story": "Pasukan penyerbu Kota Palopo dihadang mobil Maung Pindad yang atapnya bocor dan mogok tepat di tengah jembatan perbatasan.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Rebutan kuota program Makan Bergizi Gr...] Sidenreng Rappang sukses menghalau serbuan Kota Palopo!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 143,
+      "date": "November 2041",
+      "atk": "Kota Palopo",
+      "def": "Sidenreng Rappang",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Rebutan kuota program Makan Bergizi Gratis (MBG) yang jatah susunya tertukar dengan susu kedelai basi."
+    },
     {
       "round": 142,
       "date": "Oktober 2041",
@@ -6127,16 +6137,6 @@
       "elim": "Boven Digoel",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Boven Digoel Runtuh & Lenyap dari Peta",
       "casusBelli": "Sengketa batas proyek cetak sawah food estate satu juta hektar yang bablas ke hutan lindung tetangga."
-    },
-    {
-      "round": 93,
-      "date": "September 2037",
-      "atk": "Kota Batam",
-      "def": "Kota Tanjung Pinang",
-      "success": true,
-      "elim": "Kota Tanjung Pinang",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Tanjung Pinang Runtuh & Lenyap dari Peta",
-      "casusBelli": "Pasukan penyerbu marah besar kena potongan Tapera dan rencana PPN naik 12%, lalu melampiaskannya ke kota sebelah."
     }
   ]
 }
