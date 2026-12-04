@@ -1,8 +1,8 @@
 {
-  "round": 143,
+  "round": 144,
   "year": 2041,
-  "month": 11,
-  "activeFactionsCount": 440,
+  "month": 12,
+  "activeFactionsCount": 439,
   "territoryOwner": [
     0,
     1,
@@ -308,7 +308,7 @@
     301,
     302,
     301,
-    304,
+    305,
     305,
     306,
     307,
@@ -3558,17 +3558,17 @@
       "name": "Rote Ndao",
       "province": "Nusa Tenggara Timur",
       "color": "#9f823c",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 144,
+      "eliminatedBy": 305
     },
     {
       "id": 305,
       "name": "Sabu Raijua",
       "province": "Nusa Tenggara Timur",
       "color": "#3db3b2",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,59 +5585,73 @@
     }
   ],
   "lastBattle": {
-    "round": 143,
-    "date": "November 2041",
-    "monthNumber": 11,
+    "round": 144,
+    "date": "Desember 2041",
+    "monthNumber": 12,
     "yearNumber": 2041,
     "atkFaction": {
-      "id": 382,
-      "name": "Kota Palopo",
-      "province": "Sulawesi Selatan",
-      "color": "#a83472",
+      "id": 305,
+      "name": "Sabu Raijua",
+      "province": "Nusa Tenggara Timur",
+      "color": "#3db3b2",
       "count": 2
     },
     "defFaction": {
-      "id": 390,
-      "name": "Sidenreng Rappang",
-      "province": "Sulawesi Selatan",
-      "color": "#982f44",
-      "count": 2
+      "id": 304,
+      "name": "Rote Ndao",
+      "province": "Nusa Tenggara Timur",
+      "color": "#9f823c",
+      "count": 0
     },
     "atkTerritory": {
-      "id": 384,
-      "name": "Luwu",
-      "province": "Sulawesi Selatan",
+      "id": 305,
+      "name": "Sabu Raijua",
+      "province": "Nusa Tenggara Timur",
       "cScreen": [
-        807.1,
-        469.3
+        857.2,
+        687.8
       ]
     },
     "defTerritory": {
-      "id": 390,
-      "name": "Sidenreng Rappang",
-      "province": "Sulawesi Selatan",
+      "id": 304,
+      "name": "Rote Ndao",
+      "province": "Nusa Tenggara Timur",
       "cScreen": [
-        802.3,
-        489.4
+        895.4,
+        693.4
       ]
     },
-    "success": false,
-    "eliminated": null,
-    "activeFactionsCount": 440,
+    "success": true,
+    "eliminated": {
+      "id": 304,
+      "name": "Rote Ndao",
+      "province": "Nusa Tenggara Timur"
+    },
+    "activeFactionsCount": 439,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Rebutan kuota program Makan Bergizi Gratis (MBG) yang jatah susunya tertukar dengan susu kedelai basi.",
-      "story": "Pasukan penyerbu Kota Palopo dihadang mobil Maung Pindad yang atapnya bocor dan mogok tepat di tengah jembatan perbatasan.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Rebutan kuota program Makan Bergizi Gr...] Sidenreng Rappang sukses menghalau serbuan Kota Palopo!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Antrean tiket kapal feri ASDP macet horor 24 jam di dermaga pelabuhan penyeberangan.",
+      "story": "Pasukan marinir Sabu Raijua menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Rote Ndao berhasil diamankan.\n\n💀 NASIB AKHIR:\nKas daerah Rote Ndao bangkrut total akibat bupati terjebak anjloknya bursa saham IHSG dan kurs Rupiah; seluruh aset dinas resmi disita faksi Sabu Raijua!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Rote Ndao Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Antrean tiket kapal feri ASDP macet ho...] Sabu Raijua menjebol Rote Ndao! 💀 Rote Ndao RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 144,
+      "date": "Desember 2041",
+      "atk": "Sabu Raijua",
+      "def": "Rote Ndao",
+      "success": true,
+      "elim": "Rote Ndao",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Rote Ndao Runtuh & Lenyap dari Peta",
+      "casusBelli": "Antrean tiket kapal feri ASDP macet horor 24 jam di dermaga pelabuhan penyeberangan."
+    },
     {
       "round": 143,
       "date": "November 2041",
@@ -6127,16 +6141,6 @@
       "elim": "Sidoarjo",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Sidoarjo Runtuh & Lenyap dari Peta",
       "casusBelli": "Helikopter pemadam karhutla salah sasaran dan malah menyiram kuah bakso hajatan kepala desa di perbatasan."
-    },
-    {
-      "round": 94,
-      "date": "Oktober 2037",
-      "atk": "Merauke",
-      "def": "Boven Digoel",
-      "success": true,
-      "elim": "Boven Digoel",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Boven Digoel Runtuh & Lenyap dari Peta",
-      "casusBelli": "Sengketa batas proyek cetak sawah food estate satu juta hektar yang bablas ke hutan lindung tetangga."
     }
   ]
 }
