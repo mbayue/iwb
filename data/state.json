@@ -1,8 +1,8 @@
 {
-  "round": 144,
-  "year": 2041,
-  "month": 12,
-  "activeFactionsCount": 439,
+  "round": 145,
+  "year": 2042,
+  "month": 1,
+  "activeFactionsCount": 438,
   "territoryOwner": [
     0,
     1,
@@ -63,7 +63,7 @@
     56,
     57,
     124,
-    59,
+    56,
     60,
     61,
     62,
@@ -1078,7 +1078,7 @@
       "name": "Gunungkidul",
       "province": "Daerah Istimewa Yogyakarta",
       "color": "#42ae67",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -1108,10 +1108,10 @@
       "name": "Sleman",
       "province": "Daerah Istimewa Yogyakarta",
       "color": "#349fbc",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 145,
+      "eliminatedBy": 56
     },
     {
       "id": 60,
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 144,
-    "date": "Desember 2041",
-    "monthNumber": 12,
-    "yearNumber": 2041,
+    "round": 145,
+    "date": "Januari 2042",
+    "monthNumber": 1,
+    "yearNumber": 2042,
     "atkFaction": {
-      "id": 305,
-      "name": "Sabu Raijua",
-      "province": "Nusa Tenggara Timur",
-      "color": "#3db3b2",
+      "id": 56,
+      "name": "Gunungkidul",
+      "province": "Daerah Istimewa Yogyakarta",
+      "color": "#42ae67",
       "count": 2
     },
     "defFaction": {
-      "id": 304,
-      "name": "Rote Ndao",
-      "province": "Nusa Tenggara Timur",
-      "color": "#9f823c",
+      "id": 59,
+      "name": "Sleman",
+      "province": "Daerah Istimewa Yogyakarta",
+      "color": "#349fbc",
       "count": 0
     },
     "atkTerritory": {
-      "id": 305,
-      "name": "Sabu Raijua",
-      "province": "Nusa Tenggara Timur",
+      "id": 56,
+      "name": "Gunungkidul",
+      "province": "Daerah Istimewa Yogyakarta",
       "cScreen": [
-        857.2,
-        687.8
+        525.6,
+        613.7
       ]
     },
     "defTerritory": {
-      "id": 304,
-      "name": "Rote Ndao",
-      "province": "Nusa Tenggara Timur",
+      "id": 59,
+      "name": "Sleman",
+      "province": "Daerah Istimewa Yogyakarta",
       "cScreen": [
-        895.4,
-        693.4
+        518.1,
+        605.6
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 304,
-      "name": "Rote Ndao",
-      "province": "Nusa Tenggara Timur"
+      "id": 59,
+      "name": "Sleman",
+      "province": "Daerah Istimewa Yogyakarta"
     },
-    "activeFactionsCount": 439,
+    "activeFactionsCount": 438,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Antrean tiket kapal feri ASDP macet horor 24 jam di dermaga pelabuhan penyeberangan.",
-      "story": "Pasukan marinir Sabu Raijua menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Rote Ndao berhasil diamankan.\n\n💀 NASIB AKHIR:\nKas daerah Rote Ndao bangkrut total akibat bupati terjebak anjloknya bursa saham IHSG dan kurs Rupiah; seluruh aset dinas resmi disita faksi Sabu Raijua!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Rote Ndao Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Antrean tiket kapal feri ASDP macet ho...] Sabu Raijua menjebol Rote Ndao! 💀 Rote Ndao RUNTUH!",
+      "casusBelli": "Helikopter pemadam karhutla salah sasaran dan malah menyiram kuah bakso hajatan kepala desa di perbatasan.",
+      "story": "Laskar Gunungkidul memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Sleman. Tanpa stok sambal dan amunisi cadangan, garnisun Sleman lumpuh total dan menyatakan menyerah sukarela.\n\n💀 NASIB AKHIR:\nGelar kehormatan bupati Sleman dicabut kampus, aset rekening dibekukan PPATK, dan wilayah Sleman resmi diambil alih oleh Gunungkidul!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sleman Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Helikopter pemadam karhutla salah sasa...] Gunungkidul menjebol Sleman! 💀 Sleman RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 145,
+      "date": "Januari 2042",
+      "atk": "Gunungkidul",
+      "def": "Sleman",
+      "success": true,
+      "elim": "Sleman",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sleman Runtuh & Lenyap dari Peta",
+      "casusBelli": "Helikopter pemadam karhutla salah sasaran dan malah menyiram kuah bakso hajatan kepala desa di perbatasan."
+    },
     {
       "round": 144,
       "date": "Desember 2041",
@@ -6131,16 +6141,6 @@
       "elim": "Kepahiang",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Kepahiang Runtuh & Lenyap dari Peta",
       "casusBelli": "Petugas Bea Cukai perbatasan menahan kiriman peti jenazah dan mainan robot action figure koleksi bupati."
-    },
-    {
-      "round": 95,
-      "date": "November 2037",
-      "atk": "Gresik",
-      "def": "Sidoarjo",
-      "success": true,
-      "elim": "Sidoarjo",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sidoarjo Runtuh & Lenyap dari Peta",
-      "casusBelli": "Helikopter pemadam karhutla salah sasaran dan malah menyiram kuah bakso hajatan kepala desa di perbatasan."
     }
   ]
 }
