@@ -1,7 +1,7 @@
 {
-  "round": 146,
+  "round": 147,
   "year": 2042,
-  "month": 2,
+  "month": 3,
   "activeFactionsCount": 438,
   "territoryOwner": [
     0,
@@ -5585,40 +5585,40 @@
     }
   ],
   "lastBattle": {
-    "round": 146,
-    "date": "Februari 2042",
-    "monthNumber": 2,
+    "round": 147,
+    "date": "Maret 2042",
+    "monthNumber": 3,
     "yearNumber": 2042,
     "atkFaction": {
-      "id": 150,
-      "name": "Kota Madiun",
-      "province": "Jawa Timur",
-      "color": "#47982f",
-      "count": 1
+      "id": 371,
+      "name": "Pasangkayu",
+      "province": "Sulawesi Barat",
+      "color": "#5734bc",
+      "count": 2
     },
     "defFaction": {
-      "id": 157,
-      "name": "Madiun",
-      "province": "Jawa Timur",
-      "color": "#a3384c",
+      "id": 405,
+      "name": "Parigi Moutong",
+      "province": "Sulawesi Tengah",
+      "color": "#443394",
       "count": 1
     },
     "atkTerritory": {
-      "id": 150,
-      "name": "Kota Madiun",
-      "province": "Jawa Timur",
+      "id": 407,
+      "name": "Sigi",
+      "province": "Sulawesi Tengah",
       "cScreen": [
-        552.4,
-        602.3
+        802,
+        419.2
       ]
     },
     "defTerritory": {
-      "id": 157,
-      "name": "Madiun",
-      "province": "Jawa Timur",
+      "id": 405,
+      "name": "Parigi Moutong",
+      "province": "Sulawesi Tengah",
       "cScreen": [
-        555,
-        602.4
+        813.8,
+        378.2
       ]
     },
     "success": false,
@@ -5627,10 +5627,10 @@
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Warga geram diekspor kabut asap karhutla tiap kemarau lalu melancarkan serangan balasan ke sumber titik api perbatasan.",
-      "story": "Konvoi tempur Kota Madiun dipukul mundur secara memalukan oleh barisan emak-emak naik motor matic sein kiri tapi belok kanan.",
+      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut.",
+      "story": "Upaya pendaratan laut Pasangkayu digagalkan oleh ombak pasang dan hadangan calo tiket kapal penyeberangan Parigi Moutong yang memaksa bayar tunai.",
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Warga geram diekspor kabut asap karhut...] Madiun sukses menghalau serbuan Kota Madiun!",
+      "bannerText": "🛡️ [PEMICU: Sengketa kepemilikan karang pulau tak ...] Parigi Moutong sukses menghalau serbuan Pasangkayu!",
       "impact": "Kerugian Logistik Penyerbu",
       "atmosphere": "Garnisun Sukses Bertahan"
     }
@@ -5638,6 +5638,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 147,
+      "date": "Maret 2042",
+      "atk": "Pasangkayu",
+      "def": "Parigi Moutong",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
+    },
     {
       "round": 146,
       "date": "Februari 2042",
@@ -6127,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Bupati tersinggung karena anggaran perbaikan jalan dialihkan buat sewa mobil dinas paman."
-    },
-    {
-      "round": 97,
-      "date": "Januari 2038",
-      "atk": "Bangka Selatan",
-      "def": "Ketapang",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Sengketa pembagian royalti tambang timah 300 triliun dan perebutan kapal isap pasir timah ilegal."
     }
   ]
 }
