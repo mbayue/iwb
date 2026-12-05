@@ -1,8 +1,8 @@
 {
-  "round": 147,
+  "round": 148,
   "year": 2042,
-  "month": 3,
-  "activeFactionsCount": 438,
+  "month": 4,
+  "activeFactionsCount": 437,
   "territoryOwner": [
     0,
     1,
@@ -311,7 +311,7 @@
     305,
     305,
     306,
-    307,
+    308,
     308,
     309,
     310,
@@ -3588,17 +3588,17 @@
       "name": "Sumba Barat",
       "province": "Nusa Tenggara Timur",
       "color": "#63ac2f",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 148,
+      "eliminatedBy": 308
     },
     {
       "id": 308,
       "name": "Sumba Barat Daya",
       "province": "Nusa Tenggara Timur",
       "color": "#4250ae",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,59 +5585,73 @@
     }
   ],
   "lastBattle": {
-    "round": 147,
-    "date": "Maret 2042",
-    "monthNumber": 3,
+    "round": 148,
+    "date": "April 2042",
+    "monthNumber": 4,
     "yearNumber": 2042,
     "atkFaction": {
-      "id": 371,
-      "name": "Pasangkayu",
-      "province": "Sulawesi Barat",
-      "color": "#5734bc",
+      "id": 308,
+      "name": "Sumba Barat Daya",
+      "province": "Nusa Tenggara Timur",
+      "color": "#4250ae",
       "count": 2
     },
     "defFaction": {
-      "id": 405,
-      "name": "Parigi Moutong",
-      "province": "Sulawesi Tengah",
-      "color": "#443394",
-      "count": 1
+      "id": 307,
+      "name": "Sumba Barat",
+      "province": "Nusa Tenggara Timur",
+      "color": "#63ac2f",
+      "count": 0
     },
     "atkTerritory": {
-      "id": 407,
-      "name": "Sigi",
-      "province": "Sulawesi Tengah",
+      "id": 308,
+      "name": "Sumba Barat Daya",
+      "province": "Nusa Tenggara Timur",
       "cScreen": [
-        802,
-        419.2
+        778.8,
+        658.4
       ]
     },
     "defTerritory": {
-      "id": 405,
-      "name": "Parigi Moutong",
-      "province": "Sulawesi Tengah",
+      "id": 307,
+      "name": "Sumba Barat",
+      "province": "Nusa Tenggara Timur",
       "cScreen": [
-        813.8,
-        378.2
+        783.4,
+        661.3
       ]
     },
-    "success": false,
-    "eliminated": null,
-    "activeFactionsCount": 438,
+    "success": true,
+    "eliminated": {
+      "id": 307,
+      "name": "Sumba Barat",
+      "province": "Nusa Tenggara Timur"
+    },
+    "activeFactionsCount": 437,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut.",
-      "story": "Upaya pendaratan laut Pasangkayu digagalkan oleh ombak pasang dan hadangan calo tiket kapal penyeberangan Parigi Moutong yang memaksa bayar tunai.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Sengketa kepemilikan karang pulau tak ...] Parigi Moutong sukses menghalau serbuan Pasangkayu!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah.",
+      "story": "Laskar Sumba Barat Daya memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Sumba Barat. Tanpa stok sambal dan amunisi cadangan, garnisun Sumba Barat lumpuh total dan menyatakan menyerah sukarela.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Sumba Barat resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Sumba Barat resmi disita dan diubah jadi gerai Mie Gacoan cabang Sumba Barat Daya!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sumba Barat Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Kurs Rupiah anjlok melemah tembus 17.0...] Sumba Barat Daya menjebol Sumba Barat! 💀 Sumba Barat RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 148,
+      "date": "April 2042",
+      "atk": "Sumba Barat Daya",
+      "def": "Sumba Barat",
+      "success": true,
+      "elim": "Sumba Barat",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sumba Barat Runtuh & Lenyap dari Peta",
+      "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah."
+    },
     {
       "round": 147,
       "date": "Maret 2042",
@@ -6127,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Pengadaan suku cadang senjata dan bensin impor macet total karena importir minta dibayar pakai Dolar Amerika tunai."
-    },
-    {
-      "round": 98,
-      "date": "Februari 2038",
-      "atk": "Dharmasraya",
-      "def": "Sijunjung",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Bupati tersinggung karena anggaran perbaikan jalan dialihkan buat sewa mobil dinas paman."
     }
   ]
 }
