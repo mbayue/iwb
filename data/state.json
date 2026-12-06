@@ -1,8 +1,8 @@
 {
-  "round": 150,
+  "round": 151,
   "year": 2042,
-  "month": 6,
-  "activeFactionsCount": 435,
+  "month": 7,
+  "activeFactionsCount": 434,
   "territoryOwner": [
     0,
     1,
@@ -446,7 +446,7 @@
     439,
     440,
     441,
-    442,
+    453,
     443,
     444,
     445,
@@ -4938,10 +4938,10 @@
       "name": "Agam",
       "province": "Sumatera Barat",
       "color": "#a534a8",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 151,
+      "eliminatedBy": 453
     },
     {
       "id": 443,
@@ -5048,7 +5048,7 @@
       "name": "Pasaman Barat",
       "province": "Sumatera Barat",
       "color": "#944533",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 150,
-    "date": "Juni 2042",
-    "monthNumber": 6,
+    "round": 151,
+    "date": "Juli 2042",
+    "monthNumber": 7,
     "yearNumber": 2042,
     "atkFaction": {
-      "id": 259,
-      "name": "Way Kanan",
-      "province": "Lampung",
-      "color": "#ac2f64",
+      "id": 453,
+      "name": "Pasaman Barat",
+      "province": "Sumatera Barat",
+      "color": "#944533",
       "count": 2
     },
     "defFaction": {
-      "id": 474,
-      "name": "Ogan Komering Ulu Timur",
-      "province": "Sumatera Selatan",
-      "color": "#98502f",
+      "id": 442,
+      "name": "Agam",
+      "province": "Sumatera Barat",
+      "color": "#a534a8",
       "count": 0
     },
     "atkTerritory": {
-      "id": 259,
-      "name": "Way Kanan",
-      "province": "Lampung",
+      "id": 453,
+      "name": "Pasaman Barat",
+      "province": "Sumatera Barat",
       "cScreen": [
-        350.4,
-        510.6
+        203,
+        370
       ]
     },
     "defTerritory": {
-      "id": 474,
-      "name": "Ogan Komering Ulu Timur",
-      "province": "Sumatera Selatan",
+      "id": 442,
+      "name": "Agam",
+      "province": "Sumatera Barat",
       "cScreen": [
-        345.9,
-        498.6
+        217.6,
+        384.7
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 474,
-      "name": "Ogan Komering Ulu Timur",
-      "province": "Sumatera Selatan"
+      "id": 442,
+      "name": "Agam",
+      "province": "Sumatera Barat"
     },
-    "activeFactionsCount": 435,
+    "activeFactionsCount": 434,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita.",
-      "story": "Laskar Way Kanan memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Ogan Komering Ulu Timur. Tanpa stok sambal dan amunisi cadangan, garnisun Ogan Komering Ulu Timur lumpuh total dan menyatakan menyerah sukarela.\n\n💀 NASIB AKHIR:\nGelar kehormatan bupati Ogan Komering Ulu Timur dicabut kampus, aset rekening dibekukan PPATK, dan wilayah Ogan Komering Ulu Timur resmi diambil alih oleh Way Kanan!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Ogan Komering Ulu Timur Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Warga murka kabut asap pekat karhutla ...] Way Kanan menjebol Ogan Komering Ulu Timur! 💀 Ogan Komering Ulu Timur RUNTUH!",
+      "casusBelli": "Skandal suap vonis bebas 3 hakim perbatasan terbongkar; kardus isi uang miliaran disita berujung perang terbuka antar-daerah.",
+      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Pasaman Barat sukses merebut tugu perbatasan dan gedung dinas Agam. Bendera Agam diturunkan dan diganti bendera kejayaan Pasaman Barat.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Agam resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Agam resmi disita dan diubah jadi gerai Mie Gacoan cabang Pasaman Barat!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Agam Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Skandal suap vonis bebas 3 hakim perba...] Pasaman Barat menjebol Agam! 💀 Agam RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 151,
+      "date": "Juli 2042",
+      "atk": "Pasaman Barat",
+      "def": "Agam",
+      "success": true,
+      "elim": "Agam",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Agam Runtuh & Lenyap dari Peta",
+      "casusBelli": "Skandal suap vonis bebas 3 hakim perbatasan terbongkar; kardus isi uang miliaran disita berujung perang terbuka antar-daerah."
+    },
     {
       "round": 150,
       "date": "Juni 2042",
@@ -6130,16 +6140,6 @@
       "success": false,
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Warga geram diekspor kabut asap karhutla tiap kemarau lalu melancarkan serangan balasan ke sumber titik api perbatasan."
-    },
-    {
-      "round": 101,
-      "date": "Mei 2038",
-      "atk": "Muna",
-      "def": "Muna Barat",
-      "success": true,
-      "elim": "Muna Barat",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Muna Barat Runtuh & Lenyap dari Peta",
       "casusBelli": "Warga geram diekspor kabut asap karhutla tiap kemarau lalu melancarkan serangan balasan ke sumber titik api perbatasan."
     }
   ]
