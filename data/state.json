@@ -1,8 +1,8 @@
 {
-  "round": 153,
+  "round": 154,
   "year": 2042,
-  "month": 9,
-  "activeFactionsCount": 434,
+  "month": 10,
+  "activeFactionsCount": 433,
   "territoryOwner": [
     0,
     1,
@@ -201,7 +201,7 @@
     194,
     195,
     196,
-    197,
+    224,
     198,
     199,
     200,
@@ -2488,10 +2488,10 @@
       "name": "Kotabaru",
       "province": "Kalimantan Selatan",
       "color": "#7ab33d",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 154,
+      "eliminatedBy": 224
     },
     {
       "id": 198,
@@ -2758,7 +2758,7 @@
       "name": "Paser",
       "province": "Kalimantan Timur",
       "color": "#4287ae",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,59 +5585,73 @@
     }
   ],
   "lastBattle": {
-    "round": 153,
-    "date": "September 2042",
-    "monthNumber": 9,
+    "round": 154,
+    "date": "Oktober 2042",
+    "monthNumber": 10,
     "yearNumber": 2042,
     "atkFaction": {
-      "id": 51,
-      "name": "Kota Administrasi Jakarta Pusat",
-      "province": "DKI Jakarta",
-      "color": "#2b9c8f",
-      "count": 1
+      "id": 224,
+      "name": "Paser",
+      "province": "Kalimantan Timur",
+      "color": "#4287ae",
+      "count": 2
     },
     "defFaction": {
-      "id": 50,
-      "name": "Kota Administrasi Jakarta Barat",
-      "province": "DKI Jakarta",
-      "color": "#b78338",
-      "count": 1
+      "id": 197,
+      "name": "Kotabaru",
+      "province": "Kalimantan Selatan",
+      "color": "#7ab33d",
+      "count": 0
     },
     "atkTerritory": {
-      "id": 51,
-      "name": "Kota Administrasi Jakarta Pusat",
-      "province": "DKI Jakarta",
+      "id": 224,
+      "name": "Paser",
+      "province": "Kalimantan Timur",
       "cScreen": [
-        413.9,
-        559.3
+        689.4,
+        429.1
       ]
     },
     "defTerritory": {
-      "id": 50,
-      "name": "Kota Administrasi Jakarta Barat",
-      "province": "DKI Jakarta",
+      "id": 197,
+      "name": "Kotabaru",
+      "province": "Kalimantan Selatan",
       "cScreen": [
-        411.6,
-        558.9
+        687.4,
+        468.7
       ]
     },
-    "success": false,
-    "eliminated": null,
-    "activeFactionsCount": 434,
+    "success": true,
+    "eliminated": {
+      "id": 197,
+      "name": "Kotabaru",
+      "province": "Kalimantan Selatan"
+    },
+    "activeFactionsCount": 433,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Kepanikan di kawasan SCBD setelah IHSG anjlok bebas dan aturan bursa FCA bikin investor ritel demo di depan gedung BEI.",
-      "story": "Serangan mendadak Kota Administrasi Jakarta Pusat batal total setelah seluruh pejabat penyerbu mendadak dipanggil KPK untuk klarifikasi LHKPN.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Kepanikan di kawasan SCBD setelah IHSG...] Kota Administrasi Jakarta Barat sukses menghalau serbuan Kota Administrasi Jakarta Pusat!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Kapal nelayan dituduh melanggar batas zona tangkap cumi-cumi dan kepiting bakau tanpa izin.",
+      "story": "Pasukan marinir Paser menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Kotabaru berhasil diamankan.\n\n💀 NASIB AKHIR:\nGelar kehormatan bupati Kotabaru dicabut kampus, aset rekening dibekukan PPATK, dan wilayah Kotabaru resmi diambil alih oleh Paser!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kotabaru Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Kapal nelayan dituduh melanggar batas ...] Paser menjebol Kotabaru! 💀 Kotabaru RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 154,
+      "date": "Oktober 2042",
+      "atk": "Paser",
+      "def": "Kotabaru",
+      "success": true,
+      "elim": "Kotabaru",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kotabaru Runtuh & Lenyap dari Peta",
+      "casusBelli": "Kapal nelayan dituduh melanggar batas zona tangkap cumi-cumi dan kepiting bakau tanpa izin."
+    },
     {
       "round": 153,
       "date": "September 2042",
@@ -6127,16 +6141,6 @@
       "elim": "Kepulauan Tanimbar",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Kepulauan Tanimbar Runtuh & Lenyap dari Peta",
       "casusBelli": "Kapal nelayan dituduh melanggar batas zona tangkap cumi-cumi dan kepiting bakau tanpa izin."
-    },
-    {
-      "round": 104,
-      "date": "Agustus 2038",
-      "atk": "Pandeglang",
-      "def": "Serang",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Bupati tersinggung karena anggaran perbaikan jalan dialihkan buat sewa mobil dinas paman."
     }
   ]
 }
