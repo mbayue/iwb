@@ -1,7 +1,7 @@
 {
-  "round": 151,
+  "round": 152,
   "year": 2042,
-  "month": 7,
+  "month": 8,
   "activeFactionsCount": 434,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 151,
-    "date": "Juli 2042",
-    "monthNumber": 7,
+    "round": 152,
+    "date": "Agustus 2042",
+    "monthNumber": 8,
     "yearNumber": 2042,
     "atkFaction": {
-      "id": 453,
-      "name": "Pasaman Barat",
-      "province": "Sumatera Barat",
-      "color": "#944533",
-      "count": 2
+      "id": 207,
+      "name": "Katingan",
+      "province": "Kalimantan Tengah",
+      "color": "#9c582b",
+      "count": 1
     },
     "defFaction": {
-      "id": 442,
-      "name": "Agam",
-      "province": "Sumatera Barat",
-      "color": "#a534a8",
-      "count": 0
+      "id": 214,
+      "name": "Seruyan",
+      "province": "Kalimantan Tengah",
+      "color": "#6734a8",
+      "count": 1
     },
     "atkTerritory": {
-      "id": 453,
-      "name": "Pasaman Barat",
-      "province": "Sumatera Barat",
+      "id": 207,
+      "name": "Katingan",
+      "province": "Kalimantan Tengah",
       "cScreen": [
-        203,
-        370
+        595.1,
+        423.4
       ]
     },
     "defTerritory": {
-      "id": 442,
-      "name": "Agam",
-      "province": "Sumatera Barat",
+      "id": 214,
+      "name": "Seruyan",
+      "province": "Kalimantan Tengah",
       "cScreen": [
-        217.6,
-        384.7
+        570.6,
+        438.7
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 442,
-      "name": "Agam",
-      "province": "Sumatera Barat"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 434,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Skandal suap vonis bebas 3 hakim perbatasan terbongkar; kardus isi uang miliaran disita berujung perang terbuka antar-daerah.",
-      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Pasaman Barat sukses merebut tugu perbatasan dan gedung dinas Agam. Bendera Agam diturunkan dan diganti bendera kejayaan Pasaman Barat.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Agam resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Agam resmi disita dan diubah jadi gerai Mie Gacoan cabang Pasaman Barat!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Agam Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Skandal suap vonis bebas 3 hakim perba...] Pasaman Barat menjebol Agam! 💀 Agam RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Preman ormas berseragam loreng oranye saling klaim jatah parkir Indomaret di tugu perbatasan.",
+      "story": "Konvoi tempur Katingan dihadang razia Bea Cukai perbatasan yang mengenakan denda pajak impor alutsista sebesar 200%.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Preman ormas berseragam loreng oranye ...] Seruyan sukses menghalau serbuan Katingan!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 152,
+      "date": "Agustus 2042",
+      "atk": "Katingan",
+      "def": "Seruyan",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Preman ormas berseragam loreng oranye saling klaim jatah parkir Indomaret di tugu perbatasan."
+    },
     {
       "round": 151,
       "date": "Juli 2042",
@@ -6131,16 +6137,6 @@
       "elim": "Batang",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Batang Runtuh & Lenyap dari Peta",
       "casusBelli": "Skandal suap vonis bebas 3 hakim perbatasan terbongkar; kardus isi uang miliaran disita berujung perang terbuka antar-daerah."
-    },
-    {
-      "round": 102,
-      "date": "Juni 2038",
-      "atk": "Buton",
-      "def": "Buton Utara",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Warga geram diekspor kabut asap karhutla tiap kemarau lalu melancarkan serangan balasan ke sumber titik api perbatasan."
     }
   ]
 }
