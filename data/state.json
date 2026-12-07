@@ -1,7 +1,7 @@
 {
-  "round": 152,
+  "round": 153,
   "year": 2042,
-  "month": 8,
+  "month": 9,
   "activeFactionsCount": 434,
   "territoryOwner": [
     0,
@@ -5585,40 +5585,40 @@
     }
   ],
   "lastBattle": {
-    "round": 152,
-    "date": "Agustus 2042",
-    "monthNumber": 8,
+    "round": 153,
+    "date": "September 2042",
+    "monthNumber": 9,
     "yearNumber": 2042,
     "atkFaction": {
-      "id": 207,
-      "name": "Katingan",
-      "province": "Kalimantan Tengah",
-      "color": "#9c582b",
+      "id": 51,
+      "name": "Kota Administrasi Jakarta Pusat",
+      "province": "DKI Jakarta",
+      "color": "#2b9c8f",
       "count": 1
     },
     "defFaction": {
-      "id": 214,
-      "name": "Seruyan",
-      "province": "Kalimantan Tengah",
-      "color": "#6734a8",
+      "id": 50,
+      "name": "Kota Administrasi Jakarta Barat",
+      "province": "DKI Jakarta",
+      "color": "#b78338",
       "count": 1
     },
     "atkTerritory": {
-      "id": 207,
-      "name": "Katingan",
-      "province": "Kalimantan Tengah",
+      "id": 51,
+      "name": "Kota Administrasi Jakarta Pusat",
+      "province": "DKI Jakarta",
       "cScreen": [
-        595.1,
-        423.4
+        413.9,
+        559.3
       ]
     },
     "defTerritory": {
-      "id": 214,
-      "name": "Seruyan",
-      "province": "Kalimantan Tengah",
+      "id": 50,
+      "name": "Kota Administrasi Jakarta Barat",
+      "province": "DKI Jakarta",
       "cScreen": [
-        570.6,
-        438.7
+        411.6,
+        558.9
       ]
     },
     "success": false,
@@ -5627,10 +5627,10 @@
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Preman ormas berseragam loreng oranye saling klaim jatah parkir Indomaret di tugu perbatasan.",
-      "story": "Konvoi tempur Katingan dihadang razia Bea Cukai perbatasan yang mengenakan denda pajak impor alutsista sebesar 200%.",
+      "casusBelli": "Kepanikan di kawasan SCBD setelah IHSG anjlok bebas dan aturan bursa FCA bikin investor ritel demo di depan gedung BEI.",
+      "story": "Serangan mendadak Kota Administrasi Jakarta Pusat batal total setelah seluruh pejabat penyerbu mendadak dipanggil KPK untuk klarifikasi LHKPN.",
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Preman ormas berseragam loreng oranye ...] Seruyan sukses menghalau serbuan Katingan!",
+      "bannerText": "🛡️ [PEMICU: Kepanikan di kawasan SCBD setelah IHSG...] Kota Administrasi Jakarta Barat sukses menghalau serbuan Kota Administrasi Jakarta Pusat!",
       "impact": "Kerugian Logistik Penyerbu",
       "atmosphere": "Garnisun Sukses Bertahan"
     }
@@ -5638,6 +5638,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 153,
+      "date": "September 2042",
+      "atk": "Kota Administrasi Jakarta Pusat",
+      "def": "Kota Administrasi Jakarta Barat",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Kepanikan di kawasan SCBD setelah IHSG anjlok bebas dan aturan bursa FCA bikin investor ritel demo di depan gedung BEI."
+    },
     {
       "round": 152,
       "date": "Agustus 2042",
@@ -6127,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Bupati tersinggung karena anggaran perbaikan jalan dialihkan buat sewa mobil dinas paman."
-    },
-    {
-      "round": 103,
-      "date": "Juli 2038",
-      "atk": "Kota Pekalongan",
-      "def": "Batang",
-      "success": true,
-      "elim": "Batang",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Batang Runtuh & Lenyap dari Peta",
-      "casusBelli": "Skandal suap vonis bebas 3 hakim perbatasan terbongkar; kardus isi uang miliaran disita berujung perang terbuka antar-daerah."
     }
   ]
 }
