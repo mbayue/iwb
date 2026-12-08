@@ -1,7 +1,7 @@
 {
-  "round": 155,
+  "round": 156,
   "year": 2042,
-  "month": 11,
+  "month": 12,
   "activeFactionsCount": 432,
   "territoryOwner": [
     0,
@@ -247,7 +247,7 @@
     240,
     241,
     241,
-    243,
+    241,
     244,
     245,
     246,
@@ -2928,7 +2928,7 @@
       "name": "Kota Batam",
       "province": "Kepulauan Riau",
       "color": "#a35b38",
-      "territoryCount": 2,
+      "territoryCount": 3,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -2948,7 +2948,7 @@
       "name": "Lingga",
       "province": "Kepulauan Riau",
       "color": "#922b9c",
-      "territoryCount": 2,
+      "territoryCount": 1,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 155,
-    "date": "November 2042",
-    "monthNumber": 11,
+    "round": 156,
+    "date": "Desember 2042",
+    "monthNumber": 12,
     "yearNumber": 2042,
     "atkFaction": {
-      "id": 178,
-      "name": "Ketapang",
-      "province": "Kalimantan Barat",
-      "color": "#a8343b",
+      "id": 241,
+      "name": "Kota Batam",
+      "province": "Kepulauan Riau",
+      "color": "#a35b38",
       "count": 3
     },
     "defFaction": {
-      "id": 215,
-      "name": "Sukamara",
-      "province": "Kalimantan Tengah",
-      "color": "#bc9834",
-      "count": 0
+      "id": 243,
+      "name": "Lingga",
+      "province": "Kepulauan Riau",
+      "color": "#922b9c",
+      "count": 1
     },
     "atkTerritory": {
-      "id": 178,
-      "name": "Ketapang",
-      "province": "Kalimantan Barat",
+      "id": 241,
+      "name": "Kota Batam",
+      "province": "Kepulauan Riau",
       "cScreen": [
-        523.9,
-        424.4
+        333,
+        349.4
       ]
     },
     "defTerritory": {
-      "id": 215,
-      "name": "Sukamara",
-      "province": "Kalimantan Tengah",
+      "id": 243,
+      "name": "Lingga",
+      "province": "Kepulauan Riau",
       "cScreen": [
-        541.2,
-        453.4
+        346.5,
+        382.6
       ]
     },
     "success": true,
-    "eliminated": {
-      "id": 215,
-      "name": "Sukamara",
-      "province": "Kalimantan Tengah"
-    },
+    "eliminated": null,
     "activeFactionsCount": 432,
     "gameOver": false,
     "winner": null,
     "warReport": {
       "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut.",
-      "story": "Armada kapal pendarat Ketapang menyamar sebagai rombongan ziarah wali sanga dan sukses merapat di pelabuhan Sukamara. Sebelum satpol PP sadar, seluruh dermaga dan pos karcis telah diambil alih.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Sukamara resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Sukamara resmi disita dan diubah jadi gerai Mie Gacoan cabang Ketapang!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sukamara Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Sengketa kepemilikan karang pulau tak ...] Ketapang menjebol Sukamara! 💀 Sukamara RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "story": "Pasukan marinir Kota Batam menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Lingga berhasil diamankan.",
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "bannerText": "⚔️ [PEMICU: Sengketa kepemilikan karang pulau tak ...] Kota Batam berhasil menaklukkan sektor Lingga!",
+      "impact": "Wilayah Berpindah Tangan",
+      "atmosphere": "Penyerbuan Berhasil"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 156,
+      "date": "Desember 2042",
+      "atk": "Kota Batam",
+      "def": "Lingga",
+      "success": true,
+      "elim": null,
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
+    },
     {
       "round": 155,
       "date": "November 2042",
@@ -6131,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Pungli karcis masuk pulau wisata pantai pasir putih naik 5 kali lipat secara sepihak."
-    },
-    {
-      "round": 106,
-      "date": "Oktober 2038",
-      "atk": "Pesisir Selatan",
-      "def": "Solok",
-      "success": true,
-      "elim": "Solok",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Solok Runtuh & Lenyap dari Peta",
-      "casusBelli": "Sengketa jalur zonasi PPDB sekolah favorit yang membuat anak bupati terlempar ke sekolah swasta."
     }
   ]
 }
