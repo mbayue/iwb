@@ -1,8 +1,8 @@
 {
-  "round": 157,
+  "round": 158,
   "year": 2043,
-  "month": 1,
-  "activeFactionsCount": 431,
+  "month": 2,
+  "activeFactionsCount": 430,
   "territoryOwner": [
     0,
     1,
@@ -32,7 +32,7 @@
     27,
     26,
     27,
-    28,
+    29,
     29,
     30,
     31,
@@ -798,17 +798,17 @@
       "name": "Karangasem",
       "province": "Bali",
       "color": "#4d3c9f",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 158,
+      "eliminatedBy": 29
     },
     {
       "id": 29,
       "name": "Klungkung",
       "province": "Bali",
       "color": "#b3733d",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 157,
-    "date": "Januari 2043",
-    "monthNumber": 1,
+    "round": 158,
+    "date": "Februari 2043",
+    "monthNumber": 2,
     "yearNumber": 2043,
     "atkFaction": {
-      "id": 318,
-      "name": "Mamberamo Raya",
-      "province": "Papua",
-      "color": "#2f9882",
+      "id": 29,
+      "name": "Klungkung",
+      "province": "Bali",
+      "color": "#b3733d",
       "count": 2
     },
     "defFaction": {
-      "id": 340,
-      "name": "Tolikara",
-      "province": "Papua Pegunungan",
-      "color": "#9f3c8a",
+      "id": 28,
+      "name": "Karangasem",
+      "province": "Bali",
+      "color": "#4d3c9f",
       "count": 0
     },
     "atkTerritory": {
-      "id": 318,
-      "name": "Mamberamo Raya",
-      "province": "Papua",
+      "id": 29,
+      "name": "Klungkung",
+      "province": "Bali",
       "cScreen": [
-        1336.4,
-        453.1
+        668.9,
+        631.6
       ]
     },
     "defTerritory": {
-      "id": 340,
-      "name": "Tolikara",
-      "province": "Papua Pegunungan",
+      "id": 28,
+      "name": "Karangasem",
+      "province": "Bali",
       "cScreen": [
-        1346.3,
-        475.5
+        670.3,
+        624.7
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 340,
-      "name": "Tolikara",
-      "province": "Papua Pegunungan"
+      "id": 28,
+      "name": "Karangasem",
+      "province": "Bali"
     },
-    "activeFactionsCount": 431,
+    "activeFactionsCount": 430,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Antrean tiket kapal feri ASDP macet horor 24 jam di dermaga pelabuhan penyeberangan.",
-      "story": "Pasukan marinir Mamberamo Raya menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Tolikara berhasil diamankan.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Tolikara resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Tolikara resmi disita dan diubah jadi gerai Mie Gacoan cabang Mamberamo Raya!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Tolikara Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Antrean tiket kapal feri ASDP macet ho...] Mamberamo Raya menjebol Tolikara! 💀 Tolikara RUNTUH!",
+      "casusBelli": "Razia iPhone 16 selundupan tanpa sertifikasi TKDN di pos batas yang disita buat dipakai anak camat.",
+      "story": "Konvoi pick-up dan motor brong Klungkung menerobos gerbang batas teritorial Karangasem saat subuh. Pasukan pertahanan Karangasem tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.\n\n💀 NASIB AKHIR:\nSeluruh kantor dinas Karangasem terkepung kabut asap karhutla level berbahaya; aparatur pemda mengungsi permanen menyerahkan kekuasaan kota ke Klungkung!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Karangasem Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Razia iPhone 16 selundupan tanpa serti...] Klungkung menjebol Karangasem! 💀 Karangasem RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 158,
+      "date": "Februari 2043",
+      "atk": "Klungkung",
+      "def": "Karangasem",
+      "success": true,
+      "elim": "Karangasem",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Karangasem Runtuh & Lenyap dari Peta",
+      "casusBelli": "Razia iPhone 16 selundupan tanpa sertifikasi TKDN di pos batas yang disita buat dipakai anak camat."
+    },
     {
       "round": 157,
       "date": "Januari 2043",
@@ -6131,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
       "casusBelli": "Sengketa jatah impor gula dan kuota beras Bulog yang malah ditimbun di gudang pupuk bupati."
-    },
-    {
-      "round": 108,
-      "date": "Desember 2038",
-      "atk": "Gianyar",
-      "def": "Kota Denpasar",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Pasukan penyerbu marah besar kena potongan Tapera dan rencana PPN naik 12%, lalu melampiaskannya ke kota sebelah."
     }
   ]
 }
