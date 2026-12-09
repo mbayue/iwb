@@ -1,8 +1,8 @@
 {
-  "round": 156,
-  "year": 2042,
-  "month": 12,
-  "activeFactionsCount": 432,
+  "round": 157,
+  "year": 2043,
+  "month": 1,
+  "activeFactionsCount": 431,
   "territoryOwner": [
     0,
     1,
@@ -344,7 +344,7 @@
     337,
     338,
     339,
-    340,
+    318,
     339,
     342,
     343,
@@ -3698,7 +3698,7 @@
       "name": "Mamberamo Raya",
       "province": "Papua",
       "color": "#2f9882",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -3918,10 +3918,10 @@
       "name": "Tolikara",
       "province": "Papua Pegunungan",
       "color": "#9f3c8a",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 157,
+      "eliminatedBy": 318
     },
     {
       "id": 341,
@@ -5585,59 +5585,73 @@
     }
   ],
   "lastBattle": {
-    "round": 156,
-    "date": "Desember 2042",
-    "monthNumber": 12,
-    "yearNumber": 2042,
+    "round": 157,
+    "date": "Januari 2043",
+    "monthNumber": 1,
+    "yearNumber": 2043,
     "atkFaction": {
-      "id": 241,
-      "name": "Kota Batam",
-      "province": "Kepulauan Riau",
-      "color": "#a35b38",
-      "count": 3
+      "id": 318,
+      "name": "Mamberamo Raya",
+      "province": "Papua",
+      "color": "#2f9882",
+      "count": 2
     },
     "defFaction": {
-      "id": 243,
-      "name": "Lingga",
-      "province": "Kepulauan Riau",
-      "color": "#922b9c",
-      "count": 1
+      "id": 340,
+      "name": "Tolikara",
+      "province": "Papua Pegunungan",
+      "color": "#9f3c8a",
+      "count": 0
     },
     "atkTerritory": {
-      "id": 241,
-      "name": "Kota Batam",
-      "province": "Kepulauan Riau",
+      "id": 318,
+      "name": "Mamberamo Raya",
+      "province": "Papua",
       "cScreen": [
-        333,
-        349.4
+        1336.4,
+        453.1
       ]
     },
     "defTerritory": {
-      "id": 243,
-      "name": "Lingga",
-      "province": "Kepulauan Riau",
+      "id": 340,
+      "name": "Tolikara",
+      "province": "Papua Pegunungan",
       "cScreen": [
-        346.5,
-        382.6
+        1346.3,
+        475.5
       ]
     },
     "success": true,
-    "eliminated": null,
-    "activeFactionsCount": 432,
+    "eliminated": {
+      "id": 340,
+      "name": "Tolikara",
+      "province": "Papua Pegunungan"
+    },
+    "activeFactionsCount": 431,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut.",
-      "story": "Pasukan marinir Kota Batam menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Lingga berhasil diamankan.",
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "bannerText": "⚔️ [PEMICU: Sengketa kepemilikan karang pulau tak ...] Kota Batam berhasil menaklukkan sektor Lingga!",
-      "impact": "Wilayah Berpindah Tangan",
-      "atmosphere": "Penyerbuan Berhasil"
+      "casusBelli": "Antrean tiket kapal feri ASDP macet horor 24 jam di dermaga pelabuhan penyeberangan.",
+      "story": "Pasukan marinir Mamberamo Raya menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Tolikara berhasil diamankan.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Tolikara resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Tolikara resmi disita dan diubah jadi gerai Mie Gacoan cabang Mamberamo Raya!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Tolikara Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Antrean tiket kapal feri ASDP macet ho...] Mamberamo Raya menjebol Tolikara! 💀 Tolikara RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 157,
+      "date": "Januari 2043",
+      "atk": "Mamberamo Raya",
+      "def": "Tolikara",
+      "success": true,
+      "elim": "Tolikara",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Tolikara Runtuh & Lenyap dari Peta",
+      "casusBelli": "Antrean tiket kapal feri ASDP macet horor 24 jam di dermaga pelabuhan penyeberangan."
+    },
     {
       "round": 156,
       "date": "Desember 2042",
@@ -6127,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Pasukan penyerbu marah besar kena potongan Tapera dan rencana PPN naik 12%, lalu melampiaskannya ke kota sebelah."
-    },
-    {
-      "round": 107,
-      "date": "November 2038",
-      "atk": "Natuna",
-      "def": "Kepulauan Anambas",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Pungli karcis masuk pulau wisata pantai pasir putih naik 5 kali lipat secara sepihak."
     }
   ]
 }
