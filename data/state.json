@@ -1,8 +1,8 @@
 {
-  "round": 158,
+  "round": 159,
   "year": 2043,
-  "month": 2,
-  "activeFactionsCount": 430,
+  "month": 3,
+  "activeFactionsCount": 429,
   "territoryOwner": [
     0,
     1,
@@ -77,7 +77,7 @@
     70,
     71,
     72,
-    73,
+    66,
     74,
     243,
     76,
@@ -1178,7 +1178,7 @@
       "name": "Batanghari",
       "province": "Jambi",
       "color": "#7d982f",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -1248,10 +1248,10 @@
       "name": "Sarolangun",
       "province": "Jambi",
       "color": "#a33883",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 159,
+      "eliminatedBy": 66
     },
     {
       "id": 74,
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 158,
-    "date": "Februari 2043",
-    "monthNumber": 2,
+    "round": 159,
+    "date": "Maret 2043",
+    "monthNumber": 3,
     "yearNumber": 2043,
     "atkFaction": {
-      "id": 29,
-      "name": "Klungkung",
-      "province": "Bali",
-      "color": "#b3733d",
+      "id": 66,
+      "name": "Batanghari",
+      "province": "Jambi",
+      "color": "#7d982f",
       "count": 2
     },
     "defFaction": {
-      "id": 28,
-      "name": "Karangasem",
-      "province": "Bali",
-      "color": "#4d3c9f",
+      "id": 73,
+      "name": "Sarolangun",
+      "province": "Jambi",
+      "color": "#a33883",
       "count": 0
     },
     "atkTerritory": {
-      "id": 29,
-      "name": "Klungkung",
-      "province": "Bali",
+      "id": 66,
+      "name": "Batanghari",
+      "province": "Jambi",
       "cScreen": [
-        668.9,
-        631.6
+        304.6,
+        430
       ]
     },
     "defTerritory": {
-      "id": 28,
-      "name": "Karangasem",
-      "province": "Bali",
+      "id": 73,
+      "name": "Sarolangun",
+      "province": "Jambi",
       "cScreen": [
-        670.3,
-        624.7
+        289.8,
+        445.8
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 28,
-      "name": "Karangasem",
-      "province": "Bali"
+      "id": 73,
+      "name": "Sarolangun",
+      "province": "Jambi"
     },
-    "activeFactionsCount": 430,
+    "activeFactionsCount": 429,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Razia iPhone 16 selundupan tanpa sertifikasi TKDN di pos batas yang disita buat dipakai anak camat.",
-      "story": "Konvoi pick-up dan motor brong Klungkung menerobos gerbang batas teritorial Karangasem saat subuh. Pasukan pertahanan Karangasem tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.\n\n💀 NASIB AKHIR:\nSeluruh kantor dinas Karangasem terkepung kabut asap karhutla level berbahaya; aparatur pemda mengungsi permanen menyerahkan kekuasaan kota ke Klungkung!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Karangasem Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Razia iPhone 16 selundupan tanpa serti...] Klungkung menjebol Karangasem! 💀 Karangasem RUNTUH!",
+      "casusBelli": "Sengketa jalur zonasi PPDB sekolah favorit yang membuat anak bupati terlempar ke sekolah swasta.",
+      "story": "Pasukan elit Batanghari melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Sarolangun kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.\n\n💀 NASIB AKHIR:\nBupati Sarolangun diciduk tim Kejaksaan Agung bersama sitaan brankas uang tunai 1 triliun dan 51 kg emas batangan di balik kasur! Faksi Sarolangun resmi BUBAR dan disita negara!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sarolangun Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Sengketa jalur zonasi PPDB sekolah fav...] Batanghari menjebol Sarolangun! 💀 Sarolangun RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 159,
+      "date": "Maret 2043",
+      "atk": "Batanghari",
+      "def": "Sarolangun",
+      "success": true,
+      "elim": "Sarolangun",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sarolangun Runtuh & Lenyap dari Peta",
+      "casusBelli": "Sengketa jalur zonasi PPDB sekolah favorit yang membuat anak bupati terlempar ke sekolah swasta."
+    },
     {
       "round": 158,
       "date": "Februari 2043",
@@ -6131,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Warga Depok mendeklarasikan aneksasi wilayah setelah seekor babi ngepet kabur melintasi batas kota."
-    },
-    {
-      "round": 109,
-      "date": "Januari 2039",
-      "atk": "Sukabumi",
-      "def": "Serang",
-      "success": true,
-      "elim": null,
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "casusBelli": "Sengketa jatah impor gula dan kuota beras Bulog yang malah ditimbun di gudang pupuk bupati."
     }
   ]
 }
