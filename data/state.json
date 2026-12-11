@@ -1,8 +1,8 @@
 {
-  "round": 159,
+  "round": 160,
   "year": 2043,
-  "month": 3,
-  "activeFactionsCount": 429,
+  "month": 4,
+  "activeFactionsCount": 428,
   "territoryOwner": [
     0,
     1,
@@ -257,7 +257,7 @@
     250,
     251,
     252,
-    253,
+    256,
     254,
     255,
     256,
@@ -3048,10 +3048,10 @@
       "name": "Pesawaran",
       "province": "Lampung",
       "color": "#384ba3",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 160,
+      "eliminatedBy": 256
     },
     {
       "id": 254,
@@ -3078,7 +3078,7 @@
       "name": "Tanggamus",
       "province": "Lampung",
       "color": "#813c9f",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 159,
-    "date": "Maret 2043",
-    "monthNumber": 3,
+    "round": 160,
+    "date": "April 2043",
+    "monthNumber": 4,
     "yearNumber": 2043,
     "atkFaction": {
-      "id": 66,
-      "name": "Batanghari",
-      "province": "Jambi",
-      "color": "#7d982f",
+      "id": 256,
+      "name": "Tanggamus",
+      "province": "Lampung",
+      "color": "#813c9f",
       "count": 2
     },
     "defFaction": {
-      "id": 73,
-      "name": "Sarolangun",
-      "province": "Jambi",
-      "color": "#a33883",
+      "id": 253,
+      "name": "Pesawaran",
+      "province": "Lampung",
+      "color": "#384ba3",
       "count": 0
     },
     "atkTerritory": {
-      "id": 66,
-      "name": "Batanghari",
-      "province": "Jambi",
+      "id": 256,
+      "name": "Tanggamus",
+      "province": "Lampung",
       "cScreen": [
-        304.6,
-        430
+        352,
+        540.4
       ]
     },
     "defTerritory": {
-      "id": 73,
-      "name": "Sarolangun",
-      "province": "Jambi",
+      "id": 253,
+      "name": "Pesawaran",
+      "province": "Lampung",
       "cScreen": [
-        289.8,
-        445.8
+        363.5,
+        537.6
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 73,
-      "name": "Sarolangun",
-      "province": "Jambi"
+      "id": 253,
+      "name": "Pesawaran",
+      "province": "Lampung"
     },
-    "activeFactionsCount": 429,
+    "activeFactionsCount": 428,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa jalur zonasi PPDB sekolah favorit yang membuat anak bupati terlempar ke sekolah swasta.",
-      "story": "Pasukan elit Batanghari melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Sarolangun kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.\n\n💀 NASIB AKHIR:\nBupati Sarolangun diciduk tim Kejaksaan Agung bersama sitaan brankas uang tunai 1 triliun dan 51 kg emas batangan di balik kasur! Faksi Sarolangun resmi BUBAR dan disita negara!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sarolangun Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Sengketa jalur zonasi PPDB sekolah fav...] Batanghari menjebol Sarolangun! 💀 Sarolangun RUNTUH!",
+      "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah.",
+      "story": "Laskar Tanggamus memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Pesawaran. Tanpa stok sambal dan amunisi cadangan, garnisun Pesawaran lumpuh total dan menyatakan menyerah sukarela.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Pesawaran resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Pesawaran resmi disita dan diubah jadi gerai Mie Gacoan cabang Tanggamus!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Pesawaran Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Kurs Rupiah anjlok melemah tembus 17.0...] Tanggamus menjebol Pesawaran! 💀 Pesawaran RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 160,
+      "date": "April 2043",
+      "atk": "Tanggamus",
+      "def": "Pesawaran",
+      "success": true,
+      "elim": "Pesawaran",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Pesawaran Runtuh & Lenyap dari Peta",
+      "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah."
+    },
     {
       "round": 159,
       "date": "Maret 2043",
@@ -6131,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
       "casusBelli": "Antrean kapal feri Ketapang-Gilimanuk macet 18 jam gara-gara sistem tiket online servernya down."
-    },
-    {
-      "round": 110,
-      "date": "Februari 2039",
-      "atk": "Kota Administrasi Jakarta Timur",
-      "def": "Kota Depok",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Warga Depok mendeklarasikan aneksasi wilayah setelah seekor babi ngepet kabur melintasi batas kota."
     }
   ]
 }
