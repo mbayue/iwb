@@ -1,8 +1,8 @@
 {
-  "round": 160,
+  "round": 161,
   "year": 2043,
-  "month": 4,
-  "activeFactionsCount": 428,
+  "month": 5,
+  "activeFactionsCount": 427,
   "territoryOwner": [
     0,
     1,
@@ -279,7 +279,7 @@
     272,
     273,
     279,
-    275,
+    434,
     276,
     277,
     278,
@@ -3268,10 +3268,10 @@
       "name": "Halmahera Utara",
       "province": "Maluku Utara",
       "color": "#bc5534",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 161,
+      "eliminatedBy": 434
     },
     {
       "id": 276,
@@ -4858,7 +4858,7 @@
       "name": "Kota Bitung",
       "province": "Sulawesi Utara",
       "color": "#8a38b7",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 160,
-    "date": "April 2043",
-    "monthNumber": 4,
+    "round": 161,
+    "date": "Mei 2043",
+    "monthNumber": 5,
     "yearNumber": 2043,
     "atkFaction": {
-      "id": 256,
-      "name": "Tanggamus",
-      "province": "Lampung",
-      "color": "#813c9f",
+      "id": 434,
+      "name": "Kota Bitung",
+      "province": "Sulawesi Utara",
+      "color": "#8a38b7",
       "count": 2
     },
     "defFaction": {
-      "id": 253,
-      "name": "Pesawaran",
-      "province": "Lampung",
-      "color": "#384ba3",
+      "id": 275,
+      "name": "Halmahera Utara",
+      "province": "Maluku Utara",
+      "color": "#bc5534",
       "count": 0
     },
     "atkTerritory": {
-      "id": 256,
-      "name": "Tanggamus",
-      "province": "Lampung",
+      "id": 434,
+      "name": "Kota Bitung",
+      "province": "Sulawesi Utara",
       "cScreen": [
-        352,
-        540.4
+        954.3,
+        332.8
       ]
     },
     "defTerritory": {
-      "id": 253,
-      "name": "Pesawaran",
-      "province": "Lampung",
+      "id": 275,
+      "name": "Halmahera Utara",
+      "province": "Maluku Utara",
       "cScreen": [
-        363.5,
-        537.6
+        1032.6,
+        331.5
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 253,
-      "name": "Pesawaran",
-      "province": "Lampung"
+      "id": 275,
+      "name": "Halmahera Utara",
+      "province": "Maluku Utara"
     },
-    "activeFactionsCount": 428,
+    "activeFactionsCount": 427,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah.",
-      "story": "Laskar Tanggamus memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Pesawaran. Tanpa stok sambal dan amunisi cadangan, garnisun Pesawaran lumpuh total dan menyatakan menyerah sukarela.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Pesawaran resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Pesawaran resmi disita dan diubah jadi gerai Mie Gacoan cabang Tanggamus!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Pesawaran Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Kurs Rupiah anjlok melemah tembus 17.0...] Tanggamus menjebol Pesawaran! 💀 Pesawaran RUNTUH!",
+      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut.",
+      "story": "Pasukan marinir Kota Bitung menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Halmahera Utara berhasil diamankan.\n\n💀 NASIB AKHIR:\nFaksi Halmahera Utara resmi BUBAR! Seluruh warga Halmahera Utara kini wajib ganti KTP, bayar retribusi ke dinasti Kota Bitung, dan dilarang membanggakan kuliner asalnya.",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Halmahera Utara Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Sengketa kepemilikan karang pulau tak ...] Kota Bitung menjebol Halmahera Utara! 💀 Halmahera Utara RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 161,
+      "date": "Mei 2043",
+      "atk": "Kota Bitung",
+      "def": "Halmahera Utara",
+      "success": true,
+      "elim": "Halmahera Utara",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Halmahera Utara Runtuh & Lenyap dari Peta",
+      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
+    },
     {
       "round": 160,
       "date": "April 2043",
@@ -6131,16 +6141,6 @@
       "elim": "Wajo",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Wajo Runtuh & Lenyap dari Peta",
       "casusBelli": "Konflik pecah akibat parade Sound Horeg 100.000 watt yang merontokkan genteng warga perbatasan."
-    },
-    {
-      "round": 111,
-      "date": "Maret 2039",
-      "atk": "Jembrana",
-      "def": "Buleleng",
-      "success": true,
-      "elim": null,
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "casusBelli": "Antrean kapal feri Ketapang-Gilimanuk macet 18 jam gara-gara sistem tiket online servernya down."
     }
   ]
 }
