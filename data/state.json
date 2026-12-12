@@ -1,7 +1,7 @@
 {
-  "round": 161,
+  "round": 162,
   "year": 2043,
-  "month": 5,
+  "month": 6,
   "activeFactionsCount": 427,
   "territoryOwner": [
     0,
@@ -348,7 +348,7 @@
     339,
     342,
     343,
-    346,
+    339,
     345,
     346,
     347,
@@ -3908,7 +3908,7 @@
       "name": "Pegunungan Bintang",
       "province": "Papua Pegunungan",
       "color": "#2b9c93",
-      "territoryCount": 2,
+      "territoryCount": 3,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -3978,7 +3978,7 @@
       "name": "Merauke",
       "province": "Papua Selatan",
       "color": "#a8a334",
-      "territoryCount": 2,
+      "territoryCount": 1,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 161,
-    "date": "Mei 2043",
-    "monthNumber": 5,
+    "round": 162,
+    "date": "Juni 2043",
+    "monthNumber": 6,
     "yearNumber": 2043,
     "atkFaction": {
-      "id": 434,
-      "name": "Kota Bitung",
-      "province": "Sulawesi Utara",
-      "color": "#8a38b7",
-      "count": 2
+      "id": 339,
+      "name": "Pegunungan Bintang",
+      "province": "Papua Pegunungan",
+      "color": "#2b9c93",
+      "count": 3
     },
     "defFaction": {
-      "id": 275,
-      "name": "Halmahera Utara",
-      "province": "Maluku Utara",
-      "color": "#bc5534",
-      "count": 0
+      "id": 346,
+      "name": "Merauke",
+      "province": "Papua Selatan",
+      "color": "#a8a334",
+      "count": 1
     },
     "atkTerritory": {
-      "id": 434,
-      "name": "Kota Bitung",
-      "province": "Sulawesi Utara",
+      "id": 339,
+      "name": "Pegunungan Bintang",
+      "province": "Papua Pegunungan",
       "cScreen": [
-        954.3,
-        332.8
+        1403.9,
+        503.1
       ]
     },
     "defTerritory": {
-      "id": 275,
-      "name": "Halmahera Utara",
-      "province": "Maluku Utara",
+      "id": 344,
+      "name": "Boven Digoel",
+      "province": "Papua Selatan",
       "cScreen": [
-        1032.6,
-        331.5
+        1401.6,
+        561.1
       ]
     },
     "success": true,
-    "eliminated": {
-      "id": 275,
-      "name": "Halmahera Utara",
-      "province": "Maluku Utara"
-    },
+    "eliminated": null,
     "activeFactionsCount": 427,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut.",
-      "story": "Pasukan marinir Kota Bitung menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Halmahera Utara berhasil diamankan.\n\n💀 NASIB AKHIR:\nFaksi Halmahera Utara resmi BUBAR! Seluruh warga Halmahera Utara kini wajib ganti KTP, bayar retribusi ke dinasti Kota Bitung, dan dilarang membanggakan kuliner asalnya.",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Halmahera Utara Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Sengketa kepemilikan karang pulau tak ...] Kota Bitung menjebol Halmahera Utara! 💀 Halmahera Utara RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Pungli karcis masuk pulau wisata pantai pasir putih naik 5 kali lipat secara sepihak.",
+      "story": "Pasukan marinir Pegunungan Bintang menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Boven Digoel berhasil diamankan.",
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "bannerText": "⚔️ [PEMICU: Pungli karcis masuk pulau wisata panta...] Pegunungan Bintang berhasil menaklukkan sektor Boven Digoel!",
+      "impact": "Wilayah Berpindah Tangan",
+      "atmosphere": "Penyerbuan Berhasil"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 162,
+      "date": "Juni 2043",
+      "atk": "Pegunungan Bintang",
+      "def": "Boven Digoel",
+      "success": true,
+      "elim": null,
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "casusBelli": "Pungli karcis masuk pulau wisata pantai pasir putih naik 5 kali lipat secara sepihak."
+    },
     {
       "round": 161,
       "date": "Mei 2043",
@@ -6131,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
       "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita."
-    },
-    {
-      "round": 112,
-      "date": "April 2039",
-      "atk": "Sidenreng Rappang",
-      "def": "Wajo",
-      "success": true,
-      "elim": "Wajo",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Wajo Runtuh & Lenyap dari Peta",
-      "casusBelli": "Konflik pecah akibat parade Sound Horeg 100.000 watt yang merontokkan genteng warga perbatasan."
     }
   ]
 }
