@@ -1,7 +1,7 @@
 {
-  "round": 163,
+  "round": 164,
   "year": 2043,
-  "month": 7,
+  "month": 8,
   "activeFactionsCount": 426,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 163,
-    "date": "Juli 2043",
-    "monthNumber": 7,
+    "round": 164,
+    "date": "Agustus 2043",
+    "monthNumber": 8,
     "yearNumber": 2043,
     "atkFaction": {
-      "id": 480,
-      "name": "Humbang Hasundutan",
-      "province": "Sumatera Utara",
-      "color": "#37903c",
-      "count": 4
+      "id": 279,
+      "name": "Pulau Morotai",
+      "province": "Maluku Utara",
+      "color": "#2b6e9c",
+      "count": 2
     },
     "defFaction": {
-      "id": 506,
-      "name": "Toba",
-      "province": "Sumatera Utara",
-      "color": "#65b738",
-      "count": 0
+      "id": 278,
+      "name": "Kota Tidore Kepulauan",
+      "province": "Maluku Utara",
+      "color": "#a8b738",
+      "count": 1
     },
     "atkTerritory": {
-      "id": 500,
-      "name": "Samosir",
-      "province": "Sumatera Utara",
+      "id": 274,
+      "name": "Halmahera Timur",
+      "province": "Maluku Utara",
       "cScreen": [
-        174.8,
-        302.6
+        1047.7,
+        349.6
       ]
     },
     "defTerritory": {
-      "id": 506,
-      "name": "Toba",
-      "province": "Sumatera Utara",
+      "id": 278,
+      "name": "Kota Tidore Kepulauan",
+      "province": "Maluku Utara",
       "cScreen": [
-        188.9,
-        306
+        1028.5,
+        363.3
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 506,
-      "name": "Toba",
-      "province": "Sumatera Utara"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 426,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Pasukan penyerbu marah besar kena potongan Tapera dan rencana PPN naik 12%, lalu melampiaskannya ke kota sebelah.",
-      "story": "Laskar Humbang Hasundutan memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Toba. Tanpa stok sambal dan amunisi cadangan, garnisun Toba lumpuh total dan menyatakan menyerah sukarela.\n\n💀 NASIB AKHIR:\nGelar kehormatan bupati Toba dicabut kampus, aset rekening dibekukan PPATK, dan wilayah Toba resmi diambil alih oleh Humbang Hasundutan!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Toba Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Pasukan penyerbu marah besar kena poto...] Humbang Hasundutan menjebol Toba! 💀 Toba RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "IHSG bursa anjlok parah hingga trading halt BEI, pialang saham panik dan melampiaskannya dengan menyerbu kota sebelah.",
+      "story": "Operasi invasi Pulau Morotai macet total karena harga bensin impor melambung tinggi akibat kurs Rupiah jebol, membuat konvoi mogok massal di SPBU.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: IHSG bursa anjlok parah hingga trading...] Kota Tidore Kepulauan sukses menghalau serbuan Pulau Morotai!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 164,
+      "date": "Agustus 2043",
+      "atk": "Pulau Morotai",
+      "def": "Kota Tidore Kepulauan",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "IHSG bursa anjlok parah hingga trading halt BEI, pialang saham panik dan melampiaskannya dengan menyerbu kota sebelah."
+    },
     {
       "round": 163,
       "date": "Juli 2043",
@@ -6131,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
       "casusBelli": "Warga geram diekspor kabut asap karhutla tiap kemarau lalu melancarkan serangan balasan ke sumber titik api perbatasan."
-    },
-    {
-      "round": 114,
-      "date": "Juni 2039",
-      "atk": "Ngawi",
-      "def": "Grobogan",
-      "success": true,
-      "elim": null,
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita."
     }
   ]
 }
