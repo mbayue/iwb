@@ -1,8 +1,8 @@
 {
-  "round": 162,
+  "round": 163,
   "year": 2043,
-  "month": 6,
-  "activeFactionsCount": 427,
+  "month": 7,
+  "activeFactionsCount": 426,
   "territoryOwner": [
     0,
     1,
@@ -510,7 +510,7 @@
     503,
     504,
     505,
-    506
+    480
   ],
   "factions": [
     {
@@ -5318,7 +5318,7 @@
       "name": "Humbang Hasundutan",
       "province": "Sumatera Utara",
       "color": "#37903c",
-      "territoryCount": 3,
+      "territoryCount": 4,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5578,66 +5578,80 @@
       "name": "Toba",
       "province": "Sumatera Utara",
       "color": "#65b738",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 163,
+      "eliminatedBy": 480
     }
   ],
   "lastBattle": {
-    "round": 162,
-    "date": "Juni 2043",
-    "monthNumber": 6,
+    "round": 163,
+    "date": "Juli 2043",
+    "monthNumber": 7,
     "yearNumber": 2043,
     "atkFaction": {
-      "id": 339,
-      "name": "Pegunungan Bintang",
-      "province": "Papua Pegunungan",
-      "color": "#2b9c93",
-      "count": 3
+      "id": 480,
+      "name": "Humbang Hasundutan",
+      "province": "Sumatera Utara",
+      "color": "#37903c",
+      "count": 4
     },
     "defFaction": {
-      "id": 346,
-      "name": "Merauke",
-      "province": "Papua Selatan",
-      "color": "#a8a334",
-      "count": 1
+      "id": 506,
+      "name": "Toba",
+      "province": "Sumatera Utara",
+      "color": "#65b738",
+      "count": 0
     },
     "atkTerritory": {
-      "id": 339,
-      "name": "Pegunungan Bintang",
-      "province": "Papua Pegunungan",
+      "id": 500,
+      "name": "Samosir",
+      "province": "Sumatera Utara",
       "cScreen": [
-        1403.9,
-        503.1
+        174.8,
+        302.6
       ]
     },
     "defTerritory": {
-      "id": 344,
-      "name": "Boven Digoel",
-      "province": "Papua Selatan",
+      "id": 506,
+      "name": "Toba",
+      "province": "Sumatera Utara",
       "cScreen": [
-        1401.6,
-        561.1
+        188.9,
+        306
       ]
     },
     "success": true,
-    "eliminated": null,
-    "activeFactionsCount": 427,
+    "eliminated": {
+      "id": 506,
+      "name": "Toba",
+      "province": "Sumatera Utara"
+    },
+    "activeFactionsCount": 426,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Pungli karcis masuk pulau wisata pantai pasir putih naik 5 kali lipat secara sepihak.",
-      "story": "Pasukan marinir Pegunungan Bintang menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Boven Digoel berhasil diamankan.",
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "bannerText": "⚔️ [PEMICU: Pungli karcis masuk pulau wisata panta...] Pegunungan Bintang berhasil menaklukkan sektor Boven Digoel!",
-      "impact": "Wilayah Berpindah Tangan",
-      "atmosphere": "Penyerbuan Berhasil"
+      "casusBelli": "Pasukan penyerbu marah besar kena potongan Tapera dan rencana PPN naik 12%, lalu melampiaskannya ke kota sebelah.",
+      "story": "Laskar Humbang Hasundutan memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Toba. Tanpa stok sambal dan amunisi cadangan, garnisun Toba lumpuh total dan menyatakan menyerah sukarela.\n\n💀 NASIB AKHIR:\nGelar kehormatan bupati Toba dicabut kampus, aset rekening dibekukan PPATK, dan wilayah Toba resmi diambil alih oleh Humbang Hasundutan!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Toba Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Pasukan penyerbu marah besar kena poto...] Humbang Hasundutan menjebol Toba! 💀 Toba RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 163,
+      "date": "Juli 2043",
+      "atk": "Humbang Hasundutan",
+      "def": "Toba",
+      "success": true,
+      "elim": "Toba",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Toba Runtuh & Lenyap dari Peta",
+      "casusBelli": "Pasukan penyerbu marah besar kena potongan Tapera dan rencana PPN naik 12%, lalu melampiaskannya ke kota sebelah."
+    },
     {
       "round": 162,
       "date": "Juni 2043",
@@ -6123,16 +6137,6 @@
       "date": "Juni 2039",
       "atk": "Ngawi",
       "def": "Grobogan",
-      "success": true,
-      "elim": null,
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita."
-    },
-    {
-      "round": 113,
-      "date": "Mei 2039",
-      "atk": "Grobogan",
-      "def": "Boyolali",
       "success": true,
       "elim": null,
       "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
