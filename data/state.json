@@ -1,7 +1,7 @@
 {
-  "round": 164,
+  "round": 165,
   "year": 2043,
-  "month": 8,
+  "month": 9,
   "activeFactionsCount": 426,
   "territoryOwner": [
     0,
@@ -5585,40 +5585,40 @@
     }
   ],
   "lastBattle": {
-    "round": 164,
-    "date": "Agustus 2043",
-    "monthNumber": 8,
+    "round": 165,
+    "date": "September 2043",
+    "monthNumber": 9,
     "yearNumber": 2043,
     "atkFaction": {
-      "id": 279,
-      "name": "Pulau Morotai",
-      "province": "Maluku Utara",
-      "color": "#2b6e9c",
-      "count": 2
-    },
-    "defFaction": {
-      "id": 278,
-      "name": "Kota Tidore Kepulauan",
-      "province": "Maluku Utara",
-      "color": "#a8b738",
+      "id": 343,
+      "name": "Asmat",
+      "province": "Papua Selatan",
+      "color": "#ac3a2f",
       "count": 1
     },
+    "defFaction": {
+      "id": 339,
+      "name": "Pegunungan Bintang",
+      "province": "Papua Pegunungan",
+      "color": "#2b9c93",
+      "count": 3
+    },
     "atkTerritory": {
-      "id": 274,
-      "name": "Halmahera Timur",
-      "province": "Maluku Utara",
+      "id": 343,
+      "name": "Asmat",
+      "province": "Papua Selatan",
       "cScreen": [
-        1047.7,
-        349.6
+        1351.5,
+        531.3
       ]
     },
     "defTerritory": {
-      "id": 278,
-      "name": "Kota Tidore Kepulauan",
-      "province": "Maluku Utara",
+      "id": 341,
+      "name": "Yahukimo",
+      "province": "Papua Pegunungan",
       "cScreen": [
-        1028.5,
-        363.3
+        1379.4,
+        508.7
       ]
     },
     "success": false,
@@ -5627,10 +5627,10 @@
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "IHSG bursa anjlok parah hingga trading halt BEI, pialang saham panik dan melampiaskannya dengan menyerbu kota sebelah.",
-      "story": "Operasi invasi Pulau Morotai macet total karena harga bensin impor melambung tinggi akibat kurs Rupiah jebol, membuat konvoi mogok massal di SPBU.",
+      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut.",
+      "story": "Upaya pendaratan laut Asmat digagalkan oleh ombak pasang dan hadangan calo tiket kapal penyeberangan Yahukimo yang memaksa bayar tunai.",
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: IHSG bursa anjlok parah hingga trading...] Kota Tidore Kepulauan sukses menghalau serbuan Pulau Morotai!",
+      "bannerText": "🛡️ [PEMICU: Sengketa kepemilikan karang pulau tak ...] Yahukimo sukses menghalau serbuan Asmat!",
       "impact": "Kerugian Logistik Penyerbu",
       "atmosphere": "Garnisun Sukses Bertahan"
     }
@@ -5638,6 +5638,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 165,
+      "date": "September 2043",
+      "atk": "Asmat",
+      "def": "Yahukimo",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
+    },
     {
       "round": 164,
       "date": "Agustus 2043",
@@ -6127,16 +6137,6 @@
       "elim": "Malinau",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Malinau Runtuh & Lenyap dari Peta",
       "casusBelli": "Pungli karcis masuk pulau wisata pantai pasir putih naik 5 kali lipat secara sepihak."
-    },
-    {
-      "round": 115,
-      "date": "Juli 2039",
-      "atk": "Brebes",
-      "def": "Cilacap",
-      "success": true,
-      "elim": null,
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "casusBelli": "Warga geram diekspor kabut asap karhutla tiap kemarau lalu melancarkan serangan balasan ke sumber titik api perbatasan."
     }
   ]
 }
