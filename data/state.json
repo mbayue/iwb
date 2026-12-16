@@ -1,8 +1,8 @@
 {
-  "round": 167,
+  "round": 168,
   "year": 2043,
-  "month": 11,
-  "activeFactionsCount": 424,
+  "month": 12,
+  "activeFactionsCount": 423,
   "territoryOwner": [
     0,
     1,
@@ -455,7 +455,7 @@
     448,
     449,
     450,
-    451,
+    446,
     452,
     453,
     454,
@@ -4978,7 +4978,7 @@
       "name": "Kota Pariaman",
       "province": "Sumatera Barat",
       "color": "#38b74a",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5028,10 +5028,10 @@
       "name": "Padang Pariaman",
       "province": "Sumatera Barat",
       "color": "#61ac2f",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 168,
+      "eliminatedBy": 446
     },
     {
       "id": 452,
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 167,
-    "date": "November 2043",
-    "monthNumber": 11,
+    "round": 168,
+    "date": "Desember 2043",
+    "monthNumber": 12,
     "yearNumber": 2043,
     "atkFaction": {
-      "id": 137,
-      "name": "Wonosobo",
-      "province": "Jawa Tengah",
-      "color": "#40b33d",
+      "id": 446,
+      "name": "Kota Pariaman",
+      "province": "Sumatera Barat",
+      "color": "#38b74a",
       "count": 2
     },
     "defFaction": {
-      "id": 129,
-      "name": "Purworejo",
-      "province": "Jawa Tengah",
-      "color": "#569433",
+      "id": 451,
+      "name": "Padang Pariaman",
+      "province": "Sumatera Barat",
+      "color": "#61ac2f",
       "count": 0
     },
     "atkTerritory": {
-      "id": 137,
-      "name": "Wonosobo",
-      "province": "Jawa Tengah",
+      "id": 446,
+      "name": "Kota Pariaman",
+      "province": "Sumatera Barat",
       "cScreen": [
-        504,
-        595.5
+        216.3,
+        395.1
       ]
     },
     "defTerritory": {
-      "id": 129,
-      "name": "Purworejo",
-      "province": "Jawa Tengah",
+      "id": 451,
+      "name": "Padang Pariaman",
+      "province": "Sumatera Barat",
       "cScreen": [
-        506.8,
-        604.1
+        220,
+        393.6
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 129,
-      "name": "Purworejo",
-      "province": "Jawa Tengah"
+      "id": 451,
+      "name": "Padang Pariaman",
+      "province": "Sumatera Barat"
     },
-    "activeFactionsCount": 424,
+    "activeFactionsCount": 423,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Pejabat perbatasan dipaksa ikut retret ala Akmil Magelang dan push-up di tengah sawah berlumpur.",
-      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Wonosobo sukses merebut tugu perbatasan dan gedung dinas Purworejo. Bendera Purworejo diturunkan dan diganti bendera kejayaan Wonosobo.\n\n💀 NASIB AKHIR:\nBupati Purworejo diciduk tim Kejaksaan Agung bersama sitaan brankas uang tunai 1 triliun dan 51 kg emas batangan di balik kasur! Faksi Purworejo resmi BUBAR dan disita negara!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Purworejo Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Pejabat perbatasan dipaksa ikut retret...] Wonosobo menjebol Purworejo! 💀 Purworejo RUNTUH!",
+      "casusBelli": "Kabel fiber optic WiFi perbatasan putus tersangkut truk kontainer ODOL (Over Dimension Over Load).",
+      "story": "Konvoi pick-up dan motor brong Kota Pariaman menerobos gerbang batas teritorial Padang Pariaman saat subuh. Pasukan pertahanan Padang Pariaman tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.\n\n💀 NASIB AKHIR:\nSeluruh kantor dinas Padang Pariaman terkepung kabut asap karhutla level berbahaya; aparatur pemda mengungsi permanen menyerahkan kekuasaan kota ke Kota Pariaman!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Padang Pariaman Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Kabel fiber optic WiFi perbatasan putu...] Kota Pariaman menjebol Padang Pariaman! 💀 Padang Pariaman RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 168,
+      "date": "Desember 2043",
+      "atk": "Kota Pariaman",
+      "def": "Padang Pariaman",
+      "success": true,
+      "elim": "Padang Pariaman",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Padang Pariaman Runtuh & Lenyap dari Peta",
+      "casusBelli": "Kabel fiber optic WiFi perbatasan putus tersangkut truk kontainer ODOL (Over Dimension Over Load)."
+    },
     {
       "round": 167,
       "date": "November 2043",
@@ -6131,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Helikopter pemadam karhutla salah sasaran dan malah menyiram kuah bakso hajatan kepala desa di perbatasan."
-    },
-    {
-      "round": 118,
-      "date": "Oktober 2039",
-      "atk": "Aceh Tengah",
-      "def": "Pidie",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Sengketa jatah impor gula dan kuota beras Bulog yang malah ditimbun di gudang pupuk bupati."
     }
   ]
 }
