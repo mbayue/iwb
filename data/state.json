@@ -1,7 +1,7 @@
 {
-  "round": 168,
-  "year": 2043,
-  "month": 12,
+  "round": 169,
+  "year": 2044,
+  "month": 1,
   "activeFactionsCount": 423,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 168,
-    "date": "Desember 2043",
-    "monthNumber": 12,
-    "yearNumber": 2043,
+    "round": 169,
+    "date": "Januari 2044",
+    "monthNumber": 1,
+    "yearNumber": 2044,
     "atkFaction": {
-      "id": 446,
-      "name": "Kota Pariaman",
-      "province": "Sumatera Barat",
-      "color": "#38b74a",
-      "count": 2
+      "id": 505,
+      "name": "Tapanuli Utara",
+      "province": "Sumatera Utara",
+      "color": "#a3387d",
+      "count": 1
     },
     "defFaction": {
-      "id": 451,
-      "name": "Padang Pariaman",
-      "province": "Sumatera Barat",
-      "color": "#61ac2f",
-      "count": 0
+      "id": 480,
+      "name": "Humbang Hasundutan",
+      "province": "Sumatera Utara",
+      "color": "#37903c",
+      "count": 4
     },
     "atkTerritory": {
-      "id": 446,
-      "name": "Kota Pariaman",
-      "province": "Sumatera Barat",
+      "id": 505,
+      "name": "Tapanuli Utara",
+      "province": "Sumatera Utara",
       "cScreen": [
-        216.3,
-        395.1
+        185.6,
+        316.8
       ]
     },
     "defTerritory": {
-      "id": 451,
-      "name": "Padang Pariaman",
-      "province": "Sumatera Barat",
+      "id": 480,
+      "name": "Humbang Hasundutan",
+      "province": "Sumatera Utara",
       "cScreen": [
-        220,
-        393.6
+        170.8,
+        310.1
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 451,
-      "name": "Padang Pariaman",
-      "province": "Sumatera Barat"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 423,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Kabel fiber optic WiFi perbatasan putus tersangkut truk kontainer ODOL (Over Dimension Over Load).",
-      "story": "Konvoi pick-up dan motor brong Kota Pariaman menerobos gerbang batas teritorial Padang Pariaman saat subuh. Pasukan pertahanan Padang Pariaman tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.\n\n💀 NASIB AKHIR:\nSeluruh kantor dinas Padang Pariaman terkepung kabut asap karhutla level berbahaya; aparatur pemda mengungsi permanen menyerahkan kekuasaan kota ke Kota Pariaman!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Padang Pariaman Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Kabel fiber optic WiFi perbatasan putu...] Kota Pariaman menjebol Padang Pariaman! 💀 Padang Pariaman RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Sengketa jalur zonasi PPDB sekolah favorit yang membuat anak bupati terlempar ke sekolah swasta.",
+      "story": "Operasi invasi Tapanuli Utara macet total karena harga bensin impor melambung tinggi akibat kurs Rupiah jebol, membuat konvoi mogok massal di SPBU.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Sengketa jalur zonasi PPDB sekolah fav...] Humbang Hasundutan sukses menghalau serbuan Tapanuli Utara!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 169,
+      "date": "Januari 2044",
+      "atk": "Tapanuli Utara",
+      "def": "Humbang Hasundutan",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Sengketa jalur zonasi PPDB sekolah favorit yang membuat anak bupati terlempar ke sekolah swasta."
+    },
     {
       "round": 168,
       "date": "Desember 2043",
@@ -6131,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
       "casusBelli": "Warga mengamuk ukuran tahu dan tempe gorengan mengecil setipis kartu ATM akibat harga kedelai impor meroket drastis."
-    },
-    {
-      "round": 119,
-      "date": "November 2039",
-      "atk": "Bombana",
-      "def": "Kolaka",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Helikopter pemadam karhutla salah sasaran dan malah menyiram kuah bakso hajatan kepala desa di perbatasan."
     }
   ]
 }
