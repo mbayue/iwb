@@ -1,8 +1,8 @@
 {
-  "round": 166,
+  "round": 167,
   "year": 2043,
-  "month": 10,
-  "activeFactionsCount": 425,
+  "month": 11,
+  "activeFactionsCount": 424,
   "territoryOwner": [
     0,
     1,
@@ -133,7 +133,7 @@
     126,
     127,
     127,
-    129,
+    137,
     130,
     131,
     132,
@@ -1808,10 +1808,10 @@
       "name": "Purworejo",
       "province": "Jawa Tengah",
       "color": "#569433",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 167,
+      "eliminatedBy": 137
     },
     {
       "id": 130,
@@ -1888,7 +1888,7 @@
       "name": "Wonosobo",
       "province": "Jawa Tengah",
       "color": "#40b33d",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 166,
-    "date": "Oktober 2043",
-    "monthNumber": 10,
+    "round": 167,
+    "date": "November 2043",
+    "monthNumber": 11,
     "yearNumber": 2043,
     "atkFaction": {
-      "id": 389,
-      "name": "Pinrang",
-      "province": "Sulawesi Selatan",
-      "color": "#3d77b3",
+      "id": 137,
+      "name": "Wonosobo",
+      "province": "Jawa Tengah",
+      "color": "#40b33d",
       "count": 2
     },
     "defFaction": {
-      "id": 394,
-      "name": "Tana Toraja",
-      "province": "Sulawesi Selatan",
-      "color": "#34a8a4",
+      "id": 129,
+      "name": "Purworejo",
+      "province": "Jawa Tengah",
+      "color": "#569433",
       "count": 0
     },
     "atkTerritory": {
-      "id": 389,
-      "name": "Pinrang",
-      "province": "Sulawesi Selatan",
+      "id": 137,
+      "name": "Wonosobo",
+      "province": "Jawa Tengah",
       "cScreen": [
-        790.1,
-        482.9
+        504,
+        595.5
       ]
     },
     "defTerritory": {
-      "id": 394,
-      "name": "Tana Toraja",
-      "province": "Sulawesi Selatan",
+      "id": 129,
+      "name": "Purworejo",
+      "province": "Jawa Tengah",
       "cScreen": [
-        794.2,
-        469.3
+        506.8,
+        604.1
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 394,
-      "name": "Tana Toraja",
-      "province": "Sulawesi Selatan"
+      "id": 129,
+      "name": "Purworejo",
+      "province": "Jawa Tengah"
     },
-    "activeFactionsCount": 425,
+    "activeFactionsCount": 424,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah.",
-      "story": "Pasukan elit Pinrang melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Tana Toraja kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.\n\n💀 NASIB AKHIR:\nKas daerah Tana Toraja bangkrut total akibat bupati terjebak anjloknya bursa saham IHSG dan kurs Rupiah; seluruh aset dinas resmi disita faksi Pinrang!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Tana Toraja Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Kurs Rupiah anjlok melemah tembus 17.0...] Pinrang menjebol Tana Toraja! 💀 Tana Toraja RUNTUH!",
+      "casusBelli": "Pejabat perbatasan dipaksa ikut retret ala Akmil Magelang dan push-up di tengah sawah berlumpur.",
+      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Wonosobo sukses merebut tugu perbatasan dan gedung dinas Purworejo. Bendera Purworejo diturunkan dan diganti bendera kejayaan Wonosobo.\n\n💀 NASIB AKHIR:\nBupati Purworejo diciduk tim Kejaksaan Agung bersama sitaan brankas uang tunai 1 triliun dan 51 kg emas batangan di balik kasur! Faksi Purworejo resmi BUBAR dan disita negara!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Purworejo Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Pejabat perbatasan dipaksa ikut retret...] Wonosobo menjebol Purworejo! 💀 Purworejo RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 167,
+      "date": "November 2043",
+      "atk": "Wonosobo",
+      "def": "Purworejo",
+      "success": true,
+      "elim": "Purworejo",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Purworejo Runtuh & Lenyap dari Peta",
+      "casusBelli": "Pejabat perbatasan dipaksa ikut retret ala Akmil Magelang dan push-up di tengah sawah berlumpur."
+    },
     {
       "round": 166,
       "date": "Oktober 2043",
@@ -6131,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Sengketa jatah impor gula dan kuota beras Bulog yang malah ditimbun di gudang pupuk bupati."
-    },
-    {
-      "round": 117,
-      "date": "September 2039",
-      "atk": "Manggarai Timur",
-      "def": "Ngada",
-      "success": true,
-      "elim": "Ngada",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Ngada Runtuh & Lenyap dari Peta",
-      "casusBelli": "Investor ritel mengamuk aturan papan Full Call Auction (FCA) bursa bikin portofolio saham kebakaran merah merona."
     }
   ]
 }
