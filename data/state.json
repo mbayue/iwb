@@ -1,7 +1,7 @@
 {
-  "round": 172,
+  "round": 173,
   "year": 2044,
-  "month": 4,
+  "month": 5,
   "activeFactionsCount": 420,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 172,
-    "date": "April 2044",
-    "monthNumber": 4,
+    "round": 173,
+    "date": "Mei 2044",
+    "monthNumber": 5,
     "yearNumber": 2044,
     "atkFaction": {
-      "id": 443,
-      "name": "Dharmasraya",
-      "province": "Sumatera Barat",
-      "color": "#98bc34",
-      "count": 2
+      "id": 210,
+      "name": "Kotawaringin Timur",
+      "province": "Kalimantan Tengah",
+      "color": "#7b982f",
+      "count": 1
     },
     "defFaction": {
-      "id": 68,
-      "name": "Kerinci",
-      "province": "Jambi",
-      "color": "#ae4253",
-      "count": 0
+      "id": 207,
+      "name": "Katingan",
+      "province": "Kalimantan Tengah",
+      "color": "#9c582b",
+      "count": 1
     },
     "atkTerritory": {
-      "id": 443,
-      "name": "Dharmasraya",
-      "province": "Sumatera Barat",
+      "id": 210,
+      "name": "Kotawaringin Timur",
+      "province": "Kalimantan Tengah",
       "cScreen": [
-        257.1,
-        411.8
+        587.3,
+        440.1
       ]
     },
     "defTerritory": {
-      "id": 68,
-      "name": "Kerinci",
-      "province": "Jambi",
+      "id": 207,
+      "name": "Katingan",
+      "province": "Kalimantan Tengah",
       "cScreen": [
-        256.4,
-        437.6
+        595.1,
+        423.4
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 68,
-      "name": "Kerinci",
-      "province": "Jambi"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 420,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut.",
-      "story": "Armada kapal pendarat Dharmasraya menyamar sebagai rombongan ziarah wali sanga dan sukses merapat di pelabuhan Kerinci. Sebelum satpol PP sadar, seluruh dermaga dan pos karcis telah diambil alih.\n\n💀 NASIB AKHIR:\nKantor bupati Kerinci dilelang di balai lelang negara, APBD dialihkan buat traktir makan siang warga Dharmasraya, dan nama Kerinci resmi DIHAPUS DARI PETA NUSANTARA!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kerinci Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Sengketa kepemilikan karang pulau tak ...] Dharmasraya menjebol Kerinci! 💀 Kerinci RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Kabut asap karhutla pekat kiriman kebun sawit kabupaten sebelah bikin jarak pandang tinggal 10 meter dan langit berubah oranye.",
+      "story": "Operasi invasi Kotawaringin Timur macet total karena harga bensin impor melambung tinggi akibat kurs Rupiah jebol, membuat konvoi mogok massal di SPBU.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Kabut asap karhutla pekat kiriman kebu...] Katingan sukses menghalau serbuan Kotawaringin Timur!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 173,
+      "date": "Mei 2044",
+      "atk": "Kotawaringin Timur",
+      "def": "Katingan",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Kabut asap karhutla pekat kiriman kebun sawit kabupaten sebelah bikin jarak pandang tinggal 10 meter dan langit berubah oranye."
+    },
     {
       "round": 172,
       "date": "April 2044",
@@ -6131,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
       "casusBelli": "Bupati tekor ratusan miliar akibat nyangkut di saham gorengan yang kena ARB berjilid-jilid setelah termakan rekomendasi influencer."
-    },
-    {
-      "round": 123,
-      "date": "Maret 2040",
-      "atk": "Lampung Selatan",
-      "def": "Serang",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Sengketa jalan provinsi yang berlubang parah tapi di laporan pertanggungjawaban diklaim mulus beraspal."
     }
   ]
 }
