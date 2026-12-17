@@ -1,8 +1,8 @@
 {
-  "round": 170,
+  "round": 171,
   "year": 2044,
-  "month": 2,
-  "activeFactionsCount": 422,
+  "month": 3,
+  "activeFactionsCount": 421,
   "territoryOwner": [
     0,
     1,
@@ -66,7 +66,7 @@
     56,
     60,
     61,
-    62,
+    64,
     63,
     64,
     60,
@@ -1138,10 +1138,10 @@
       "name": "Gorontalo",
       "province": "Gorontalo",
       "color": "#4438b7",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 171,
+      "eliminatedBy": 64
     },
     {
       "id": 63,
@@ -1158,7 +1158,7 @@
       "name": "Kota Gorontalo",
       "province": "Gorontalo",
       "color": "#3c9f7f",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 170,
-    "date": "Februari 2044",
-    "monthNumber": 2,
+    "round": 171,
+    "date": "Maret 2044",
+    "monthNumber": 3,
     "yearNumber": 2044,
     "atkFaction": {
-      "id": 470,
-      "name": "Ogan Ilir",
-      "province": "Sumatera Selatan",
-      "color": "#38a5b7",
+      "id": 64,
+      "name": "Kota Gorontalo",
+      "province": "Gorontalo",
+      "color": "#3c9f7f",
       "count": 2
     },
     "defFaction": {
-      "id": 464,
-      "name": "Kota Prabumulih",
-      "province": "Sumatera Selatan",
-      "color": "#83ae42",
+      "id": 62,
+      "name": "Gorontalo",
+      "province": "Gorontalo",
+      "color": "#4438b7",
       "count": 0
     },
     "atkTerritory": {
-      "id": 470,
-      "name": "Ogan Ilir",
-      "province": "Sumatera Selatan",
+      "id": 64,
+      "name": "Kota Gorontalo",
+      "province": "Gorontalo",
       "cScreen": [
-        347.7,
-        478
+        892.9,
+        361.5
       ]
     },
     "defTerritory": {
-      "id": 464,
-      "name": "Kota Prabumulih",
-      "province": "Sumatera Selatan",
+      "id": 62,
+      "name": "Gorontalo",
+      "province": "Gorontalo",
       "cScreen": [
-        337.3,
-        478.7
+        881.3,
+        356.2
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 464,
-      "name": "Kota Prabumulih",
-      "province": "Sumatera Selatan"
+      "id": 62,
+      "name": "Gorontalo",
+      "province": "Gorontalo"
     },
-    "activeFactionsCount": 422,
+    "activeFactionsCount": 421,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita.",
-      "story": "Pasukan elit Ogan Ilir melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Kota Prabumulih kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.\n\n💀 NASIB AKHIR:\nBupati Kota Prabumulih diciduk tim Kejaksaan Agung bersama sitaan brankas uang tunai 1 triliun dan 51 kg emas batangan di balik kasur! Faksi Kota Prabumulih resmi BUBAR dan disita negara!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Prabumulih Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Warga murka kabut asap pekat karhutla ...] Ogan Ilir menjebol Kota Prabumulih! 💀 Kota Prabumulih RUNTUH!",
+      "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah.",
+      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Kota Gorontalo sukses merebut tugu perbatasan dan gedung dinas Gorontalo. Bendera Gorontalo diturunkan dan diganti bendera kejayaan Kota Gorontalo.\n\n💀 NASIB AKHIR:\nGelar kehormatan bupati Gorontalo dicabut kampus, aset rekening dibekukan PPATK, dan wilayah Gorontalo resmi diambil alih oleh Kota Gorontalo!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Gorontalo Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Kurs Rupiah anjlok melemah tembus 17.0...] Kota Gorontalo menjebol Gorontalo! 💀 Gorontalo RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 171,
+      "date": "Maret 2044",
+      "atk": "Kota Gorontalo",
+      "def": "Gorontalo",
+      "success": true,
+      "elim": "Gorontalo",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Gorontalo Runtuh & Lenyap dari Peta",
+      "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah."
+    },
     {
       "round": 170,
       "date": "Februari 2044",
@@ -6131,16 +6141,6 @@
       "elim": "Maluku Tengah",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Maluku Tengah Runtuh & Lenyap dari Peta",
       "casusBelli": "Pejabat perbatasan dipaksa ikut retret ala Akmil Magelang dan push-up di tengah sawah berlumpur."
-    },
-    {
-      "round": 121,
-      "date": "Januari 2040",
-      "atk": "Sumbawa Barat",
-      "def": "Sumbawa",
-      "success": true,
-      "elim": "Sumbawa",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sumbawa Runtuh & Lenyap dari Peta",
-      "casusBelli": "Dinas PUPR kota sebelah salah pasang plang batas wilayah sejauh 5 kilometer ke arah sawah warga."
     }
   ]
 }
