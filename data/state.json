@@ -1,8 +1,8 @@
 {
-  "round": 169,
+  "round": 170,
   "year": 2044,
-  "month": 1,
-  "activeFactionsCount": 423,
+  "month": 2,
+  "activeFactionsCount": 422,
   "territoryOwner": [
     0,
     1,
@@ -468,7 +468,7 @@
     461,
     462,
     463,
-    464,
+    470,
     465,
     466,
     469,
@@ -5158,10 +5158,10 @@
       "name": "Kota Prabumulih",
       "province": "Sumatera Selatan",
       "color": "#83ae42",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 170,
+      "eliminatedBy": 470
     },
     {
       "id": 465,
@@ -5218,7 +5218,7 @@
       "name": "Ogan Ilir",
       "province": "Sumatera Selatan",
       "color": "#38a5b7",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,59 +5585,73 @@
     }
   ],
   "lastBattle": {
-    "round": 169,
-    "date": "Januari 2044",
-    "monthNumber": 1,
+    "round": 170,
+    "date": "Februari 2044",
+    "monthNumber": 2,
     "yearNumber": 2044,
     "atkFaction": {
-      "id": 505,
-      "name": "Tapanuli Utara",
-      "province": "Sumatera Utara",
-      "color": "#a3387d",
-      "count": 1
+      "id": 470,
+      "name": "Ogan Ilir",
+      "province": "Sumatera Selatan",
+      "color": "#38a5b7",
+      "count": 2
     },
     "defFaction": {
-      "id": 480,
-      "name": "Humbang Hasundutan",
-      "province": "Sumatera Utara",
-      "color": "#37903c",
-      "count": 4
+      "id": 464,
+      "name": "Kota Prabumulih",
+      "province": "Sumatera Selatan",
+      "color": "#83ae42",
+      "count": 0
     },
     "atkTerritory": {
-      "id": 505,
-      "name": "Tapanuli Utara",
-      "province": "Sumatera Utara",
+      "id": 470,
+      "name": "Ogan Ilir",
+      "province": "Sumatera Selatan",
       "cScreen": [
-        185.6,
-        316.8
+        347.7,
+        478
       ]
     },
     "defTerritory": {
-      "id": 480,
-      "name": "Humbang Hasundutan",
-      "province": "Sumatera Utara",
+      "id": 464,
+      "name": "Kota Prabumulih",
+      "province": "Sumatera Selatan",
       "cScreen": [
-        170.8,
-        310.1
+        337.3,
+        478.7
       ]
     },
-    "success": false,
-    "eliminated": null,
-    "activeFactionsCount": 423,
+    "success": true,
+    "eliminated": {
+      "id": 464,
+      "name": "Kota Prabumulih",
+      "province": "Sumatera Selatan"
+    },
+    "activeFactionsCount": 422,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa jalur zonasi PPDB sekolah favorit yang membuat anak bupati terlempar ke sekolah swasta.",
-      "story": "Operasi invasi Tapanuli Utara macet total karena harga bensin impor melambung tinggi akibat kurs Rupiah jebol, membuat konvoi mogok massal di SPBU.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Sengketa jalur zonasi PPDB sekolah fav...] Humbang Hasundutan sukses menghalau serbuan Tapanuli Utara!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita.",
+      "story": "Pasukan elit Ogan Ilir melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Kota Prabumulih kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.\n\n💀 NASIB AKHIR:\nBupati Kota Prabumulih diciduk tim Kejaksaan Agung bersama sitaan brankas uang tunai 1 triliun dan 51 kg emas batangan di balik kasur! Faksi Kota Prabumulih resmi BUBAR dan disita negara!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Prabumulih Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Warga murka kabut asap pekat karhutla ...] Ogan Ilir menjebol Kota Prabumulih! 💀 Kota Prabumulih RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 170,
+      "date": "Februari 2044",
+      "atk": "Ogan Ilir",
+      "def": "Kota Prabumulih",
+      "success": true,
+      "elim": "Kota Prabumulih",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Prabumulih Runtuh & Lenyap dari Peta",
+      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita."
+    },
     {
       "round": 169,
       "date": "Januari 2044",
@@ -6127,16 +6141,6 @@
       "elim": "Sumbawa",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Sumbawa Runtuh & Lenyap dari Peta",
       "casusBelli": "Dinas PUPR kota sebelah salah pasang plang batas wilayah sejauh 5 kilometer ke arah sawah warga."
-    },
-    {
-      "round": 120,
-      "date": "Desember 2039",
-      "atk": "Pasangkayu",
-      "def": "Sigi",
-      "success": true,
-      "elim": null,
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "casusBelli": "Warga mengamuk ukuran tahu dan tempe gorengan mengecil setipis kartu ATM akibat harga kedelai impor meroket drastis."
     }
   ]
 }
