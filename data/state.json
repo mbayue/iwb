@@ -1,8 +1,8 @@
 {
-  "round": 171,
+  "round": 172,
   "year": 2044,
-  "month": 3,
-  "activeFactionsCount": 421,
+  "month": 4,
+  "activeFactionsCount": 420,
   "territoryOwner": [
     0,
     1,
@@ -72,7 +72,7 @@
     60,
     66,
     67,
-    68,
+    443,
     69,
     70,
     71,
@@ -1198,10 +1198,10 @@
       "name": "Kerinci",
       "province": "Jambi",
       "color": "#ae4253",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 172,
+      "eliminatedBy": 443
     },
     {
       "id": 69,
@@ -4948,7 +4948,7 @@
       "name": "Dharmasraya",
       "province": "Sumatera Barat",
       "color": "#98bc34",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 171,
-    "date": "Maret 2044",
-    "monthNumber": 3,
+    "round": 172,
+    "date": "April 2044",
+    "monthNumber": 4,
     "yearNumber": 2044,
     "atkFaction": {
-      "id": 64,
-      "name": "Kota Gorontalo",
-      "province": "Gorontalo",
-      "color": "#3c9f7f",
+      "id": 443,
+      "name": "Dharmasraya",
+      "province": "Sumatera Barat",
+      "color": "#98bc34",
       "count": 2
     },
     "defFaction": {
-      "id": 62,
-      "name": "Gorontalo",
-      "province": "Gorontalo",
-      "color": "#4438b7",
+      "id": 68,
+      "name": "Kerinci",
+      "province": "Jambi",
+      "color": "#ae4253",
       "count": 0
     },
     "atkTerritory": {
-      "id": 64,
-      "name": "Kota Gorontalo",
-      "province": "Gorontalo",
+      "id": 443,
+      "name": "Dharmasraya",
+      "province": "Sumatera Barat",
       "cScreen": [
-        892.9,
-        361.5
+        257.1,
+        411.8
       ]
     },
     "defTerritory": {
-      "id": 62,
-      "name": "Gorontalo",
-      "province": "Gorontalo",
+      "id": 68,
+      "name": "Kerinci",
+      "province": "Jambi",
       "cScreen": [
-        881.3,
-        356.2
+        256.4,
+        437.6
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 62,
-      "name": "Gorontalo",
-      "province": "Gorontalo"
+      "id": 68,
+      "name": "Kerinci",
+      "province": "Jambi"
     },
-    "activeFactionsCount": 421,
+    "activeFactionsCount": 420,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah.",
-      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Kota Gorontalo sukses merebut tugu perbatasan dan gedung dinas Gorontalo. Bendera Gorontalo diturunkan dan diganti bendera kejayaan Kota Gorontalo.\n\n💀 NASIB AKHIR:\nGelar kehormatan bupati Gorontalo dicabut kampus, aset rekening dibekukan PPATK, dan wilayah Gorontalo resmi diambil alih oleh Kota Gorontalo!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Gorontalo Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Kurs Rupiah anjlok melemah tembus 17.0...] Kota Gorontalo menjebol Gorontalo! 💀 Gorontalo RUNTUH!",
+      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut.",
+      "story": "Armada kapal pendarat Dharmasraya menyamar sebagai rombongan ziarah wali sanga dan sukses merapat di pelabuhan Kerinci. Sebelum satpol PP sadar, seluruh dermaga dan pos karcis telah diambil alih.\n\n💀 NASIB AKHIR:\nKantor bupati Kerinci dilelang di balai lelang negara, APBD dialihkan buat traktir makan siang warga Dharmasraya, dan nama Kerinci resmi DIHAPUS DARI PETA NUSANTARA!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kerinci Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Sengketa kepemilikan karang pulau tak ...] Dharmasraya menjebol Kerinci! 💀 Kerinci RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 172,
+      "date": "April 2044",
+      "atk": "Dharmasraya",
+      "def": "Kerinci",
+      "success": true,
+      "elim": "Kerinci",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kerinci Runtuh & Lenyap dari Peta",
+      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
+    },
     {
       "round": 171,
       "date": "Maret 2044",
@@ -6131,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Sengketa jalan provinsi yang berlubang parah tapi di laporan pertanggungjawaban diklaim mulus beraspal."
-    },
-    {
-      "round": 122,
-      "date": "Februari 2040",
-      "atk": "Seram Bagian Barat",
-      "def": "Maluku Tengah",
-      "success": true,
-      "elim": "Maluku Tengah",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Maluku Tengah Runtuh & Lenyap dari Peta",
-      "casusBelli": "Pejabat perbatasan dipaksa ikut retret ala Akmil Magelang dan push-up di tengah sawah berlumpur."
     }
   ]
 }
