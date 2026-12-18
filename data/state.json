@@ -1,8 +1,8 @@
 {
-  "round": 176,
+  "round": 177,
   "year": 2044,
-  "month": 8,
-  "activeFactionsCount": 418,
+  "month": 9,
+  "activeFactionsCount": 417,
   "territoryOwner": [
     0,
     1,
@@ -321,7 +321,7 @@
     314,
     315,
     316,
-    317,
+    315,
     318,
     319,
     320,
@@ -3668,7 +3668,7 @@
       "name": "Keerom",
       "province": "Papua",
       "color": "#349c2b",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -3688,10 +3688,10 @@
       "name": "Kota Jayapura",
       "province": "Papua",
       "color": "#b3783d",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 177,
+      "eliminatedBy": 315
     },
     {
       "id": 318,
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 176,
-    "date": "Agustus 2044",
-    "monthNumber": 8,
+    "round": 177,
+    "date": "September 2044",
+    "monthNumber": 9,
     "yearNumber": 2044,
     "atkFaction": {
-      "id": 121,
-      "name": "Kota Surakarta",
-      "province": "Jawa Tengah",
-      "color": "#82a338",
+      "id": 315,
+      "name": "Keerom",
+      "province": "Papua",
+      "color": "#349c2b",
       "count": 2
     },
     "defFaction": {
-      "id": 133,
-      "name": "Sukoharjo",
-      "province": "Jawa Tengah",
-      "color": "#8f38a3",
+      "id": 317,
+      "name": "Kota Jayapura",
+      "province": "Papua",
+      "color": "#b3783d",
       "count": 0
     },
     "atkTerritory": {
-      "id": 121,
-      "name": "Kota Surakarta",
-      "province": "Jawa Tengah",
+      "id": 315,
+      "name": "Keerom",
+      "province": "Papua",
       "cScreen": [
-        531.9,
-        599.8
+        1410,
+        481.7
       ]
     },
     "defTerritory": {
-      "id": 133,
-      "name": "Sukoharjo",
-      "province": "Jawa Tengah",
+      "id": 317,
+      "name": "Kota Jayapura",
+      "province": "Papua",
       "cScreen": [
-        531.7,
-        603.6
+        1415.6,
+        455.3
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 133,
-      "name": "Sukoharjo",
-      "province": "Jawa Tengah"
+      "id": 317,
+      "name": "Kota Jayapura",
+      "province": "Papua"
     },
-    "activeFactionsCount": 418,
+    "activeFactionsCount": 417,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa warisan dinasti politik dan kepemilikan akun Kaskus legendaris Fufufafa.",
-      "story": "Konvoi pick-up dan motor brong Kota Surakarta menerobos gerbang batas teritorial Sukoharjo saat subuh. Pasukan pertahanan Sukoharjo tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.\n\n💀 NASIB AKHIR:\nSetelah kalah total, seluruh aparatur sipil Sukoharjo menyatakan resign massal. Wilayah Sukoharjo kini resmi turun derajat menjadi kecamatan bawahan Kota Surakarta!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sukoharjo Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Sengketa warisan dinasti politik dan k...] Kota Surakarta menjebol Sukoharjo! 💀 Sukoharjo RUNTUH!",
+      "casusBelli": "Dinas PUPR kota sebelah salah pasang plang batas wilayah sejauh 5 kilometer ke arah sawah warga.",
+      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Keerom sukses merebut tugu perbatasan dan gedung dinas Kota Jayapura. Bendera Kota Jayapura diturunkan dan diganti bendera kejayaan Keerom.\n\n💀 NASIB AKHIR:\nSetelah kalah total, seluruh aparatur sipil Kota Jayapura menyatakan resign massal. Wilayah Kota Jayapura kini resmi turun derajat menjadi kecamatan bawahan Keerom!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Jayapura Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Dinas PUPR kota sebelah salah pasang p...] Keerom menjebol Kota Jayapura! 💀 Kota Jayapura RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 177,
+      "date": "September 2044",
+      "atk": "Keerom",
+      "def": "Kota Jayapura",
+      "success": true,
+      "elim": "Kota Jayapura",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Jayapura Runtuh & Lenyap dari Peta",
+      "casusBelli": "Dinas PUPR kota sebelah salah pasang plang batas wilayah sejauh 5 kilometer ke arah sawah warga."
+    },
     {
       "round": 176,
       "date": "Agustus 2044",
@@ -6131,16 +6141,6 @@
       "elim": "Hulu Sungai Selatan",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Hulu Sungai Selatan Runtuh & Lenyap dari Peta",
       "casusBelli": "Sengketa pembagian beras bansos yang ternyata isinya karung pasir dan mie instan kadaluarsa."
-    },
-    {
-      "round": 127,
-      "date": "Juli 2040",
-      "atk": "Sukabumi",
-      "def": "Bogor",
-      "success": true,
-      "elim": "Bogor",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Bogor Runtuh & Lenyap dari Peta",
-      "casusBelli": "Konflik ormas razia lisensi Rumah Makan Padang yang juru masaknya ternyata bukan orang Minang asli."
     }
   ]
 }
