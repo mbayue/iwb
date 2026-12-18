@@ -1,7 +1,7 @@
 {
-  "round": 177,
+  "round": 178,
   "year": 2044,
-  "month": 9,
+  "month": 10,
   "activeFactionsCount": 417,
   "territoryOwner": [
     0,
@@ -480,7 +480,7 @@
     254,
     259,
     469,
-    477,
+    490,
     477,
     478,
     479,
@@ -5288,7 +5288,7 @@
       "name": "Batu Bara",
       "province": "Sumatera Utara",
       "color": "#829433",
-      "territoryCount": 2,
+      "territoryCount": 1,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5418,7 +5418,7 @@
       "name": "Labuhanbatu Utara",
       "province": "Sumatera Utara",
       "color": "#a8a534",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 177,
-    "date": "September 2044",
-    "monthNumber": 9,
+    "round": 178,
+    "date": "Oktober 2044",
+    "monthNumber": 10,
     "yearNumber": 2044,
     "atkFaction": {
-      "id": 315,
-      "name": "Keerom",
-      "province": "Papua",
-      "color": "#349c2b",
+      "id": 490,
+      "name": "Labuhanbatu Utara",
+      "province": "Sumatera Utara",
+      "color": "#a8a534",
       "count": 2
     },
     "defFaction": {
-      "id": 317,
-      "name": "Kota Jayapura",
-      "province": "Papua",
-      "color": "#b3783d",
-      "count": 0
+      "id": 477,
+      "name": "Batu Bara",
+      "province": "Sumatera Utara",
+      "color": "#829433",
+      "count": 1
     },
     "atkTerritory": {
-      "id": 315,
-      "name": "Keerom",
-      "province": "Papua",
+      "id": 490,
+      "name": "Labuhanbatu Utara",
+      "province": "Sumatera Utara",
       "cScreen": [
-        1410,
-        481.7
+        203.7,
+        307.6
       ]
     },
     "defTerritory": {
-      "id": 317,
-      "name": "Kota Jayapura",
-      "province": "Papua",
+      "id": 476,
+      "name": "Asahan",
+      "province": "Sumatera Utara",
       "cScreen": [
-        1415.6,
-        455.3
+        198.1,
+        293.5
       ]
     },
     "success": true,
-    "eliminated": {
-      "id": 317,
-      "name": "Kota Jayapura",
-      "province": "Papua"
-    },
+    "eliminated": null,
     "activeFactionsCount": 417,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Dinas PUPR kota sebelah salah pasang plang batas wilayah sejauh 5 kilometer ke arah sawah warga.",
-      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Keerom sukses merebut tugu perbatasan dan gedung dinas Kota Jayapura. Bendera Kota Jayapura diturunkan dan diganti bendera kejayaan Keerom.\n\n💀 NASIB AKHIR:\nSetelah kalah total, seluruh aparatur sipil Kota Jayapura menyatakan resign massal. Wilayah Kota Jayapura kini resmi turun derajat menjadi kecamatan bawahan Keerom!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Jayapura Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Dinas PUPR kota sebelah salah pasang p...] Keerom menjebol Kota Jayapura! 💀 Kota Jayapura RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Komandan pos perbatasan kalah judi online (judol) lalu mengerahkan anak buahnya merampas kas kota tetangga.",
+      "story": "Pasukan elit Labuhanbatu Utara melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Asahan kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.",
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "bannerText": "⚔️ [PEMICU: Komandan pos perbatasan kalah judi onl...] Labuhanbatu Utara berhasil menaklukkan sektor Asahan!",
+      "impact": "Wilayah Berpindah Tangan",
+      "atmosphere": "Penyerbuan Berhasil"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 178,
+      "date": "Oktober 2044",
+      "atk": "Labuhanbatu Utara",
+      "def": "Asahan",
+      "success": true,
+      "elim": null,
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "casusBelli": "Komandan pos perbatasan kalah judi online (judol) lalu mengerahkan anak buahnya merampas kas kota tetangga."
+    },
     {
       "round": 177,
       "date": "September 2044",
@@ -6131,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Magelang melancarkan invasi setelah para menteri kabinet selesai digembleng baris-berbaris di Akmil."
-    },
-    {
-      "round": 128,
-      "date": "Agustus 2040",
-      "atk": "Hulu Sungai Tengah",
-      "def": "Hulu Sungai Selatan",
-      "success": true,
-      "elim": "Hulu Sungai Selatan",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Hulu Sungai Selatan Runtuh & Lenyap dari Peta",
-      "casusBelli": "Sengketa pembagian beras bansos yang ternyata isinya karung pasir dan mie instan kadaluarsa."
     }
   ]
 }
