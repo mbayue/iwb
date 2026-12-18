@@ -1,7 +1,7 @@
 {
-  "round": 173,
+  "round": 174,
   "year": 2044,
-  "month": 5,
+  "month": 6,
   "activeFactionsCount": 420,
   "territoryOwner": [
     0,
@@ -285,7 +285,7 @@
     278,
     279,
     276,
-    300,
+    282,
     282,
     283,
     284,
@@ -3338,7 +3338,7 @@
       "name": "Dompu",
       "province": "Nusa Tenggara Barat",
       "color": "#4d2f98",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -3518,7 +3518,7 @@
       "name": "Manggarai Barat",
       "province": "Nusa Tenggara Timur",
       "color": "#376090",
-      "territoryCount": 2,
+      "territoryCount": 1,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,59 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 173,
-    "date": "Mei 2044",
-    "monthNumber": 5,
+    "round": 174,
+    "date": "Juni 2044",
+    "monthNumber": 6,
     "yearNumber": 2044,
     "atkFaction": {
-      "id": 210,
-      "name": "Kotawaringin Timur",
-      "province": "Kalimantan Tengah",
-      "color": "#7b982f",
-      "count": 1
+      "id": 282,
+      "name": "Dompu",
+      "province": "Nusa Tenggara Barat",
+      "color": "#4d2f98",
+      "count": 2
     },
     "defFaction": {
-      "id": 207,
-      "name": "Katingan",
-      "province": "Kalimantan Tengah",
-      "color": "#9c582b",
+      "id": 300,
+      "name": "Manggarai Barat",
+      "province": "Nusa Tenggara Timur",
+      "color": "#376090",
       "count": 1
     },
     "atkTerritory": {
-      "id": 210,
-      "name": "Kotawaringin Timur",
-      "province": "Kalimantan Tengah",
+      "id": 282,
+      "name": "Dompu",
+      "province": "Nusa Tenggara Barat",
       "cScreen": [
-        587.3,
-        440.1
+        750.5,
+        628.1
       ]
     },
     "defTerritory": {
-      "id": 207,
-      "name": "Katingan",
-      "province": "Kalimantan Tengah",
+      "id": 281,
+      "name": "Bima",
+      "province": "Nusa Tenggara Barat",
       "cScreen": [
-        595.1,
-        423.4
+        762.8,
+        626.1
       ]
     },
-    "success": false,
+    "success": true,
     "eliminated": null,
     "activeFactionsCount": 420,
     "gameOver": false,
     "winner": null,
     "warReport": {
       "casusBelli": "Kabut asap karhutla pekat kiriman kebun sawit kabupaten sebelah bikin jarak pandang tinggal 10 meter dan langit berubah oranye.",
-      "story": "Operasi invasi Kotawaringin Timur macet total karena harga bensin impor melambung tinggi akibat kurs Rupiah jebol, membuat konvoi mogok massal di SPBU.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Kabut asap karhutla pekat kiriman kebu...] Katingan sukses menghalau serbuan Kotawaringin Timur!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "story": "Pasukan elit Dompu melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Bima kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.",
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "bannerText": "⚔️ [PEMICU: Kabut asap karhutla pekat kiriman kebu...] Dompu berhasil menaklukkan sektor Bima!",
+      "impact": "Wilayah Berpindah Tangan",
+      "atmosphere": "Penyerbuan Berhasil"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 174,
+      "date": "Juni 2044",
+      "atk": "Dompu",
+      "def": "Bima",
+      "success": true,
+      "elim": null,
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "casusBelli": "Kabut asap karhutla pekat kiriman kebun sawit kabupaten sebelah bikin jarak pandang tinggal 10 meter dan langit berubah oranye."
+    },
     {
       "round": 173,
       "date": "Mei 2044",
@@ -6127,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Kapal nelayan dituduh melanggar batas zona tangkap cumi-cumi dan kepiting bakau tanpa izin."
-    },
-    {
-      "round": 124,
-      "date": "April 2040",
-      "atk": "Maybrat",
-      "def": "Sorong Selatan",
-      "success": true,
-      "elim": null,
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "casusBelli": "Bupati tekor ratusan miliar akibat nyangkut di saham gorengan yang kena ARB berjilid-jilid setelah termakan rekomendasi influencer."
     }
   ]
 }
