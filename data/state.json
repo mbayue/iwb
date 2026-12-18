@@ -1,8 +1,8 @@
 {
-  "round": 175,
+  "round": 176,
   "year": 2044,
-  "month": 7,
-  "activeFactionsCount": 419,
+  "month": 8,
+  "activeFactionsCount": 418,
   "territoryOwner": [
     0,
     1,
@@ -137,7 +137,7 @@
     130,
     131,
     132,
-    133,
+    121,
     134,
     135,
     136,
@@ -1728,7 +1728,7 @@
       "name": "Kota Surakarta",
       "province": "Jawa Tengah",
       "color": "#82a338",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -1848,10 +1848,10 @@
       "name": "Sukoharjo",
       "province": "Jawa Tengah",
       "color": "#8f38a3",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 176,
+      "eliminatedBy": 121
     },
     {
       "id": 134,
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 175,
-    "date": "Juli 2044",
-    "monthNumber": 7,
+    "round": 176,
+    "date": "Agustus 2044",
+    "monthNumber": 8,
     "yearNumber": 2044,
     "atkFaction": {
-      "id": 481,
-      "name": "Karo",
-      "province": "Sumatera Utara",
-      "color": "#5e38a3",
+      "id": 121,
+      "name": "Kota Surakarta",
+      "province": "Jawa Tengah",
+      "color": "#82a338",
       "count": 2
     },
     "defFaction": {
-      "id": 502,
-      "name": "Simalungun",
-      "province": "Sumatera Utara",
-      "color": "#6c34a8",
+      "id": 133,
+      "name": "Sukoharjo",
+      "province": "Jawa Tengah",
+      "color": "#8f38a3",
       "count": 0
     },
     "atkTerritory": {
-      "id": 481,
-      "name": "Karo",
-      "province": "Sumatera Utara",
+      "id": 121,
+      "name": "Kota Surakarta",
+      "province": "Jawa Tengah",
       "cScreen": [
-        162.6,
-        285.5
+        531.9,
+        599.8
       ]
     },
     "defTerritory": {
-      "id": 502,
-      "name": "Simalungun",
-      "province": "Sumatera Utara",
+      "id": 133,
+      "name": "Sukoharjo",
+      "province": "Jawa Tengah",
       "cScreen": [
-        186.3,
-        287.3
+        531.7,
+        603.6
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 502,
-      "name": "Simalungun",
-      "province": "Sumatera Utara"
+      "id": 133,
+      "name": "Sukoharjo",
+      "province": "Jawa Tengah"
     },
-    "activeFactionsCount": 419,
+    "activeFactionsCount": 418,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Bupati murka jatah mobil dinas Maung Garuda Pindad tertukar dengan mobil pick-up sayur.",
-      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Karo sukses merebut tugu perbatasan dan gedung dinas Simalungun. Bendera Simalungun diturunkan dan diganti bendera kejayaan Karo.\n\n💀 NASIB AKHIR:\nBupati Simalungun diciduk tim Kejaksaan Agung bersama sitaan brankas uang tunai 1 triliun dan 51 kg emas batangan di balik kasur! Faksi Simalungun resmi BUBAR dan disita negara!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Simalungun Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Bupati murka jatah mobil dinas Maung G...] Karo menjebol Simalungun! 💀 Simalungun RUNTUH!",
+      "casusBelli": "Sengketa warisan dinasti politik dan kepemilikan akun Kaskus legendaris Fufufafa.",
+      "story": "Konvoi pick-up dan motor brong Kota Surakarta menerobos gerbang batas teritorial Sukoharjo saat subuh. Pasukan pertahanan Sukoharjo tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.\n\n💀 NASIB AKHIR:\nSetelah kalah total, seluruh aparatur sipil Sukoharjo menyatakan resign massal. Wilayah Sukoharjo kini resmi turun derajat menjadi kecamatan bawahan Kota Surakarta!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sukoharjo Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Sengketa warisan dinasti politik dan k...] Kota Surakarta menjebol Sukoharjo! 💀 Sukoharjo RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 176,
+      "date": "Agustus 2044",
+      "atk": "Kota Surakarta",
+      "def": "Sukoharjo",
+      "success": true,
+      "elim": "Sukoharjo",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sukoharjo Runtuh & Lenyap dari Peta",
+      "casusBelli": "Sengketa warisan dinasti politik dan kepemilikan akun Kaskus legendaris Fufufafa."
+    },
     {
       "round": 175,
       "date": "Juli 2044",
@@ -6131,16 +6141,6 @@
       "elim": "Bogor",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Bogor Runtuh & Lenyap dari Peta",
       "casusBelli": "Konflik ormas razia lisensi Rumah Makan Padang yang juru masaknya ternyata bukan orang Minang asli."
-    },
-    {
-      "round": 126,
-      "date": "Juni 2040",
-      "atk": "Sambas",
-      "def": "Bengkayang",
-      "success": true,
-      "elim": "Bengkayang",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Bengkayang Runtuh & Lenyap dari Peta",
-      "casusBelli": "Investor ritel mengamuk aturan papan Full Call Auction (FCA) bursa bikin portofolio saham kebakaran merah merona."
     }
   ]
 }
