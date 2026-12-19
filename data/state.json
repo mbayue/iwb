@@ -1,7 +1,7 @@
 {
-  "round": 182,
+  "round": 183,
   "year": 2045,
-  "month": 2,
+  "month": 3,
   "activeFactionsCount": 417,
   "territoryOwner": [
     0,
@@ -5585,59 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 182,
-    "date": "Februari 2045",
-    "monthNumber": 2,
+    "round": 183,
+    "date": "Maret 2045",
+    "monthNumber": 3,
     "yearNumber": 2045,
     "atkFaction": {
-      "id": 259,
-      "name": "Way Kanan",
-      "province": "Lampung",
-      "color": "#ac2f64",
-      "count": 3
-    },
-    "defFaction": {
-      "id": 254,
-      "name": "Pesisir Barat",
-      "province": "Lampung",
-      "color": "#b74738",
+      "id": 124,
+      "name": "Magelang",
+      "province": "Jawa Tengah",
+      "color": "#3c9f4e",
       "count": 1
     },
+    "defFaction": {
+      "id": 137,
+      "name": "Wonosobo",
+      "province": "Jawa Tengah",
+      "color": "#40b33d",
+      "count": 2
+    },
     "atkTerritory": {
-      "id": 474,
-      "name": "Ogan Komering Ulu Timur",
-      "province": "Sumatera Selatan",
+      "id": 58,
+      "name": "Kulon Progo",
+      "province": "Daerah Istimewa Yogyakarta",
       "cScreen": [
-        345.9,
-        498.6
+        512.2,
+        607.6
       ]
     },
     "defTerritory": {
-      "id": 473,
-      "name": "Ogan Komering Ulu Selatan",
-      "province": "Sumatera Selatan",
+      "id": 129,
+      "name": "Purworejo",
+      "province": "Jawa Tengah",
       "cScreen": [
-        327.2,
-        513.6
+        506.8,
+        604.1
       ]
     },
-    "success": true,
+    "success": false,
     "eliminated": null,
     "activeFactionsCount": 417,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita.",
-      "story": "Pasukan elit Way Kanan melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Ogan Komering Ulu Selatan kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.",
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "bannerText": "⚔️ [PEMICU: Warga murka kabut asap pekat karhutla ...] Way Kanan berhasil menaklukkan sektor Ogan Komering Ulu Selatan!",
-      "impact": "Wilayah Berpindah Tangan",
-      "atmosphere": "Penyerbuan Berhasil"
+      "casusBelli": "Magelang melancarkan invasi setelah para menteri kabinet selesai digembleng baris-berbaris di Akmil.",
+      "story": "Operasi invasi Magelang macet total karena harga bensin impor melambung tinggi akibat kurs Rupiah jebol, membuat konvoi mogok massal di SPBU.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Magelang melancarkan invasi setelah pa...] Purworejo sukses menghalau serbuan Magelang!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 183,
+      "date": "Maret 2045",
+      "atk": "Magelang",
+      "def": "Purworejo",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Magelang melancarkan invasi setelah para menteri kabinet selesai digembleng baris-berbaris di Akmil."
+    },
     {
       "round": 182,
       "date": "Februari 2045",
@@ -6127,16 +6137,6 @@
       "elim": "Kolaka Timur",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Kolaka Timur Runtuh & Lenyap dari Peta",
       "casusBelli": "Pejabat perbatasan dipaksa ikut retret ala Akmil Magelang dan push-up di tengah sawah berlumpur."
-    },
-    {
-      "round": 133,
-      "date": "Januari 2041",
-      "atk": "Landak",
-      "def": "Bengkayang",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Warga geram diekspor kabut asap karhutla tiap kemarau lalu melancarkan serangan balasan ke sumber titik api perbatasan."
     }
   ]
 }
