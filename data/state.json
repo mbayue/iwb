@@ -1,7 +1,7 @@
 {
-  "round": 179,
+  "round": 180,
   "year": 2044,
-  "month": 11,
+  "month": 12,
   "activeFactionsCount": 417,
   "territoryOwner": [
     0,
@@ -5585,40 +5585,40 @@
     }
   ],
   "lastBattle": {
-    "round": 179,
-    "date": "November 2044",
-    "monthNumber": 11,
+    "round": 180,
+    "date": "Desember 2044",
+    "monthNumber": 12,
     "yearNumber": 2044,
     "atkFaction": {
-      "id": 53,
-      "name": "Kota Administrasi Jakarta Timur",
-      "province": "DKI Jakarta",
-      "color": "#7cb33d",
-      "count": 1
+      "id": 481,
+      "name": "Karo",
+      "province": "Sumatera Utara",
+      "color": "#5e38a3",
+      "count": 2
     },
     "defFaction": {
-      "id": 52,
-      "name": "Kota Administrasi Jakarta Selatan",
-      "province": "DKI Jakarta",
-      "color": "#9f3c8e",
+      "id": 479,
+      "name": "Deli Serdang",
+      "province": "Sumatera Utara",
+      "color": "#bc3453",
       "count": 1
     },
     "atkTerritory": {
-      "id": 53,
-      "name": "Kota Administrasi Jakarta Timur",
-      "province": "DKI Jakarta",
+      "id": 502,
+      "name": "Simalungun",
+      "province": "Sumatera Utara",
       "cScreen": [
-        415.9,
-        561.9
+        186.3,
+        287.3
       ]
     },
     "defTerritory": {
-      "id": 52,
-      "name": "Kota Administrasi Jakarta Selatan",
-      "province": "DKI Jakarta",
+      "id": 479,
+      "name": "Deli Serdang",
+      "province": "Sumatera Utara",
       "cScreen": [
-        413,
-        561.9
+        173.1,
+        273.4
       ]
     },
     "success": false,
@@ -5627,10 +5627,10 @@
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Kepanikan di kawasan SCBD setelah IHSG anjlok bebas dan aturan bursa FCA bikin investor ritel demo di depan gedung BEI.",
-      "story": "Konvoi tempur Kota Administrasi Jakarta Timur dipukul mundur secara memalukan oleh barisan emak-emak naik motor matic sein kiri tapi belok kanan.",
+      "casusBelli": "Preman simpang menolak bayar uang koordinasi ke pos perbatasan, memicu perang terbuka antar-lorong.",
+      "story": "Pasukan penyerbu Karo dihadang mobil Maung Pindad yang atapnya bocor dan mogok tepat di tengah jembatan perbatasan.",
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Kepanikan di kawasan SCBD setelah IHSG...] Kota Administrasi Jakarta Selatan sukses menghalau serbuan Kota Administrasi Jakarta Timur!",
+      "bannerText": "🛡️ [PEMICU: Preman simpang menolak bayar uang koor...] Deli Serdang sukses menghalau serbuan Karo!",
       "impact": "Kerugian Logistik Penyerbu",
       "atmosphere": "Garnisun Sukses Bertahan"
     }
@@ -5638,6 +5638,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 180,
+      "date": "Desember 2044",
+      "atk": "Karo",
+      "def": "Deli Serdang",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Preman simpang menolak bayar uang koordinasi ke pos perbatasan, memicu perang terbuka antar-lorong."
+    },
     {
       "round": 179,
       "date": "November 2044",
@@ -6127,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Antrean tiket kapal feri ASDP macet horor 24 jam di dermaga pelabuhan penyeberangan."
-    },
-    {
-      "round": 130,
-      "date": "Oktober 2040",
-      "atk": "Konawe",
-      "def": "Luwu Utara",
-      "success": true,
-      "elim": "Luwu Utara",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Luwu Utara Runtuh & Lenyap dari Peta",
-      "casusBelli": "Petugas Bea Cukai perbatasan menahan kiriman peti jenazah dan mainan robot action figure koleksi bupati."
     }
   ]
 }
