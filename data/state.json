@@ -1,7 +1,7 @@
 {
-  "round": 181,
+  "round": 182,
   "year": 2045,
-  "month": 1,
+  "month": 2,
   "activeFactionsCount": 417,
   "territoryOwner": [
     0,
@@ -477,7 +477,7 @@
     470,
     471,
     472,
-    254,
+    259,
     259,
     469,
     490,
@@ -3058,7 +3058,7 @@
       "name": "Pesisir Barat",
       "province": "Lampung",
       "color": "#b74738",
-      "territoryCount": 2,
+      "territoryCount": 1,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -3108,7 +3108,7 @@
       "name": "Way Kanan",
       "province": "Lampung",
       "color": "#ac2f64",
-      "territoryCount": 2,
+      "territoryCount": 3,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,59 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 181,
-    "date": "Januari 2045",
-    "monthNumber": 1,
+    "round": 182,
+    "date": "Februari 2045",
+    "monthNumber": 2,
     "yearNumber": 2045,
     "atkFaction": {
-      "id": 339,
-      "name": "Pegunungan Bintang",
-      "province": "Papua Pegunungan",
-      "color": "#2b9c93",
+      "id": 259,
+      "name": "Way Kanan",
+      "province": "Lampung",
+      "color": "#ac2f64",
       "count": 3
     },
     "defFaction": {
-      "id": 335,
-      "name": "Jayawijaya",
-      "province": "Papua Pegunungan",
-      "color": "#bc3455",
+      "id": 254,
+      "name": "Pesisir Barat",
+      "province": "Lampung",
+      "color": "#b74738",
       "count": 1
     },
     "atkTerritory": {
-      "id": 341,
-      "name": "Yahukimo",
-      "province": "Papua Pegunungan",
+      "id": 474,
+      "name": "Ogan Komering Ulu Timur",
+      "province": "Sumatera Selatan",
       "cScreen": [
-        1379.4,
-        508.7
+        345.9,
+        498.6
       ]
     },
     "defTerritory": {
-      "id": 335,
-      "name": "Jayawijaya",
-      "province": "Papua Pegunungan",
+      "id": 473,
+      "name": "Ogan Komering Ulu Selatan",
+      "province": "Sumatera Selatan",
       "cScreen": [
-        1358.8,
-        498.3
+        327.2,
+        513.6
       ]
     },
-    "success": false,
+    "success": true,
     "eliminated": null,
     "activeFactionsCount": 417,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Konflik ormas razia lisensi Rumah Makan Padang yang juru masaknya ternyata bukan orang Minang asli.",
-      "story": "Pertahanan Jayawijaya sukses mengusir musuh berkat tembakan basoka Sound Horeg 80.000 watt yang bikin telinga pasukan penyerbu berdenging 3 hari 3 malam.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Konflik ormas razia lisensi Rumah Maka...] Jayawijaya sukses menghalau serbuan Pegunungan Bintang!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita.",
+      "story": "Pasukan elit Way Kanan melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Ogan Komering Ulu Selatan kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.",
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "bannerText": "⚔️ [PEMICU: Warga murka kabut asap pekat karhutla ...] Way Kanan berhasil menaklukkan sektor Ogan Komering Ulu Selatan!",
+      "impact": "Wilayah Berpindah Tangan",
+      "atmosphere": "Penyerbuan Berhasil"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 182,
+      "date": "Februari 2045",
+      "atk": "Way Kanan",
+      "def": "Ogan Komering Ulu Selatan",
+      "success": true,
+      "elim": null,
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita."
+    },
     {
       "round": 181,
       "date": "Januari 2045",
@@ -6127,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Warga geram diekspor kabut asap karhutla tiap kemarau lalu melancarkan serangan balasan ke sumber titik api perbatasan."
-    },
-    {
-      "round": 132,
-      "date": "Desember 2040",
-      "atk": "Parigi Moutong",
-      "def": "Toli Toli",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Komandan pos perbatasan kalah judi online (judol) lalu mengerahkan anak buahnya merampas kas kota tetangga."
     }
   ]
 }
