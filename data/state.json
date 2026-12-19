@@ -1,7 +1,7 @@
 {
-  "round": 180,
-  "year": 2044,
-  "month": 12,
+  "round": 181,
+  "year": 2045,
+  "month": 1,
   "activeFactionsCount": 417,
   "territoryOwner": [
     0,
@@ -5585,40 +5585,40 @@
     }
   ],
   "lastBattle": {
-    "round": 180,
-    "date": "Desember 2044",
-    "monthNumber": 12,
-    "yearNumber": 2044,
+    "round": 181,
+    "date": "Januari 2045",
+    "monthNumber": 1,
+    "yearNumber": 2045,
     "atkFaction": {
-      "id": 481,
-      "name": "Karo",
-      "province": "Sumatera Utara",
-      "color": "#5e38a3",
-      "count": 2
+      "id": 339,
+      "name": "Pegunungan Bintang",
+      "province": "Papua Pegunungan",
+      "color": "#2b9c93",
+      "count": 3
     },
     "defFaction": {
-      "id": 479,
-      "name": "Deli Serdang",
-      "province": "Sumatera Utara",
-      "color": "#bc3453",
+      "id": 335,
+      "name": "Jayawijaya",
+      "province": "Papua Pegunungan",
+      "color": "#bc3455",
       "count": 1
     },
     "atkTerritory": {
-      "id": 502,
-      "name": "Simalungun",
-      "province": "Sumatera Utara",
+      "id": 341,
+      "name": "Yahukimo",
+      "province": "Papua Pegunungan",
       "cScreen": [
-        186.3,
-        287.3
+        1379.4,
+        508.7
       ]
     },
     "defTerritory": {
-      "id": 479,
-      "name": "Deli Serdang",
-      "province": "Sumatera Utara",
+      "id": 335,
+      "name": "Jayawijaya",
+      "province": "Papua Pegunungan",
       "cScreen": [
-        173.1,
-        273.4
+        1358.8,
+        498.3
       ]
     },
     "success": false,
@@ -5627,10 +5627,10 @@
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Preman simpang menolak bayar uang koordinasi ke pos perbatasan, memicu perang terbuka antar-lorong.",
-      "story": "Pasukan penyerbu Karo dihadang mobil Maung Pindad yang atapnya bocor dan mogok tepat di tengah jembatan perbatasan.",
+      "casusBelli": "Konflik ormas razia lisensi Rumah Makan Padang yang juru masaknya ternyata bukan orang Minang asli.",
+      "story": "Pertahanan Jayawijaya sukses mengusir musuh berkat tembakan basoka Sound Horeg 80.000 watt yang bikin telinga pasukan penyerbu berdenging 3 hari 3 malam.",
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Preman simpang menolak bayar uang koor...] Deli Serdang sukses menghalau serbuan Karo!",
+      "bannerText": "🛡️ [PEMICU: Konflik ormas razia lisensi Rumah Maka...] Jayawijaya sukses menghalau serbuan Pegunungan Bintang!",
       "impact": "Kerugian Logistik Penyerbu",
       "atmosphere": "Garnisun Sukses Bertahan"
     }
@@ -5638,6 +5638,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 181,
+      "date": "Januari 2045",
+      "atk": "Pegunungan Bintang",
+      "def": "Jayawijaya",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Konflik ormas razia lisensi Rumah Makan Padang yang juru masaknya ternyata bukan orang Minang asli."
+    },
     {
       "round": 180,
       "date": "Desember 2044",
@@ -6127,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Komandan pos perbatasan kalah judi online (judol) lalu mengerahkan anak buahnya merampas kas kota tetangga."
-    },
-    {
-      "round": 131,
-      "date": "November 2040",
-      "atk": "Pegunungan Arfak",
-      "def": "Tambrauw",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Antrean tiket kapal feri ASDP macet horor 24 jam di dermaga pelabuhan penyeberangan."
     }
   ]
 }
