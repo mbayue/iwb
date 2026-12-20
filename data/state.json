@@ -1,8 +1,8 @@
 {
-  "round": 185,
+  "round": 186,
   "year": 2045,
-  "month": 5,
-  "activeFactionsCount": 416,
+  "month": 6,
+  "activeFactionsCount": 415,
   "territoryOwner": [
     0,
     1,
@@ -434,7 +434,7 @@
     427,
     428,
     429,
-    430,
+    428,
     431,
     432,
     433,
@@ -4798,7 +4798,7 @@
       "name": "Bolaang Mongondow Selatan",
       "province": "Sulawesi Utara",
       "color": "#42aea2",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -4818,10 +4818,10 @@
       "name": "Bolaang Mongondow Utara",
       "province": "Sulawesi Utara",
       "color": "#71a834",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 186,
+      "eliminatedBy": 428
     },
     {
       "id": 431,
@@ -5585,59 +5585,73 @@
     }
   ],
   "lastBattle": {
-    "round": 185,
-    "date": "Mei 2045",
-    "monthNumber": 5,
+    "round": 186,
+    "date": "Juni 2045",
+    "monthNumber": 6,
     "yearNumber": 2045,
     "atkFaction": {
-      "id": 21,
-      "name": "Pidie Jaya",
-      "province": "Aceh",
-      "color": "#943f33",
-      "count": 1
+      "id": 428,
+      "name": "Bolaang Mongondow Selatan",
+      "province": "Sulawesi Utara",
+      "color": "#42aea2",
+      "count": 2
     },
     "defFaction": {
-      "id": 20,
-      "name": "Pidie",
-      "province": "Aceh",
-      "color": "#4254ae",
-      "count": 1
+      "id": 430,
+      "name": "Bolaang Mongondow Utara",
+      "province": "Sulawesi Utara",
+      "color": "#71a834",
+      "count": 0
     },
     "atkTerritory": {
-      "id": 21,
-      "name": "Pidie Jaya",
-      "province": "Aceh",
+      "id": 428,
+      "name": "Bolaang Mongondow Selatan",
+      "province": "Sulawesi Utara",
       "cScreen": [
-        100.6,
-        226.7
+        917.2,
+        363.7
       ]
     },
     "defTerritory": {
-      "id": 20,
-      "name": "Pidie",
-      "province": "Aceh",
+      "id": 430,
+      "name": "Bolaang Mongondow Utara",
+      "province": "Sulawesi Utara",
       "cScreen": [
-        96.1,
-        227.9
+        904.6,
+        354.7
       ]
     },
-    "success": false,
-    "eliminated": null,
-    "activeFactionsCount": 416,
+    "success": true,
+    "eliminated": {
+      "id": 430,
+      "name": "Bolaang Mongondow Utara",
+      "province": "Sulawesi Utara"
+    },
+    "activeFactionsCount": 415,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Server pertahanan perbatasan lumpuh total gara-gara password admin diganti jadi \"Admin#1234\".",
-      "story": "Pertahanan Pidie sukses mengusir musuh berkat tembakan basoka Sound Horeg 80.000 watt yang bikin telinga pasukan penyerbu berdenging 3 hari 3 malam.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Server pertahanan perbatasan lumpuh to...] Pidie sukses menghalau serbuan Pidie Jaya!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "IHSG bursa anjlok parah hingga trading halt BEI, pialang saham panik dan melampiaskannya dengan menyerbu kota sebelah.",
+      "story": "Pasukan elit Bolaang Mongondow Selatan melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Bolaang Mongondow Utara kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.\n\n💀 NASIB AKHIR:\nGelar kehormatan bupati Bolaang Mongondow Utara dicabut kampus, aset rekening dibekukan PPATK, dan wilayah Bolaang Mongondow Utara resmi diambil alih oleh Bolaang Mongondow Selatan!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Bolaang Mongondow Utara Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: IHSG bursa anjlok parah hingga trading...] Bolaang Mongondow Selatan menjebol Bolaang Mongondow Utara! 💀 Bolaang Mongondow Utara RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 186,
+      "date": "Juni 2045",
+      "atk": "Bolaang Mongondow Selatan",
+      "def": "Bolaang Mongondow Utara",
+      "success": true,
+      "elim": "Bolaang Mongondow Utara",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Bolaang Mongondow Utara Runtuh & Lenyap dari Peta",
+      "casusBelli": "IHSG bursa anjlok parah hingga trading halt BEI, pialang saham panik dan melampiaskannya dengan menyerbu kota sebelah."
+    },
     {
       "round": 185,
       "date": "Mei 2045",
@@ -6127,16 +6141,6 @@
       "elim": "Banggai",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Banggai Runtuh & Lenyap dari Peta",
       "casusBelli": "Pungli karcis masuk pulau wisata pantai pasir putih naik 5 kali lipat secara sepihak."
-    },
-    {
-      "round": 136,
-      "date": "April 2041",
-      "atk": "Halmahera Tengah",
-      "def": "Kota Tidore Kepulauan",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Gegara tergiur skandal Zarof Ricar, bupati menyerbu kota tetangga demi mencari tumpukan uang tunai 1 triliun dan 51 kg emas batangan Antam."
     }
   ]
 }
