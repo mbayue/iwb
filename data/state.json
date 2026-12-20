@@ -1,8 +1,8 @@
 {
-  "round": 183,
+  "round": 184,
   "year": 2045,
-  "month": 3,
-  "activeFactionsCount": 417,
+  "month": 4,
+  "activeFactionsCount": 416,
   "territoryOwner": [
     0,
     1,
@@ -13,7 +13,7 @@
     6,
     7,
     8,
-    9,
+    11,
     10,
     11,
     12,
@@ -608,10 +608,10 @@
       "name": "Aceh Timur",
       "province": "Aceh",
       "color": "#339470",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 184,
+      "eliminatedBy": 11
     },
     {
       "id": 10,
@@ -628,7 +628,7 @@
       "name": "Bener Meriah",
       "province": "Aceh",
       "color": "#a0bc34",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,59 +5585,73 @@
     }
   ],
   "lastBattle": {
-    "round": 183,
-    "date": "Maret 2045",
-    "monthNumber": 3,
+    "round": 184,
+    "date": "April 2045",
+    "monthNumber": 4,
     "yearNumber": 2045,
     "atkFaction": {
-      "id": 124,
-      "name": "Magelang",
-      "province": "Jawa Tengah",
-      "color": "#3c9f4e",
-      "count": 1
-    },
-    "defFaction": {
-      "id": 137,
-      "name": "Wonosobo",
-      "province": "Jawa Tengah",
-      "color": "#40b33d",
+      "id": 11,
+      "name": "Bener Meriah",
+      "province": "Aceh",
+      "color": "#a0bc34",
       "count": 2
     },
+    "defFaction": {
+      "id": 9,
+      "name": "Aceh Timur",
+      "province": "Aceh",
+      "color": "#339470",
+      "count": 0
+    },
     "atkTerritory": {
-      "id": 58,
-      "name": "Kulon Progo",
-      "province": "Daerah Istimewa Yogyakarta",
+      "id": 11,
+      "name": "Bener Meriah",
+      "province": "Aceh",
       "cScreen": [
-        512.2,
-        607.6
+        123.5,
+        236.1
       ]
     },
     "defTerritory": {
-      "id": 129,
-      "name": "Purworejo",
-      "province": "Jawa Tengah",
+      "id": 9,
+      "name": "Aceh Timur",
+      "province": "Aceh",
       "cScreen": [
-        506.8,
-        604.1
+        141.7,
+        240.6
       ]
     },
-    "success": false,
-    "eliminated": null,
-    "activeFactionsCount": 417,
+    "success": true,
+    "eliminated": {
+      "id": 9,
+      "name": "Aceh Timur",
+      "province": "Aceh"
+    },
+    "activeFactionsCount": 416,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Magelang melancarkan invasi setelah para menteri kabinet selesai digembleng baris-berbaris di Akmil.",
-      "story": "Operasi invasi Magelang macet total karena harga bensin impor melambung tinggi akibat kurs Rupiah jebol, membuat konvoi mogok massal di SPBU.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Magelang melancarkan invasi setelah pa...] Purworejo sukses menghalau serbuan Magelang!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah.",
+      "story": "Pasukan elit Bener Meriah melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Aceh Timur kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.\n\n💀 NASIB AKHIR:\nBupati Aceh Timur diciduk tim Kejaksaan Agung bersama sitaan brankas uang tunai 1 triliun dan 51 kg emas batangan di balik kasur! Faksi Aceh Timur resmi BUBAR dan disita negara!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Aceh Timur Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Kurs Rupiah anjlok melemah tembus 17.0...] Bener Meriah menjebol Aceh Timur! 💀 Aceh Timur RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 184,
+      "date": "April 2045",
+      "atk": "Bener Meriah",
+      "def": "Aceh Timur",
+      "success": true,
+      "elim": "Aceh Timur",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Aceh Timur Runtuh & Lenyap dari Peta",
+      "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah."
+    },
     {
       "round": 183,
       "date": "Maret 2045",
@@ -6127,16 +6141,6 @@
       "elim": "Ogan Komering Ulu Selatan",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Ogan Komering Ulu Selatan Runtuh & Lenyap dari Peta",
       "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita."
-    },
-    {
-      "round": 134,
-      "date": "Februari 2041",
-      "atk": "Kolaka",
-      "def": "Kolaka Timur",
-      "success": true,
-      "elim": "Kolaka Timur",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kolaka Timur Runtuh & Lenyap dari Peta",
-      "casusBelli": "Pejabat perbatasan dipaksa ikut retret ala Akmil Magelang dan push-up di tengah sawah berlumpur."
     }
   ]
 }
