@@ -1,7 +1,7 @@
 {
-  "round": 186,
+  "round": 187,
   "year": 2045,
-  "month": 6,
+  "month": 7,
   "activeFactionsCount": 415,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 186,
-    "date": "Juni 2045",
-    "monthNumber": 6,
+    "round": 187,
+    "date": "Juli 2045",
+    "monthNumber": 7,
     "yearNumber": 2045,
     "atkFaction": {
-      "id": 428,
-      "name": "Bolaang Mongondow Selatan",
-      "province": "Sulawesi Utara",
-      "color": "#42aea2",
+      "id": 315,
+      "name": "Keerom",
+      "province": "Papua",
+      "color": "#349c2b",
       "count": 2
     },
     "defFaction": {
-      "id": 430,
-      "name": "Bolaang Mongondow Utara",
-      "province": "Sulawesi Utara",
-      "color": "#71a834",
-      "count": 0
+      "id": 339,
+      "name": "Pegunungan Bintang",
+      "province": "Papua Pegunungan",
+      "color": "#2b9c93",
+      "count": 3
     },
     "atkTerritory": {
-      "id": 428,
-      "name": "Bolaang Mongondow Selatan",
-      "province": "Sulawesi Utara",
+      "id": 315,
+      "name": "Keerom",
+      "province": "Papua",
       "cScreen": [
-        917.2,
-        363.7
+        1410,
+        481.7
       ]
     },
     "defTerritory": {
-      "id": 430,
-      "name": "Bolaang Mongondow Utara",
-      "province": "Sulawesi Utara",
+      "id": 339,
+      "name": "Pegunungan Bintang",
+      "province": "Papua Pegunungan",
       "cScreen": [
-        904.6,
-        354.7
+        1403.9,
+        503.1
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 430,
-      "name": "Bolaang Mongondow Utara",
-      "province": "Sulawesi Utara"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 415,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "IHSG bursa anjlok parah hingga trading halt BEI, pialang saham panik dan melampiaskannya dengan menyerbu kota sebelah.",
-      "story": "Pasukan elit Bolaang Mongondow Selatan melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Bolaang Mongondow Utara kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.\n\n💀 NASIB AKHIR:\nGelar kehormatan bupati Bolaang Mongondow Utara dicabut kampus, aset rekening dibekukan PPATK, dan wilayah Bolaang Mongondow Utara resmi diambil alih oleh Bolaang Mongondow Selatan!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Bolaang Mongondow Utara Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: IHSG bursa anjlok parah hingga trading...] Bolaang Mongondow Selatan menjebol Bolaang Mongondow Utara! 💀 Bolaang Mongondow Utara RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut.",
+      "story": "Kapal penyerbu Keerom terdampar di karang dangkal akibat nakhoda sibuk live TikTok, memudahkan penjaga pantai Pegunungan Bintang mengusir mereka dengan mercon.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Sengketa kepemilikan karang pulau tak ...] Pegunungan Bintang sukses menghalau serbuan Keerom!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 187,
+      "date": "Juli 2045",
+      "atk": "Keerom",
+      "def": "Pegunungan Bintang",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
+    },
     {
       "round": 186,
       "date": "Juni 2045",
@@ -6131,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Server pertahanan perbatasan lumpuh total gara-gara password admin diganti jadi \"Admin#1234\"."
-    },
-    {
-      "round": 137,
-      "date": "Mei 2041",
-      "atk": "Morowali Utara",
-      "def": "Banggai",
-      "success": true,
-      "elim": "Banggai",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Banggai Runtuh & Lenyap dari Peta",
-      "casusBelli": "Pungli karcis masuk pulau wisata pantai pasir putih naik 5 kali lipat secara sepihak."
     }
   ]
 }
