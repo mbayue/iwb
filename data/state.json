@@ -1,7 +1,7 @@
 {
-  "round": 187,
+  "round": 188,
   "year": 2045,
-  "month": 7,
+  "month": 8,
   "activeFactionsCount": 415,
   "territoryOwner": [
     0,
@@ -5585,40 +5585,40 @@
     }
   ],
   "lastBattle": {
-    "round": 187,
-    "date": "Juli 2045",
-    "monthNumber": 7,
+    "round": 188,
+    "date": "Agustus 2045",
+    "monthNumber": 8,
     "yearNumber": 2045,
     "atkFaction": {
-      "id": 315,
-      "name": "Keerom",
-      "province": "Papua",
-      "color": "#349c2b",
-      "count": 2
+      "id": 134,
+      "name": "Tegal",
+      "province": "Jawa Tengah",
+      "color": "#abb738",
+      "count": 1
     },
     "defFaction": {
-      "id": 339,
-      "name": "Pegunungan Bintang",
-      "province": "Papua Pegunungan",
-      "color": "#2b9c93",
-      "count": 3
+      "id": 122,
+      "name": "Kota Tegal",
+      "province": "Jawa Tengah",
+      "color": "#386bb7",
+      "count": 2
     },
     "atkTerritory": {
-      "id": 315,
-      "name": "Keerom",
-      "province": "Papua",
+      "id": 134,
+      "name": "Tegal",
+      "province": "Jawa Tengah",
       "cScreen": [
-        1410,
-        481.7
+        482.5,
+        584.3
       ]
     },
     "defTerritory": {
-      "id": 339,
-      "name": "Pegunungan Bintang",
-      "province": "Papua Pegunungan",
+      "id": 122,
+      "name": "Kota Tegal",
+      "province": "Jawa Tengah",
       "cScreen": [
-        1403.9,
-        503.1
+        481.2,
+        579.7
       ]
     },
     "success": false,
@@ -5627,10 +5627,10 @@
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut.",
-      "story": "Kapal penyerbu Keerom terdampar di karang dangkal akibat nakhoda sibuk live TikTok, memudahkan penjaga pantai Pegunungan Bintang mengusir mereka dengan mercon.",
+      "casusBelli": "Warga mengamuk ukuran tahu dan tempe gorengan mengecil setipis kartu ATM akibat harga kedelai impor meroket drastis.",
+      "story": "Pasukan Tegal tersesat di tengah perkebunan sawit karena supir konvoi mengikuti arahan Google Maps rute jalan setapak.",
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Sengketa kepemilikan karang pulau tak ...] Pegunungan Bintang sukses menghalau serbuan Keerom!",
+      "bannerText": "🛡️ [PEMICU: Warga mengamuk ukuran tahu dan tempe g...] Kota Tegal sukses menghalau serbuan Tegal!",
       "impact": "Kerugian Logistik Penyerbu",
       "atmosphere": "Garnisun Sukses Bertahan"
     }
@@ -5638,6 +5638,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 188,
+      "date": "Agustus 2045",
+      "atk": "Tegal",
+      "def": "Kota Tegal",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Warga mengamuk ukuran tahu dan tempe gorengan mengecil setipis kartu ATM akibat harga kedelai impor meroket drastis."
+    },
     {
       "round": 187,
       "date": "Juli 2045",
@@ -6127,16 +6137,6 @@
       "elim": "Yahukimo",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Yahukimo Runtuh & Lenyap dari Peta",
       "casusBelli": "Gegara tergiur skandal Zarof Ricar, bupati menyerbu kota tetangga demi mencari tumpukan uang tunai 1 triliun dan 51 kg emas batangan Antam."
-    },
-    {
-      "round": 138,
-      "date": "Juni 2041",
-      "atk": "Maros",
-      "def": "Kota Makassar",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Server pertahanan perbatasan lumpuh total gara-gara password admin diganti jadi \"Admin#1234\"."
     }
   ]
 }
