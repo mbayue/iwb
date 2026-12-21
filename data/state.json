@@ -1,8 +1,8 @@
 {
-  "round": 189,
+  "round": 190,
   "year": 2045,
-  "month": 9,
-  "activeFactionsCount": 414,
+  "month": 10,
+  "activeFactionsCount": 413,
   "territoryOwner": [
     0,
     1,
@@ -306,7 +306,7 @@
     299,
     300,
     301,
-    302,
+    301,
     301,
     305,
     305,
@@ -3528,7 +3528,7 @@
       "name": "Manggarai Timur",
       "province": "Nusa Tenggara Timur",
       "color": "#a3384a",
-      "territoryCount": 2,
+      "territoryCount": 3,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -3538,10 +3538,10 @@
       "name": "Nagekeo",
       "province": "Nusa Tenggara Timur",
       "color": "#38b748",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 190,
+      "eliminatedBy": 301
     },
     {
       "id": 303,
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 189,
-    "date": "September 2045",
-    "monthNumber": 9,
+    "round": 190,
+    "date": "Oktober 2045",
+    "monthNumber": 10,
     "yearNumber": 2045,
     "atkFaction": {
-      "id": 257,
-      "name": "Tulang Bawang",
-      "province": "Lampung",
-      "color": "#b3b23d",
-      "count": 2
+      "id": 301,
+      "name": "Manggarai Timur",
+      "province": "Nusa Tenggara Timur",
+      "color": "#a3384a",
+      "count": 3
     },
     "defFaction": {
-      "id": 249,
-      "name": "Lampung Tengah",
-      "province": "Lampung",
-      "color": "#947333",
+      "id": 302,
+      "name": "Nagekeo",
+      "province": "Nusa Tenggara Timur",
+      "color": "#38b748",
       "count": 0
     },
     "atkTerritory": {
-      "id": 257,
-      "name": "Tulang Bawang",
-      "province": "Lampung",
+      "id": 303,
+      "name": "Ngada",
+      "province": "Nusa Tenggara Timur",
       "cScreen": [
-        376.2,
-        506.2
+        831.7,
+        632.2
       ]
     },
     "defTerritory": {
-      "id": 249,
-      "name": "Lampung Tengah",
-      "province": "Lampung",
+      "id": 302,
+      "name": "Nagekeo",
+      "province": "Nusa Tenggara Timur",
       "cScreen": [
-        365.8,
-        522.1
+        839.9,
+        633.5
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 249,
-      "name": "Lampung Tengah",
-      "province": "Lampung"
+      "id": 302,
+      "name": "Nagekeo",
+      "province": "Nusa Tenggara Timur"
     },
-    "activeFactionsCount": 414,
+    "activeFactionsCount": 413,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa jalan provinsi yang berlubang parah tapi di laporan pertanggungjawaban diklaim mulus beraspal.",
-      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Tulang Bawang sukses merebut tugu perbatasan dan gedung dinas Lampung Tengah. Bendera Lampung Tengah diturunkan dan diganti bendera kejayaan Tulang Bawang.\n\n💀 NASIB AKHIR:\nBupati Lampung Tengah dijemput helikopter KPK saat sarapan roti seharga 400 ribu; kantor dinas dilelang dan faksi Lampung Tengah resmi BUBAR!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Lampung Tengah Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Sengketa jalan provinsi yang berlubang...] Tulang Bawang menjebol Lampung Tengah! 💀 Lampung Tengah RUNTUH!",
+      "casusBelli": "Server pertahanan perbatasan lumpuh total gara-gara password admin diganti jadi \"Admin#1234\".",
+      "story": "Konvoi pick-up dan motor brong Manggarai Timur menerobos gerbang batas teritorial Nagekeo saat subuh. Pasukan pertahanan Nagekeo tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Nagekeo resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Nagekeo resmi disita dan diubah jadi gerai Mie Gacoan cabang Manggarai Timur!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Nagekeo Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Server pertahanan perbatasan lumpuh to...] Manggarai Timur menjebol Nagekeo! 💀 Nagekeo RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 190,
+      "date": "Oktober 2045",
+      "atk": "Manggarai Timur",
+      "def": "Nagekeo",
+      "success": true,
+      "elim": "Nagekeo",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Nagekeo Runtuh & Lenyap dari Peta",
+      "casusBelli": "Server pertahanan perbatasan lumpuh total gara-gara password admin diganti jadi \"Admin#1234\"."
+    },
     {
       "round": 189,
       "date": "September 2045",
@@ -6131,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Magelang melancarkan invasi setelah para menteri kabinet selesai digembleng baris-berbaris di Akmil."
-    },
-    {
-      "round": 140,
-      "date": "Agustus 2041",
-      "atk": "Karangasem",
-      "def": "Buleleng",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Pegawai Komdigi perbatasan ketahuan membekingi situs slot online kakek zeus milik bandar kota sebelah."
     }
   ]
 }
