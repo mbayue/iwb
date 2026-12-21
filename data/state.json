@@ -1,8 +1,8 @@
 {
-  "round": 190,
+  "round": 191,
   "year": 2045,
-  "month": 10,
-  "activeFactionsCount": 413,
+  "month": 11,
+  "activeFactionsCount": 412,
   "territoryOwner": [
     0,
     1,
@@ -412,7 +412,7 @@
     405,
     406,
     371,
-    408,
+    406,
     409,
     410,
     411,
@@ -4578,7 +4578,7 @@
       "name": "Poso",
       "province": "Sulawesi Tengah",
       "color": "#a86a34",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -4598,10 +4598,10 @@
       "name": "Tojo Una Una",
       "province": "Sulawesi Tengah",
       "color": "#90378b",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 191,
+      "eliminatedBy": 406
     },
     {
       "id": 409,
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 190,
-    "date": "Oktober 2045",
-    "monthNumber": 10,
+    "round": 191,
+    "date": "November 2045",
+    "monthNumber": 11,
     "yearNumber": 2045,
     "atkFaction": {
-      "id": 301,
-      "name": "Manggarai Timur",
-      "province": "Nusa Tenggara Timur",
-      "color": "#a3384a",
-      "count": 3
+      "id": 406,
+      "name": "Poso",
+      "province": "Sulawesi Tengah",
+      "color": "#a86a34",
+      "count": 2
     },
     "defFaction": {
-      "id": 302,
-      "name": "Nagekeo",
-      "province": "Nusa Tenggara Timur",
-      "color": "#38b748",
+      "id": 408,
+      "name": "Tojo Una Una",
+      "province": "Sulawesi Tengah",
+      "color": "#90378b",
       "count": 0
     },
     "atkTerritory": {
-      "id": 303,
-      "name": "Ngada",
-      "province": "Nusa Tenggara Timur",
+      "id": 406,
+      "name": "Poso",
+      "province": "Sulawesi Tengah",
       "cScreen": [
-        831.7,
-        632.2
+        816.7,
+        427.6
       ]
     },
     "defTerritory": {
-      "id": 302,
-      "name": "Nagekeo",
-      "province": "Nusa Tenggara Timur",
+      "id": 408,
+      "name": "Tojo Una Una",
+      "province": "Sulawesi Tengah",
       "cScreen": [
-        839.9,
-        633.5
+        853.7,
+        401.3
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 302,
-      "name": "Nagekeo",
-      "province": "Nusa Tenggara Timur"
+      "id": 408,
+      "name": "Tojo Una Una",
+      "province": "Sulawesi Tengah"
     },
-    "activeFactionsCount": 413,
+    "activeFactionsCount": 412,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Server pertahanan perbatasan lumpuh total gara-gara password admin diganti jadi \"Admin#1234\".",
-      "story": "Konvoi pick-up dan motor brong Manggarai Timur menerobos gerbang batas teritorial Nagekeo saat subuh. Pasukan pertahanan Nagekeo tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Nagekeo resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Nagekeo resmi disita dan diubah jadi gerai Mie Gacoan cabang Manggarai Timur!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Nagekeo Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Server pertahanan perbatasan lumpuh to...] Manggarai Timur menjebol Nagekeo! 💀 Nagekeo RUNTUH!",
+      "casusBelli": "Kapal nelayan dituduh melanggar batas zona tangkap cumi-cumi dan kepiting bakau tanpa izin.",
+      "story": "Armada kapal pendarat Poso menyamar sebagai rombongan ziarah wali sanga dan sukses merapat di pelabuhan Tojo Una Una. Sebelum satpol PP sadar, seluruh dermaga dan pos karcis telah diambil alih.\n\n💀 NASIB AKHIR:\nSeluruh kantor dinas Tojo Una Una terkepung kabut asap karhutla level berbahaya; aparatur pemda mengungsi permanen menyerahkan kekuasaan kota ke Poso!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Tojo Una Una Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Kapal nelayan dituduh melanggar batas ...] Poso menjebol Tojo Una Una! 💀 Tojo Una Una RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 191,
+      "date": "November 2045",
+      "atk": "Poso",
+      "def": "Tojo Una Una",
+      "success": true,
+      "elim": "Tojo Una Una",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Tojo Una Una Runtuh & Lenyap dari Peta",
+      "casusBelli": "Kapal nelayan dituduh melanggar batas zona tangkap cumi-cumi dan kepiting bakau tanpa izin."
+    },
     {
       "round": 190,
       "date": "Oktober 2045",
@@ -6131,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
       "casusBelli": "Dana investor asing kabur massal dari bursa efek, memicu krisis likuiditas dan penjarahan kas pemda perbatasan."
-    },
-    {
-      "round": 141,
-      "date": "September 2041",
-      "atk": "Temanggung",
-      "def": "Magelang",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Magelang melancarkan invasi setelah para menteri kabinet selesai digembleng baris-berbaris di Akmil."
     }
   ]
 }
