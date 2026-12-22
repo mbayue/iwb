@@ -1,7 +1,7 @@
 {
-  "round": 194,
+  "round": 195,
   "year": 2046,
-  "month": 2,
+  "month": 3,
   "activeFactionsCount": 412,
   "territoryOwner": [
     0,
@@ -5585,59 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 194,
-    "date": "Februari 2046",
-    "monthNumber": 2,
+    "round": 195,
+    "date": "Maret 2046",
+    "monthNumber": 3,
     "yearNumber": 2046,
     "atkFaction": {
-      "id": 147,
-      "name": "Kota Batu",
-      "province": "Jawa Timur",
-      "color": "#9c902b",
+      "id": 185,
+      "name": "Sambas",
+      "province": "Kalimantan Barat",
+      "color": "#3d3fb3",
       "count": 2
     },
     "defFaction": {
-      "id": 160,
-      "name": "Mojokerto",
-      "province": "Jawa Timur",
-      "color": "#9f803c",
+      "id": 180,
+      "name": "Kota Singkawang",
+      "province": "Kalimantan Barat",
+      "color": "#663790",
       "count": 1
     },
     "atkTerritory": {
-      "id": 147,
-      "name": "Kota Batu",
-      "province": "Jawa Timur",
+      "id": 185,
+      "name": "Sambas",
+      "province": "Kalimantan Barat",
       "cScreen": [
-        582.1,
-        607.6
+        488,
+        335.1
       ]
     },
     "defTerritory": {
-      "id": 159,
-      "name": "Malang",
-      "province": "Jawa Timur",
+      "id": 180,
+      "name": "Kota Singkawang",
+      "province": "Kalimantan Barat",
       "cScreen": [
-        584.7,
-        614.8
+        478.7,
+        350.8
       ]
     },
-    "success": true,
+    "success": false,
     "eliminated": null,
     "activeFactionsCount": 412,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Bupati murka jatah mobil dinas Maung Garuda Pindad tertukar dengan mobil pick-up sayur.",
-      "story": "Pasukan elit Kota Batu melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Malang kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.",
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "bannerText": "⚔️ [PEMICU: Bupati murka jatah mobil dinas Maung G...] Kota Batu berhasil menaklukkan sektor Malang!",
-      "impact": "Wilayah Berpindah Tangan",
-      "atmosphere": "Penyerbuan Berhasil"
+      "casusBelli": "Sengketa jatah impor gula dan kuota beras Bulog yang malah ditimbun di gudang pupuk bupati.",
+      "story": "Pasukan penyerbu Sambas kehilangan semangat tempur dan mogok setelah tahu dana pensiun tentara ludes nyangkut di saham gorengan ARB 7 hari berturut-turut.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Sengketa jatah impor gula dan kuota be...] Kota Singkawang sukses menghalau serbuan Sambas!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 195,
+      "date": "Maret 2046",
+      "atk": "Sambas",
+      "def": "Kota Singkawang",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Sengketa jatah impor gula dan kuota beras Bulog yang malah ditimbun di gudang pupuk bupati."
+    },
     {
       "round": 194,
       "date": "Februari 2046",
@@ -6127,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Warga geram diekspor kabut asap karhutla tiap kemarau lalu melancarkan serangan balasan ke sumber titik api perbatasan."
-    },
-    {
-      "round": 145,
-      "date": "Januari 2042",
-      "atk": "Gunungkidul",
-      "def": "Sleman",
-      "success": true,
-      "elim": "Sleman",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sleman Runtuh & Lenyap dari Peta",
-      "casusBelli": "Helikopter pemadam karhutla salah sasaran dan malah menyiram kuah bakso hajatan kepala desa di perbatasan."
     }
   ]
 }
