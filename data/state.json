@@ -1,7 +1,7 @@
 {
-  "round": 191,
+  "round": 192,
   "year": 2045,
-  "month": 11,
+  "month": 12,
   "activeFactionsCount": 412,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 191,
-    "date": "November 2045",
-    "monthNumber": 11,
+    "round": 192,
+    "date": "Desember 2045",
+    "monthNumber": 12,
     "yearNumber": 2045,
     "atkFaction": {
-      "id": 406,
-      "name": "Poso",
-      "province": "Sulawesi Tengah",
-      "color": "#a86a34",
-      "count": 2
+      "id": 383,
+      "name": "Kota Pare Pare",
+      "province": "Sulawesi Selatan",
+      "color": "#55bc34",
+      "count": 1
     },
     "defFaction": {
-      "id": 408,
-      "name": "Tojo Una Una",
-      "province": "Sulawesi Tengah",
-      "color": "#90378b",
-      "count": 0
+      "id": 390,
+      "name": "Sidenreng Rappang",
+      "province": "Sulawesi Selatan",
+      "color": "#982f44",
+      "count": 2
     },
     "atkTerritory": {
-      "id": 406,
-      "name": "Poso",
-      "province": "Sulawesi Tengah",
+      "id": 383,
+      "name": "Kota Pare Pare",
+      "province": "Sulawesi Selatan",
       "cScreen": [
-        816.7,
-        427.6
+        792.6,
+        495.9
       ]
     },
     "defTerritory": {
-      "id": 408,
-      "name": "Tojo Una Una",
-      "province": "Sulawesi Tengah",
+      "id": 390,
+      "name": "Sidenreng Rappang",
+      "province": "Sulawesi Selatan",
       "cScreen": [
-        853.7,
-        401.3
+        802.3,
+        489.4
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 408,
-      "name": "Tojo Una Una",
-      "province": "Sulawesi Tengah"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 412,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Kapal nelayan dituduh melanggar batas zona tangkap cumi-cumi dan kepiting bakau tanpa izin.",
-      "story": "Armada kapal pendarat Poso menyamar sebagai rombongan ziarah wali sanga dan sukses merapat di pelabuhan Tojo Una Una. Sebelum satpol PP sadar, seluruh dermaga dan pos karcis telah diambil alih.\n\n💀 NASIB AKHIR:\nSeluruh kantor dinas Tojo Una Una terkepung kabut asap karhutla level berbahaya; aparatur pemda mengungsi permanen menyerahkan kekuasaan kota ke Poso!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Tojo Una Una Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Kapal nelayan dituduh melanggar batas ...] Poso menjebol Tojo Una Una! 💀 Tojo Una Una RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Skandal suap vonis bebas 3 hakim perbatasan terbongkar; kardus isi uang miliaran disita berujung perang terbuka antar-daerah.",
+      "story": "Serangan mendadak Kota Pare Pare batal total setelah seluruh pejabat penyerbu mendadak dipanggil KPK untuk klarifikasi LHKPN.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Skandal suap vonis bebas 3 hakim perba...] Sidenreng Rappang sukses menghalau serbuan Kota Pare Pare!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 192,
+      "date": "Desember 2045",
+      "atk": "Kota Pare Pare",
+      "def": "Sidenreng Rappang",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Skandal suap vonis bebas 3 hakim perbatasan terbongkar; kardus isi uang miliaran disita berujung perang terbuka antar-daerah."
+    },
     {
       "round": 191,
       "date": "November 2045",
@@ -6131,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Rebutan kuota program Makan Bergizi Gratis (MBG) yang jatah susunya tertukar dengan susu kedelai basi."
-    },
-    {
-      "round": 142,
-      "date": "Oktober 2041",
-      "atk": "Teluk Wondama",
-      "def": "Teluk Bintuni",
-      "success": true,
-      "elim": null,
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "casusBelli": "Dana investor asing kabur massal dari bursa efek, memicu krisis likuiditas dan penjarahan kas pemda perbatasan."
     }
   ]
 }
