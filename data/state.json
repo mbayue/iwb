@@ -1,7 +1,7 @@
 {
-  "round": 193,
+  "round": 194,
   "year": 2046,
-  "month": 1,
+  "month": 2,
   "activeFactionsCount": 412,
   "territoryOwner": [
     0,
@@ -163,7 +163,7 @@
     156,
     157,
     158,
-    160,
+    147,
     160,
     161,
     162,
@@ -1988,7 +1988,7 @@
       "name": "Kota Batu",
       "province": "Jawa Timur",
       "color": "#9c902b",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -2118,7 +2118,7 @@
       "name": "Mojokerto",
       "province": "Jawa Timur",
       "color": "#9f803c",
-      "territoryCount": 2,
+      "territoryCount": 1,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,59 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 193,
-    "date": "Januari 2046",
-    "monthNumber": 1,
+    "round": 194,
+    "date": "Februari 2046",
+    "monthNumber": 2,
     "yearNumber": 2046,
     "atkFaction": {
-      "id": 404,
-      "name": "Morowali Utara",
-      "province": "Sulawesi Tengah",
-      "color": "#4eae42",
+      "id": 147,
+      "name": "Kota Batu",
+      "province": "Jawa Timur",
+      "color": "#9c902b",
       "count": 2
     },
     "defFaction": {
-      "id": 406,
-      "name": "Poso",
-      "province": "Sulawesi Tengah",
-      "color": "#a86a34",
-      "count": 2
+      "id": 160,
+      "name": "Mojokerto",
+      "province": "Jawa Timur",
+      "color": "#9f803c",
+      "count": 1
     },
     "atkTerritory": {
-      "id": 404,
-      "name": "Morowali Utara",
-      "province": "Sulawesi Tengah",
+      "id": 147,
+      "name": "Kota Batu",
+      "province": "Jawa Timur",
       "cScreen": [
-        844.1,
-        432.1
+        582.1,
+        607.6
       ]
     },
     "defTerritory": {
-      "id": 406,
-      "name": "Poso",
-      "province": "Sulawesi Tengah",
+      "id": 159,
+      "name": "Malang",
+      "province": "Jawa Timur",
       "cScreen": [
-        816.7,
-        427.6
+        584.7,
+        614.8
       ]
     },
-    "success": false,
+    "success": true,
     "eliminated": null,
     "activeFactionsCount": 412,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Pejabat perbatasan dipaksa ikut retret ala Akmil Magelang dan push-up di tengah sawah berlumpur.",
-      "story": "Operasi invasi Morowali Utara macet total karena harga bensin impor melambung tinggi akibat kurs Rupiah jebol, membuat konvoi mogok massal di SPBU.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Pejabat perbatasan dipaksa ikut retret...] Poso sukses menghalau serbuan Morowali Utara!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Bupati murka jatah mobil dinas Maung Garuda Pindad tertukar dengan mobil pick-up sayur.",
+      "story": "Pasukan elit Kota Batu melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Malang kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.",
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "bannerText": "⚔️ [PEMICU: Bupati murka jatah mobil dinas Maung G...] Kota Batu berhasil menaklukkan sektor Malang!",
+      "impact": "Wilayah Berpindah Tangan",
+      "atmosphere": "Penyerbuan Berhasil"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 194,
+      "date": "Februari 2046",
+      "atk": "Kota Batu",
+      "def": "Malang",
+      "success": true,
+      "elim": null,
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "casusBelli": "Bupati murka jatah mobil dinas Maung Garuda Pindad tertukar dengan mobil pick-up sayur."
+    },
     {
       "round": 193,
       "date": "Januari 2046",
@@ -6127,16 +6137,6 @@
       "elim": "Sleman",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Sleman Runtuh & Lenyap dari Peta",
       "casusBelli": "Helikopter pemadam karhutla salah sasaran dan malah menyiram kuah bakso hajatan kepala desa di perbatasan."
-    },
-    {
-      "round": 144,
-      "date": "Desember 2041",
-      "atk": "Sabu Raijua",
-      "def": "Rote Ndao",
-      "success": true,
-      "elim": "Rote Ndao",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Rote Ndao Runtuh & Lenyap dari Peta",
-      "casusBelli": "Antrean tiket kapal feri ASDP macet horor 24 jam di dermaga pelabuhan penyeberangan."
     }
   ]
 }
