@@ -1,7 +1,7 @@
 {
-  "round": 192,
-  "year": 2045,
-  "month": 12,
+  "round": 193,
+  "year": 2046,
+  "month": 1,
   "activeFactionsCount": 412,
   "territoryOwner": [
     0,
@@ -5585,40 +5585,40 @@
     }
   ],
   "lastBattle": {
-    "round": 192,
-    "date": "Desember 2045",
-    "monthNumber": 12,
-    "yearNumber": 2045,
+    "round": 193,
+    "date": "Januari 2046",
+    "monthNumber": 1,
+    "yearNumber": 2046,
     "atkFaction": {
-      "id": 383,
-      "name": "Kota Pare Pare",
-      "province": "Sulawesi Selatan",
-      "color": "#55bc34",
-      "count": 1
+      "id": 404,
+      "name": "Morowali Utara",
+      "province": "Sulawesi Tengah",
+      "color": "#4eae42",
+      "count": 2
     },
     "defFaction": {
-      "id": 390,
-      "name": "Sidenreng Rappang",
-      "province": "Sulawesi Selatan",
-      "color": "#982f44",
+      "id": 406,
+      "name": "Poso",
+      "province": "Sulawesi Tengah",
+      "color": "#a86a34",
       "count": 2
     },
     "atkTerritory": {
-      "id": 383,
-      "name": "Kota Pare Pare",
-      "province": "Sulawesi Selatan",
+      "id": 404,
+      "name": "Morowali Utara",
+      "province": "Sulawesi Tengah",
       "cScreen": [
-        792.6,
-        495.9
+        844.1,
+        432.1
       ]
     },
     "defTerritory": {
-      "id": 390,
-      "name": "Sidenreng Rappang",
-      "province": "Sulawesi Selatan",
+      "id": 406,
+      "name": "Poso",
+      "province": "Sulawesi Tengah",
       "cScreen": [
-        802.3,
-        489.4
+        816.7,
+        427.6
       ]
     },
     "success": false,
@@ -5627,10 +5627,10 @@
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Skandal suap vonis bebas 3 hakim perbatasan terbongkar; kardus isi uang miliaran disita berujung perang terbuka antar-daerah.",
-      "story": "Serangan mendadak Kota Pare Pare batal total setelah seluruh pejabat penyerbu mendadak dipanggil KPK untuk klarifikasi LHKPN.",
+      "casusBelli": "Pejabat perbatasan dipaksa ikut retret ala Akmil Magelang dan push-up di tengah sawah berlumpur.",
+      "story": "Operasi invasi Morowali Utara macet total karena harga bensin impor melambung tinggi akibat kurs Rupiah jebol, membuat konvoi mogok massal di SPBU.",
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Skandal suap vonis bebas 3 hakim perba...] Sidenreng Rappang sukses menghalau serbuan Kota Pare Pare!",
+      "bannerText": "🛡️ [PEMICU: Pejabat perbatasan dipaksa ikut retret...] Poso sukses menghalau serbuan Morowali Utara!",
       "impact": "Kerugian Logistik Penyerbu",
       "atmosphere": "Garnisun Sukses Bertahan"
     }
@@ -5638,6 +5638,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 193,
+      "date": "Januari 2046",
+      "atk": "Morowali Utara",
+      "def": "Poso",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Pejabat perbatasan dipaksa ikut retret ala Akmil Magelang dan push-up di tengah sawah berlumpur."
+    },
     {
       "round": 192,
       "date": "Desember 2045",
@@ -6127,16 +6137,6 @@
       "elim": "Rote Ndao",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Rote Ndao Runtuh & Lenyap dari Peta",
       "casusBelli": "Antrean tiket kapal feri ASDP macet horor 24 jam di dermaga pelabuhan penyeberangan."
-    },
-    {
-      "round": 143,
-      "date": "November 2041",
-      "atk": "Kota Palopo",
-      "def": "Sidenreng Rappang",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Rebutan kuota program Makan Bergizi Gratis (MBG) yang jatah susunya tertukar dengan susu kedelai basi."
     }
   ]
 }
