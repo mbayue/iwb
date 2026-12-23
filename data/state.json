@@ -1,7 +1,7 @@
 {
-  "round": 195,
+  "round": 196,
   "year": 2046,
-  "month": 3,
+  "month": 4,
   "activeFactionsCount": 412,
   "territoryOwner": [
     0,
@@ -345,7 +345,7 @@
     338,
     339,
     318,
-    339,
+    343,
     342,
     343,
     339,
@@ -3908,7 +3908,7 @@
       "name": "Pegunungan Bintang",
       "province": "Papua Pegunungan",
       "color": "#2b9c93",
-      "territoryCount": 3,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -3948,7 +3948,7 @@
       "name": "Asmat",
       "province": "Papua Selatan",
       "color": "#ac3a2f",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,59 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 195,
-    "date": "Maret 2046",
-    "monthNumber": 3,
+    "round": 196,
+    "date": "April 2046",
+    "monthNumber": 4,
     "yearNumber": 2046,
     "atkFaction": {
-      "id": 185,
-      "name": "Sambas",
-      "province": "Kalimantan Barat",
-      "color": "#3d3fb3",
+      "id": 343,
+      "name": "Asmat",
+      "province": "Papua Selatan",
+      "color": "#ac3a2f",
       "count": 2
     },
     "defFaction": {
-      "id": 180,
-      "name": "Kota Singkawang",
-      "province": "Kalimantan Barat",
-      "color": "#663790",
-      "count": 1
+      "id": 339,
+      "name": "Pegunungan Bintang",
+      "province": "Papua Pegunungan",
+      "color": "#2b9c93",
+      "count": 2
     },
     "atkTerritory": {
-      "id": 185,
-      "name": "Sambas",
-      "province": "Kalimantan Barat",
+      "id": 343,
+      "name": "Asmat",
+      "province": "Papua Selatan",
       "cScreen": [
-        488,
-        335.1
+        1351.5,
+        531.3
       ]
     },
     "defTerritory": {
-      "id": 180,
-      "name": "Kota Singkawang",
-      "province": "Kalimantan Barat",
+      "id": 341,
+      "name": "Yahukimo",
+      "province": "Papua Pegunungan",
       "cScreen": [
-        478.7,
-        350.8
+        1379.4,
+        508.7
       ]
     },
-    "success": false,
+    "success": true,
     "eliminated": null,
     "activeFactionsCount": 412,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa jatah impor gula dan kuota beras Bulog yang malah ditimbun di gudang pupuk bupati.",
-      "story": "Pasukan penyerbu Sambas kehilangan semangat tempur dan mogok setelah tahu dana pensiun tentara ludes nyangkut di saham gorengan ARB 7 hari berturut-turut.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Sengketa jatah impor gula dan kuota be...] Kota Singkawang sukses menghalau serbuan Sambas!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut.",
+      "story": "Pasukan marinir Asmat menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Yahukimo berhasil diamankan.",
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "bannerText": "⚔️ [PEMICU: Sengketa kepemilikan karang pulau tak ...] Asmat berhasil menaklukkan sektor Yahukimo!",
+      "impact": "Wilayah Berpindah Tangan",
+      "atmosphere": "Penyerbuan Berhasil"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 196,
+      "date": "April 2046",
+      "atk": "Asmat",
+      "def": "Yahukimo",
+      "success": true,
+      "elim": null,
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
+    },
     {
       "round": 195,
       "date": "Maret 2046",
@@ -6127,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
-    },
-    {
-      "round": 146,
-      "date": "Februari 2042",
-      "atk": "Kota Madiun",
-      "def": "Madiun",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Warga geram diekspor kabut asap karhutla tiap kemarau lalu melancarkan serangan balasan ke sumber titik api perbatasan."
     }
   ]
 }
