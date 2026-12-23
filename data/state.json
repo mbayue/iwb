@@ -1,8 +1,8 @@
 {
-  "round": 197,
+  "round": 198,
   "year": 2046,
-  "month": 5,
-  "activeFactionsCount": 411,
+  "month": 6,
+  "activeFactionsCount": 410,
   "territoryOwner": [
     0,
     1,
@@ -76,7 +76,7 @@
     69,
     70,
     71,
-    72,
+    66,
     66,
     74,
     243,
@@ -1178,7 +1178,7 @@
       "name": "Batanghari",
       "province": "Jambi",
       "color": "#7d982f",
-      "territoryCount": 2,
+      "territoryCount": 3,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -1238,10 +1238,10 @@
       "name": "Muaro Jambi",
       "province": "Jambi",
       "color": "#378f90",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 198,
+      "eliminatedBy": 66
     },
     {
       "id": 73,
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 197,
-    "date": "Mei 2046",
-    "monthNumber": 5,
+    "round": 198,
+    "date": "Juni 2046",
+    "monthNumber": 6,
     "yearNumber": 2046,
     "atkFaction": {
-      "id": 178,
-      "name": "Ketapang",
-      "province": "Kalimantan Barat",
-      "color": "#a8343b",
-      "count": 4
+      "id": 66,
+      "name": "Batanghari",
+      "province": "Jambi",
+      "color": "#7d982f",
+      "count": 3
     },
     "defFaction": {
-      "id": 187,
-      "name": "Sekadau",
-      "province": "Kalimantan Barat",
-      "color": "#2fac76",
+      "id": 72,
+      "name": "Muaro Jambi",
+      "province": "Jambi",
+      "color": "#378f90",
       "count": 0
     },
     "atkTerritory": {
-      "id": 178,
-      "name": "Ketapang",
-      "province": "Kalimantan Barat",
+      "id": 66,
+      "name": "Batanghari",
+      "province": "Jambi",
       "cScreen": [
-        523.9,
-        424.4
+        304.6,
+        430
       ]
     },
     "defTerritory": {
-      "id": 187,
-      "name": "Sekadau",
-      "province": "Kalimantan Barat",
+      "id": 72,
+      "name": "Muaro Jambi",
+      "province": "Jambi",
       "cScreen": [
-        535.2,
-        377.5
+        318.7,
+        425.9
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 187,
-      "name": "Sekadau",
-      "province": "Kalimantan Barat"
+      "id": 72,
+      "name": "Muaro Jambi",
+      "province": "Jambi"
     },
-    "activeFactionsCount": 411,
+    "activeFactionsCount": 410,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Antrean tiket kapal feri ASDP macet horor 24 jam di dermaga pelabuhan penyeberangan.",
-      "story": "Pasukan marinir Ketapang menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Sekadau berhasil diamankan.\n\n💀 NASIB AKHIR:\nFaksi Sekadau resmi BUBAR! Seluruh warga Sekadau kini wajib ganti KTP, bayar retribusi ke dinasti Ketapang, dan dilarang membanggakan kuliner asalnya.",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sekadau Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Antrean tiket kapal feri ASDP macet ho...] Ketapang menjebol Sekadau! 💀 Sekadau RUNTUH!",
+      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita.",
+      "story": "Laskar Batanghari memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Muaro Jambi. Tanpa stok sambal dan amunisi cadangan, garnisun Muaro Jambi lumpuh total dan menyatakan menyerah sukarela.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Muaro Jambi resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Muaro Jambi resmi disita dan diubah jadi gerai Mie Gacoan cabang Batanghari!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Muaro Jambi Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Warga murka kabut asap pekat karhutla ...] Batanghari menjebol Muaro Jambi! 💀 Muaro Jambi RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 198,
+      "date": "Juni 2046",
+      "atk": "Batanghari",
+      "def": "Muaro Jambi",
+      "success": true,
+      "elim": "Muaro Jambi",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Muaro Jambi Runtuh & Lenyap dari Peta",
+      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita."
+    },
     {
       "round": 197,
       "date": "Mei 2046",
@@ -6131,16 +6141,6 @@
       "elim": "Pulau Taliabu",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Pulau Taliabu Runtuh & Lenyap dari Peta",
       "casusBelli": "IHSG bursa anjlok parah hingga trading halt BEI, pialang saham panik dan melampiaskannya dengan menyerbu kota sebelah."
-    },
-    {
-      "round": 148,
-      "date": "April 2042",
-      "atk": "Sumba Barat Daya",
-      "def": "Sumba Barat",
-      "success": true,
-      "elim": "Sumba Barat",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sumba Barat Runtuh & Lenyap dari Peta",
-      "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah."
     }
   ]
 }
