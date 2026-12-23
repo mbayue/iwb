@@ -1,8 +1,8 @@
 {
-  "round": 196,
+  "round": 197,
   "year": 2046,
-  "month": 4,
-  "activeFactionsCount": 412,
+  "month": 5,
+  "activeFactionsCount": 411,
   "territoryOwner": [
     0,
     1,
@@ -191,7 +191,7 @@
     184,
     185,
     178,
-    187,
+    178,
     188,
     189,
     201,
@@ -2298,7 +2298,7 @@
       "name": "Ketapang",
       "province": "Kalimantan Barat",
       "color": "#a8343b",
-      "territoryCount": 3,
+      "territoryCount": 4,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -2388,10 +2388,10 @@
       "name": "Sekadau",
       "province": "Kalimantan Barat",
       "color": "#2fac76",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 197,
+      "eliminatedBy": 178
     },
     {
       "id": 188,
@@ -5585,59 +5585,73 @@
     }
   ],
   "lastBattle": {
-    "round": 196,
-    "date": "April 2046",
-    "monthNumber": 4,
+    "round": 197,
+    "date": "Mei 2046",
+    "monthNumber": 5,
     "yearNumber": 2046,
     "atkFaction": {
-      "id": 343,
-      "name": "Asmat",
-      "province": "Papua Selatan",
-      "color": "#ac3a2f",
-      "count": 2
+      "id": 178,
+      "name": "Ketapang",
+      "province": "Kalimantan Barat",
+      "color": "#a8343b",
+      "count": 4
     },
     "defFaction": {
-      "id": 339,
-      "name": "Pegunungan Bintang",
-      "province": "Papua Pegunungan",
-      "color": "#2b9c93",
-      "count": 2
+      "id": 187,
+      "name": "Sekadau",
+      "province": "Kalimantan Barat",
+      "color": "#2fac76",
+      "count": 0
     },
     "atkTerritory": {
-      "id": 343,
-      "name": "Asmat",
-      "province": "Papua Selatan",
+      "id": 178,
+      "name": "Ketapang",
+      "province": "Kalimantan Barat",
       "cScreen": [
-        1351.5,
-        531.3
+        523.9,
+        424.4
       ]
     },
     "defTerritory": {
-      "id": 341,
-      "name": "Yahukimo",
-      "province": "Papua Pegunungan",
+      "id": 187,
+      "name": "Sekadau",
+      "province": "Kalimantan Barat",
       "cScreen": [
-        1379.4,
-        508.7
+        535.2,
+        377.5
       ]
     },
     "success": true,
-    "eliminated": null,
-    "activeFactionsCount": 412,
+    "eliminated": {
+      "id": 187,
+      "name": "Sekadau",
+      "province": "Kalimantan Barat"
+    },
+    "activeFactionsCount": 411,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut.",
-      "story": "Pasukan marinir Asmat menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Yahukimo berhasil diamankan.",
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "bannerText": "⚔️ [PEMICU: Sengketa kepemilikan karang pulau tak ...] Asmat berhasil menaklukkan sektor Yahukimo!",
-      "impact": "Wilayah Berpindah Tangan",
-      "atmosphere": "Penyerbuan Berhasil"
+      "casusBelli": "Antrean tiket kapal feri ASDP macet horor 24 jam di dermaga pelabuhan penyeberangan.",
+      "story": "Pasukan marinir Ketapang menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Sekadau berhasil diamankan.\n\n💀 NASIB AKHIR:\nFaksi Sekadau resmi BUBAR! Seluruh warga Sekadau kini wajib ganti KTP, bayar retribusi ke dinasti Ketapang, dan dilarang membanggakan kuliner asalnya.",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sekadau Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Antrean tiket kapal feri ASDP macet ho...] Ketapang menjebol Sekadau! 💀 Sekadau RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 197,
+      "date": "Mei 2046",
+      "atk": "Ketapang",
+      "def": "Sekadau",
+      "success": true,
+      "elim": "Sekadau",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sekadau Runtuh & Lenyap dari Peta",
+      "casusBelli": "Antrean tiket kapal feri ASDP macet horor 24 jam di dermaga pelabuhan penyeberangan."
+    },
     {
       "round": 196,
       "date": "April 2046",
@@ -6127,16 +6141,6 @@
       "elim": "Sumba Barat",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Sumba Barat Runtuh & Lenyap dari Peta",
       "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah."
-    },
-    {
-      "round": 147,
-      "date": "Maret 2042",
-      "atk": "Pasangkayu",
-      "def": "Parigi Moutong",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
     }
   ]
 }
