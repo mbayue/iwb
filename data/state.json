@@ -1,8 +1,8 @@
 {
-  "round": 200,
+  "round": 201,
   "year": 2046,
-  "month": 8,
-  "activeFactionsCount": 410,
+  "month": 9,
+  "activeFactionsCount": 409,
   "territoryOwner": [
     0,
     1,
@@ -172,7 +172,7 @@
     165,
     166,
     167,
-    168,
+    138,
     143,
     170,
     171,
@@ -1898,7 +1898,7 @@
       "name": "Bangkalan",
       "province": "Jawa Timur",
       "color": "#4b2f98",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -2198,10 +2198,10 @@
       "name": "Sampang",
       "province": "Jawa Timur",
       "color": "#8e9037",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 201,
+      "eliminatedBy": 138
     },
     {
       "id": 169,
@@ -5585,59 +5585,73 @@
     }
   ],
   "lastBattle": {
-    "round": 200,
-    "date": "Agustus 2046",
-    "monthNumber": 8,
+    "round": 201,
+    "date": "September 2046",
+    "monthNumber": 9,
     "yearNumber": 2046,
     "atkFaction": {
-      "id": 24,
-      "name": "Bangli",
-      "province": "Bali",
-      "color": "#909037",
-      "count": 1
-    },
-    "defFaction": {
-      "id": 29,
-      "name": "Klungkung",
-      "province": "Bali",
-      "color": "#b3733d",
+      "id": 138,
+      "name": "Bangkalan",
+      "province": "Jawa Timur",
+      "color": "#4b2f98",
       "count": 2
     },
+    "defFaction": {
+      "id": 168,
+      "name": "Sampang",
+      "province": "Jawa Timur",
+      "color": "#8e9037",
+      "count": 0
+    },
     "atkTerritory": {
-      "id": 24,
-      "name": "Bangli",
-      "province": "Bali",
+      "id": 138,
+      "name": "Bangkalan",
+      "province": "Jawa Timur",
       "cScreen": [
-        665.1,
-        622.7
+        593.5,
+        585.1
       ]
     },
     "defTerritory": {
-      "id": 29,
-      "name": "Klungkung",
-      "province": "Bali",
+      "id": 168,
+      "name": "Sampang",
+      "province": "Jawa Timur",
       "cScreen": [
-        668.9,
-        631.6
+        602.7,
+        586.3
       ]
     },
-    "success": false,
-    "eliminated": null,
-    "activeFactionsCount": 410,
+    "success": true,
+    "eliminated": {
+      "id": 168,
+      "name": "Sampang",
+      "province": "Jawa Timur"
+    },
+    "activeFactionsCount": 409,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "IHSG bursa anjlok parah hingga trading halt BEI, pialang saham panik dan melampiaskannya dengan menyerbu kota sebelah.",
-      "story": "Serangan Bangli terpaksa ditarik mundur setelah seluruh kompi terkena diare massal akibat jajan cilok berformalin di pos batas.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: IHSG bursa anjlok parah hingga trading...] Klungkung sukses menghalau serbuan Bangli!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Sengketa pembagian royalti tambang timah 300 triliun dan perebutan kapal isap pasir timah ilegal.",
+      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Bangkalan sukses merebut tugu perbatasan dan gedung dinas Sampang. Bendera Sampang diturunkan dan diganti bendera kejayaan Bangkalan.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Sampang resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Sampang resmi disita dan diubah jadi gerai Mie Gacoan cabang Bangkalan!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sampang Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Sengketa pembagian royalti tambang tim...] Bangkalan menjebol Sampang! 💀 Sampang RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 201,
+      "date": "September 2046",
+      "atk": "Bangkalan",
+      "def": "Sampang",
+      "success": true,
+      "elim": "Sampang",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sampang Runtuh & Lenyap dari Peta",
+      "casusBelli": "Sengketa pembagian royalti tambang timah 300 triliun dan perebutan kapal isap pasir timah ilegal."
+    },
     {
       "round": 200,
       "date": "Agustus 2046",
@@ -6127,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Preman ormas berseragam loreng oranye saling klaim jatah parkir Indomaret di tugu perbatasan."
-    },
-    {
-      "round": 151,
-      "date": "Juli 2042",
-      "atk": "Pasaman Barat",
-      "def": "Agam",
-      "success": true,
-      "elim": "Agam",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Agam Runtuh & Lenyap dari Peta",
-      "casusBelli": "Skandal suap vonis bebas 3 hakim perbatasan terbongkar; kardus isi uang miliaran disita berujung perang terbuka antar-daerah."
     }
   ]
 }
