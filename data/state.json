@@ -1,8 +1,8 @@
 {
-  "round": 201,
+  "round": 202,
   "year": 2046,
-  "month": 9,
-  "activeFactionsCount": 409,
+  "month": 10,
+  "activeFactionsCount": 408,
   "territoryOwner": [
     0,
     1,
@@ -185,7 +185,7 @@
     178,
     179,
     180,
-    181,
+    177,
     182,
     183,
     184,
@@ -2288,7 +2288,7 @@
       "name": "Kayong Utara",
       "province": "Kalimantan Barat",
       "color": "#335594",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -2328,10 +2328,10 @@
       "name": "Kubu Raya",
       "province": "Kalimantan Barat",
       "color": "#a39038",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 202,
+      "eliminatedBy": 177
     },
     {
       "id": 182,
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 201,
-    "date": "September 2046",
-    "monthNumber": 9,
+    "round": 202,
+    "date": "Oktober 2046",
+    "monthNumber": 10,
     "yearNumber": 2046,
     "atkFaction": {
-      "id": 138,
-      "name": "Bangkalan",
-      "province": "Jawa Timur",
-      "color": "#4b2f98",
+      "id": 177,
+      "name": "Kayong Utara",
+      "province": "Kalimantan Barat",
+      "color": "#335594",
       "count": 2
     },
     "defFaction": {
-      "id": 168,
-      "name": "Sampang",
-      "province": "Jawa Timur",
-      "color": "#8e9037",
+      "id": 181,
+      "name": "Kubu Raya",
+      "province": "Kalimantan Barat",
+      "color": "#a39038",
       "count": 0
     },
     "atkTerritory": {
-      "id": 138,
-      "name": "Bangkalan",
-      "province": "Jawa Timur",
+      "id": 177,
+      "name": "Kayong Utara",
+      "province": "Kalimantan Barat",
       "cScreen": [
-        593.5,
-        585.1
+        500.3,
+        411.3
       ]
     },
     "defTerritory": {
-      "id": 168,
-      "name": "Sampang",
-      "province": "Jawa Timur",
+      "id": 181,
+      "name": "Kubu Raya",
+      "province": "Kalimantan Barat",
       "cScreen": [
-        602.7,
-        586.3
+        492.1,
+        390.6
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 168,
-      "name": "Sampang",
-      "province": "Jawa Timur"
+      "id": 181,
+      "name": "Kubu Raya",
+      "province": "Kalimantan Barat"
     },
-    "activeFactionsCount": 409,
+    "activeFactionsCount": 408,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa pembagian royalti tambang timah 300 triliun dan perebutan kapal isap pasir timah ilegal.",
-      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Bangkalan sukses merebut tugu perbatasan dan gedung dinas Sampang. Bendera Sampang diturunkan dan diganti bendera kejayaan Bangkalan.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Sampang resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Sampang resmi disita dan diubah jadi gerai Mie Gacoan cabang Bangkalan!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sampang Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Sengketa pembagian royalti tambang tim...] Bangkalan menjebol Sampang! 💀 Sampang RUNTUH!",
+      "casusBelli": "Bupati murka jatah mobil dinas Maung Garuda Pindad tertukar dengan mobil pick-up sayur.",
+      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Kayong Utara sukses merebut tugu perbatasan dan gedung dinas Kubu Raya. Bendera Kubu Raya diturunkan dan diganti bendera kejayaan Kayong Utara.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Kubu Raya resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Kubu Raya resmi disita dan diubah jadi gerai Mie Gacoan cabang Kayong Utara!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kubu Raya Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Bupati murka jatah mobil dinas Maung G...] Kayong Utara menjebol Kubu Raya! 💀 Kubu Raya RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 202,
+      "date": "Oktober 2046",
+      "atk": "Kayong Utara",
+      "def": "Kubu Raya",
+      "success": true,
+      "elim": "Kubu Raya",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kubu Raya Runtuh & Lenyap dari Peta",
+      "casusBelli": "Bupati murka jatah mobil dinas Maung Garuda Pindad tertukar dengan mobil pick-up sayur."
+    },
     {
       "round": 201,
       "date": "September 2046",
@@ -6131,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Kepanikan di kawasan SCBD setelah IHSG anjlok bebas dan aturan bursa FCA bikin investor ritel demo di depan gedung BEI."
-    },
-    {
-      "round": 152,
-      "date": "Agustus 2042",
-      "atk": "Katingan",
-      "def": "Seruyan",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Preman ormas berseragam loreng oranye saling klaim jatah parkir Indomaret di tugu perbatasan."
     }
   ]
 }
