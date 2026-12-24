@@ -1,7 +1,7 @@
 {
-  "round": 199,
+  "round": 200,
   "year": 2046,
-  "month": 7,
+  "month": 8,
   "activeFactionsCount": 410,
   "territoryOwner": [
     0,
@@ -5585,40 +5585,40 @@
     }
   ],
   "lastBattle": {
-    "round": 199,
-    "date": "Juli 2046",
-    "monthNumber": 7,
+    "round": 200,
+    "date": "Agustus 2046",
+    "monthNumber": 8,
     "yearNumber": 2046,
     "atkFaction": {
-      "id": 188,
-      "name": "Sintang",
-      "province": "Kalimantan Barat",
-      "color": "#9e42ae",
+      "id": 24,
+      "name": "Bangli",
+      "province": "Bali",
+      "color": "#909037",
       "count": 1
     },
     "defFaction": {
-      "id": 183,
-      "name": "Melawi",
-      "province": "Kalimantan Barat",
-      "color": "#9c2b6f",
-      "count": 1
+      "id": 29,
+      "name": "Klungkung",
+      "province": "Bali",
+      "color": "#b3733d",
+      "count": 2
     },
     "atkTerritory": {
-      "id": 188,
-      "name": "Sintang",
-      "province": "Kalimantan Barat",
+      "id": 24,
+      "name": "Bangli",
+      "province": "Bali",
       "cScreen": [
-        566,
-        374
+        665.1,
+        622.7
       ]
     },
     "defTerritory": {
-      "id": 183,
-      "name": "Melawi",
-      "province": "Kalimantan Barat",
+      "id": 29,
+      "name": "Klungkung",
+      "province": "Bali",
       "cScreen": [
-        558.8,
-        397.2
+        668.9,
+        631.6
       ]
     },
     "success": false,
@@ -5627,10 +5627,10 @@
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa pembagian setoran makelar kasus perizinan tambang pasir yang macet di meja panitera.",
-      "story": "Pasukan Sintang tersesat di tengah perkebunan sawit karena supir konvoi mengikuti arahan Google Maps rute jalan setapak.",
+      "casusBelli": "IHSG bursa anjlok parah hingga trading halt BEI, pialang saham panik dan melampiaskannya dengan menyerbu kota sebelah.",
+      "story": "Serangan Bangli terpaksa ditarik mundur setelah seluruh kompi terkena diare massal akibat jajan cilok berformalin di pos batas.",
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Sengketa pembagian setoran makelar kas...] Melawi sukses menghalau serbuan Sintang!",
+      "bannerText": "🛡️ [PEMICU: IHSG bursa anjlok parah hingga trading...] Klungkung sukses menghalau serbuan Bangli!",
       "impact": "Kerugian Logistik Penyerbu",
       "atmosphere": "Garnisun Sukses Bertahan"
     }
@@ -5638,6 +5638,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 200,
+      "date": "Agustus 2046",
+      "atk": "Bangli",
+      "def": "Klungkung",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "IHSG bursa anjlok parah hingga trading halt BEI, pialang saham panik dan melampiaskannya dengan menyerbu kota sebelah."
+    },
     {
       "round": 199,
       "date": "Juli 2046",
@@ -6127,16 +6137,6 @@
       "elim": "Agam",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Agam Runtuh & Lenyap dari Peta",
       "casusBelli": "Skandal suap vonis bebas 3 hakim perbatasan terbongkar; kardus isi uang miliaran disita berujung perang terbuka antar-daerah."
-    },
-    {
-      "round": 150,
-      "date": "Juni 2042",
-      "atk": "Way Kanan",
-      "def": "Ogan Komering Ulu Timur",
-      "success": true,
-      "elim": "Ogan Komering Ulu Timur",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Ogan Komering Ulu Timur Runtuh & Lenyap dari Peta",
-      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita."
     }
   ]
 }
