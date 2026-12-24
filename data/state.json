@@ -1,8 +1,8 @@
 {
-  "round": 202,
+  "round": 203,
   "year": 2046,
-  "month": 10,
-  "activeFactionsCount": 408,
+  "month": 11,
+  "activeFactionsCount": 407,
   "territoryOwner": [
     0,
     1,
@@ -252,7 +252,7 @@
     245,
     246,
     247,
-    248,
+    38,
     257,
     250,
     251,
@@ -898,7 +898,7 @@
       "name": "Serang",
       "province": "Banten",
       "color": "#38acb7",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -2998,10 +2998,10 @@
       "name": "Lampung Selatan",
       "province": "Lampung",
       "color": "#6942ae",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 203,
+      "eliminatedBy": 38
     },
     {
       "id": 249,
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 202,
-    "date": "Oktober 2046",
-    "monthNumber": 10,
+    "round": 203,
+    "date": "November 2046",
+    "monthNumber": 11,
     "yearNumber": 2046,
     "atkFaction": {
-      "id": 177,
-      "name": "Kayong Utara",
-      "province": "Kalimantan Barat",
-      "color": "#335594",
+      "id": 38,
+      "name": "Serang",
+      "province": "Banten",
+      "color": "#38acb7",
       "count": 2
     },
     "defFaction": {
-      "id": 181,
-      "name": "Kubu Raya",
-      "province": "Kalimantan Barat",
-      "color": "#a39038",
+      "id": 248,
+      "name": "Lampung Selatan",
+      "province": "Lampung",
+      "color": "#6942ae",
       "count": 0
     },
     "atkTerritory": {
-      "id": 177,
-      "name": "Kayong Utara",
-      "province": "Kalimantan Barat",
+      "id": 32,
+      "name": "Kota Cilegon",
+      "province": "Banten",
       "cScreen": [
-        500.3,
-        411.3
+        389.8,
+        554
       ]
     },
     "defTerritory": {
-      "id": 181,
-      "name": "Kubu Raya",
-      "province": "Kalimantan Barat",
+      "id": 248,
+      "name": "Lampung Selatan",
+      "province": "Lampung",
       "cScreen": [
-        492.1,
-        390.6
+        373.8,
+        538.3
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 181,
-      "name": "Kubu Raya",
-      "province": "Kalimantan Barat"
+      "id": 248,
+      "name": "Lampung Selatan",
+      "province": "Lampung"
     },
-    "activeFactionsCount": 408,
+    "activeFactionsCount": 407,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Bupati murka jatah mobil dinas Maung Garuda Pindad tertukar dengan mobil pick-up sayur.",
-      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Kayong Utara sukses merebut tugu perbatasan dan gedung dinas Kubu Raya. Bendera Kubu Raya diturunkan dan diganti bendera kejayaan Kayong Utara.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Kubu Raya resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Kubu Raya resmi disita dan diubah jadi gerai Mie Gacoan cabang Kayong Utara!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kubu Raya Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Bupati murka jatah mobil dinas Maung G...] Kayong Utara menjebol Kubu Raya! 💀 Kubu Raya RUNTUH!",
+      "casusBelli": "Sengketa jalan provinsi yang berlubang parah tapi di laporan pertanggungjawaban diklaim mulus beraspal.",
+      "story": "Armada kapal pendarat Serang menyamar sebagai rombongan ziarah wali sanga dan sukses merapat di pelabuhan Lampung Selatan. Sebelum satpol PP sadar, seluruh dermaga dan pos karcis telah diambil alih.\n\n💀 NASIB AKHIR:\nGelar kehormatan bupati Lampung Selatan dicabut kampus, aset rekening dibekukan PPATK, dan wilayah Lampung Selatan resmi diambil alih oleh Serang!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Lampung Selatan Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Sengketa jalan provinsi yang berlubang...] Serang menjebol Lampung Selatan! 💀 Lampung Selatan RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 203,
+      "date": "November 2046",
+      "atk": "Serang",
+      "def": "Lampung Selatan",
+      "success": true,
+      "elim": "Lampung Selatan",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Lampung Selatan Runtuh & Lenyap dari Peta",
+      "casusBelli": "Sengketa jalan provinsi yang berlubang parah tapi di laporan pertanggungjawaban diklaim mulus beraspal."
+    },
     {
       "round": 202,
       "date": "Oktober 2046",
@@ -6131,16 +6141,6 @@
       "elim": "Kotabaru",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Kotabaru Runtuh & Lenyap dari Peta",
       "casusBelli": "Kapal nelayan dituduh melanggar batas zona tangkap cumi-cumi dan kepiting bakau tanpa izin."
-    },
-    {
-      "round": 153,
-      "date": "September 2042",
-      "atk": "Kota Administrasi Jakarta Pusat",
-      "def": "Kota Administrasi Jakarta Barat",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Kepanikan di kawasan SCBD setelah IHSG anjlok bebas dan aturan bursa FCA bikin investor ritel demo di depan gedung BEI."
     }
   ]
 }
