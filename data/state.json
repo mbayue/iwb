@@ -1,8 +1,8 @@
 {
-  "round": 203,
+  "round": 204,
   "year": 2046,
-  "month": 11,
-  "activeFactionsCount": 407,
+  "month": 12,
+  "activeFactionsCount": 406,
   "territoryOwner": [
     0,
     1,
@@ -356,7 +356,7 @@
     349,
     350,
     351,
-    352,
+    348,
     353,
     354,
     355,
@@ -3998,7 +3998,7 @@
       "name": "Dogiyai",
       "province": "Papua Tengah",
       "color": "#90375f",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -4038,10 +4038,10 @@
       "name": "Paniai",
       "province": "Papua Tengah",
       "color": "#3c9f83",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 204,
+      "eliminatedBy": 348
     },
     {
       "id": 353,
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 203,
-    "date": "November 2046",
-    "monthNumber": 11,
+    "round": 204,
+    "date": "Desember 2046",
+    "monthNumber": 12,
     "yearNumber": 2046,
     "atkFaction": {
-      "id": 38,
-      "name": "Serang",
-      "province": "Banten",
-      "color": "#38acb7",
+      "id": 348,
+      "name": "Dogiyai",
+      "province": "Papua Tengah",
+      "color": "#90375f",
       "count": 2
     },
     "defFaction": {
-      "id": 248,
-      "name": "Lampung Selatan",
-      "province": "Lampung",
-      "color": "#6942ae",
+      "id": 352,
+      "name": "Paniai",
+      "province": "Papua Tengah",
+      "color": "#3c9f83",
       "count": 0
     },
     "atkTerritory": {
-      "id": 32,
-      "name": "Kota Cilegon",
-      "province": "Banten",
+      "id": 348,
+      "name": "Dogiyai",
+      "province": "Papua Tengah",
       "cScreen": [
-        389.8,
-        554
+        1262.7,
+        496.3
       ]
     },
     "defTerritory": {
-      "id": 248,
-      "name": "Lampung Selatan",
-      "province": "Lampung",
+      "id": 352,
+      "name": "Paniai",
+      "province": "Papua Tengah",
       "cScreen": [
-        373.8,
-        538.3
+        1291.1,
+        489.3
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 248,
-      "name": "Lampung Selatan",
-      "province": "Lampung"
+      "id": 352,
+      "name": "Paniai",
+      "province": "Papua Tengah"
     },
-    "activeFactionsCount": 407,
+    "activeFactionsCount": 406,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa jalan provinsi yang berlubang parah tapi di laporan pertanggungjawaban diklaim mulus beraspal.",
-      "story": "Armada kapal pendarat Serang menyamar sebagai rombongan ziarah wali sanga dan sukses merapat di pelabuhan Lampung Selatan. Sebelum satpol PP sadar, seluruh dermaga dan pos karcis telah diambil alih.\n\n💀 NASIB AKHIR:\nGelar kehormatan bupati Lampung Selatan dicabut kampus, aset rekening dibekukan PPATK, dan wilayah Lampung Selatan resmi diambil alih oleh Serang!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Lampung Selatan Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Sengketa jalan provinsi yang berlubang...] Serang menjebol Lampung Selatan! 💀 Lampung Selatan RUNTUH!",
+      "casusBelli": "Komandan pos perbatasan kalah judi online (judol) lalu mengerahkan anak buahnya merampas kas kota tetangga.",
+      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Dogiyai sukses merebut tugu perbatasan dan gedung dinas Paniai. Bendera Paniai diturunkan dan diganti bendera kejayaan Dogiyai.\n\n💀 NASIB AKHIR:\nSeluruh kantor dinas Paniai terkepung kabut asap karhutla level berbahaya; aparatur pemda mengungsi permanen menyerahkan kekuasaan kota ke Dogiyai!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Paniai Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Komandan pos perbatasan kalah judi onl...] Dogiyai menjebol Paniai! 💀 Paniai RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 204,
+      "date": "Desember 2046",
+      "atk": "Dogiyai",
+      "def": "Paniai",
+      "success": true,
+      "elim": "Paniai",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Paniai Runtuh & Lenyap dari Peta",
+      "casusBelli": "Komandan pos perbatasan kalah judi online (judol) lalu mengerahkan anak buahnya merampas kas kota tetangga."
+    },
     {
       "round": 203,
       "date": "November 2046",
@@ -6131,16 +6141,6 @@
       "elim": "Sukamara",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Sukamara Runtuh & Lenyap dari Peta",
       "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
-    },
-    {
-      "round": 154,
-      "date": "Oktober 2042",
-      "atk": "Paser",
-      "def": "Kotabaru",
-      "success": true,
-      "elim": "Kotabaru",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kotabaru Runtuh & Lenyap dari Peta",
-      "casusBelli": "Kapal nelayan dituduh melanggar batas zona tangkap cumi-cumi dan kepiting bakau tanpa izin."
     }
   ]
 }
