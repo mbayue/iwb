@@ -1,7 +1,7 @@
 {
-  "round": 206,
+  "round": 207,
   "year": 2047,
-  "month": 2,
+  "month": 3,
   "activeFactionsCount": 404,
   "territoryOwner": [
     0,
@@ -477,7 +477,7 @@
     470,
     471,
     472,
-    259,
+    247,
     259,
     469,
     490,
@@ -2988,7 +2988,7 @@
       "name": "Lampung Barat",
       "province": "Lampung",
       "color": "#2fac38",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -3108,7 +3108,7 @@
       "name": "Way Kanan",
       "province": "Lampung",
       "color": "#ac2f64",
-      "territoryCount": 3,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 206,
-    "date": "Februari 2047",
-    "monthNumber": 2,
+    "round": 207,
+    "date": "Maret 2047",
+    "monthNumber": 3,
     "yearNumber": 2047,
     "atkFaction": {
-      "id": 137,
-      "name": "Wonosobo",
-      "province": "Jawa Tengah",
-      "color": "#40b33d",
-      "count": 3
+      "id": 247,
+      "name": "Lampung Barat",
+      "province": "Lampung",
+      "color": "#2fac38",
+      "count": 2
     },
     "defFaction": {
-      "id": 115,
-      "name": "Kebumen",
-      "province": "Jawa Tengah",
-      "color": "#ac2f67",
-      "count": 0
+      "id": 259,
+      "name": "Way Kanan",
+      "province": "Lampung",
+      "color": "#ac2f64",
+      "count": 2
     },
     "atkTerritory": {
-      "id": 129,
-      "name": "Purworejo",
-      "province": "Jawa Tengah",
+      "id": 247,
+      "name": "Lampung Barat",
+      "province": "Lampung",
       "cScreen": [
-        506.8,
-        604.1
+        337,
+        525.7
       ]
     },
     "defTerritory": {
-      "id": 115,
-      "name": "Kebumen",
-      "province": "Jawa Tengah",
+      "id": 473,
+      "name": "Ogan Komering Ulu Selatan",
+      "province": "Sumatera Selatan",
       "cScreen": [
-        495.8,
-        601.9
+        327.2,
+        513.6
       ]
     },
     "success": true,
-    "eliminated": {
-      "id": 115,
-      "name": "Kebumen",
-      "province": "Jawa Tengah"
-    },
+    "eliminated": null,
     "activeFactionsCount": 404,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa pembagian setoran makelar kasus perizinan tambang pasir yang macet di meja panitera.",
-      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Wonosobo sukses merebut tugu perbatasan dan gedung dinas Kebumen. Bendera Kebumen diturunkan dan diganti bendera kejayaan Wonosobo.\n\n💀 NASIB AKHIR:\nGelar kehormatan bupati Kebumen dicabut kampus, aset rekening dibekukan PPATK, dan wilayah Kebumen resmi diambil alih oleh Wonosobo!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kebumen Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Sengketa pembagian setoran makelar kas...] Wonosobo menjebol Kebumen! 💀 Kebumen RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Sengketa jalan provinsi yang berlubang parah tapi di laporan pertanggungjawaban diklaim mulus beraspal.",
+      "story": "Laskar Lampung Barat memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Ogan Komering Ulu Selatan. Tanpa stok sambal dan amunisi cadangan, garnisun Ogan Komering Ulu Selatan lumpuh total dan menyatakan menyerah sukarela.",
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "bannerText": "⚔️ [PEMICU: Sengketa jalan provinsi yang berlubang...] Lampung Barat berhasil menaklukkan sektor Ogan Komering Ulu Selatan!",
+      "impact": "Wilayah Berpindah Tangan",
+      "atmosphere": "Penyerbuan Berhasil"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 207,
+      "date": "Maret 2047",
+      "atk": "Lampung Barat",
+      "def": "Ogan Komering Ulu Selatan",
+      "success": true,
+      "elim": null,
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "casusBelli": "Sengketa jalan provinsi yang berlubang parah tapi di laporan pertanggungjawaban diklaim mulus beraspal."
+    },
     {
       "round": 206,
       "date": "Februari 2047",
@@ -6131,16 +6137,6 @@
       "elim": "Karangasem",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Karangasem Runtuh & Lenyap dari Peta",
       "casusBelli": "Razia iPhone 16 selundupan tanpa sertifikasi TKDN di pos batas yang disita buat dipakai anak camat."
-    },
-    {
-      "round": 157,
-      "date": "Januari 2043",
-      "atk": "Mamberamo Raya",
-      "def": "Tolikara",
-      "success": true,
-      "elim": "Tolikara",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Tolikara Runtuh & Lenyap dari Peta",
-      "casusBelli": "Antrean tiket kapal feri ASDP macet horor 24 jam di dermaga pelabuhan penyeberangan."
     }
   ]
 }
