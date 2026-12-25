@@ -1,8 +1,8 @@
 {
-  "round": 204,
-  "year": 2046,
-  "month": 12,
-  "activeFactionsCount": 406,
+  "round": 205,
+  "year": 2047,
+  "month": 1,
+  "activeFactionsCount": 405,
   "territoryOwner": [
     0,
     1,
@@ -55,7 +55,7 @@
     48,
     45,
     50,
-    51,
+    52,
     52,
     53,
     54,
@@ -1028,17 +1028,17 @@
       "name": "Kota Administrasi Jakarta Pusat",
       "province": "DKI Jakarta",
       "color": "#2b9c8f",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 205,
+      "eliminatedBy": 52
     },
     {
       "id": 52,
       "name": "Kota Administrasi Jakarta Selatan",
       "province": "DKI Jakarta",
       "color": "#9f3c8e",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 204,
-    "date": "Desember 2046",
-    "monthNumber": 12,
-    "yearNumber": 2046,
+    "round": 205,
+    "date": "Januari 2047",
+    "monthNumber": 1,
+    "yearNumber": 2047,
     "atkFaction": {
-      "id": 348,
-      "name": "Dogiyai",
-      "province": "Papua Tengah",
-      "color": "#90375f",
+      "id": 52,
+      "name": "Kota Administrasi Jakarta Selatan",
+      "province": "DKI Jakarta",
+      "color": "#9f3c8e",
       "count": 2
     },
     "defFaction": {
-      "id": 352,
-      "name": "Paniai",
-      "province": "Papua Tengah",
-      "color": "#3c9f83",
+      "id": 51,
+      "name": "Kota Administrasi Jakarta Pusat",
+      "province": "DKI Jakarta",
+      "color": "#2b9c8f",
       "count": 0
     },
     "atkTerritory": {
-      "id": 348,
-      "name": "Dogiyai",
-      "province": "Papua Tengah",
+      "id": 52,
+      "name": "Kota Administrasi Jakarta Selatan",
+      "province": "DKI Jakarta",
       "cScreen": [
-        1262.7,
-        496.3
+        413,
+        561.9
       ]
     },
     "defTerritory": {
-      "id": 352,
-      "name": "Paniai",
-      "province": "Papua Tengah",
+      "id": 51,
+      "name": "Kota Administrasi Jakarta Pusat",
+      "province": "DKI Jakarta",
       "cScreen": [
-        1291.1,
-        489.3
+        413.9,
+        559.3
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 352,
-      "name": "Paniai",
-      "province": "Papua Tengah"
+      "id": 51,
+      "name": "Kota Administrasi Jakarta Pusat",
+      "province": "DKI Jakarta"
     },
-    "activeFactionsCount": 406,
+    "activeFactionsCount": 405,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Komandan pos perbatasan kalah judi online (judol) lalu mengerahkan anak buahnya merampas kas kota tetangga.",
-      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Dogiyai sukses merebut tugu perbatasan dan gedung dinas Paniai. Bendera Paniai diturunkan dan diganti bendera kejayaan Dogiyai.\n\n💀 NASIB AKHIR:\nSeluruh kantor dinas Paniai terkepung kabut asap karhutla level berbahaya; aparatur pemda mengungsi permanen menyerahkan kekuasaan kota ke Dogiyai!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Paniai Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Komandan pos perbatasan kalah judi onl...] Dogiyai menjebol Paniai! 💀 Paniai RUNTUH!",
+      "casusBelli": "Kepanikan di kawasan SCBD setelah IHSG anjlok bebas dan aturan bursa FCA bikin investor ritel demo di depan gedung BEI.",
+      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Kota Administrasi Jakarta Selatan sukses merebut tugu perbatasan dan gedung dinas Kota Administrasi Jakarta Pusat. Bendera Kota Administrasi Jakarta Pusat diturunkan dan diganti bendera kejayaan Kota Administrasi Jakarta Selatan.\n\n💀 NASIB AKHIR:\nBupati Kota Administrasi Jakarta Pusat dijemput helikopter KPK saat sarapan roti seharga 400 ribu; kantor dinas dilelang dan faksi Kota Administrasi Jakarta Pusat resmi BUBAR!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Administrasi Jakarta Pusat Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Kepanikan di kawasan SCBD setelah IHSG...] Kota Administrasi Jakarta Selatan menjebol Kota Administrasi Jakarta Pusat! 💀 Kota Administrasi Jakarta Pusat RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 205,
+      "date": "Januari 2047",
+      "atk": "Kota Administrasi Jakarta Selatan",
+      "def": "Kota Administrasi Jakarta Pusat",
+      "success": true,
+      "elim": "Kota Administrasi Jakarta Pusat",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Administrasi Jakarta Pusat Runtuh & Lenyap dari Peta",
+      "casusBelli": "Kepanikan di kawasan SCBD setelah IHSG anjlok bebas dan aturan bursa FCA bikin investor ritel demo di depan gedung BEI."
+    },
     {
       "round": 204,
       "date": "Desember 2046",
@@ -6130,16 +6140,6 @@
       "success": true,
       "elim": null,
       "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
-    },
-    {
-      "round": 155,
-      "date": "November 2042",
-      "atk": "Ketapang",
-      "def": "Sukamara",
-      "success": true,
-      "elim": "Sukamara",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sukamara Runtuh & Lenyap dari Peta",
       "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
     }
   ]
