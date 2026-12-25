@@ -1,8 +1,8 @@
 {
-  "round": 205,
+  "round": 206,
   "year": 2047,
-  "month": 1,
-  "activeFactionsCount": 405,
+  "month": 2,
+  "activeFactionsCount": 404,
   "territoryOwner": [
     0,
     1,
@@ -119,7 +119,7 @@
     162,
     113,
     114,
-    115,
+    137,
     116,
     117,
     118,
@@ -1668,10 +1668,10 @@
       "name": "Kebumen",
       "province": "Jawa Tengah",
       "color": "#ac2f67",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 206,
+      "eliminatedBy": 137
     },
     {
       "id": 116,
@@ -1888,7 +1888,7 @@
       "name": "Wonosobo",
       "province": "Jawa Tengah",
       "color": "#40b33d",
-      "territoryCount": 2,
+      "territoryCount": 3,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 205,
-    "date": "Januari 2047",
-    "monthNumber": 1,
+    "round": 206,
+    "date": "Februari 2047",
+    "monthNumber": 2,
     "yearNumber": 2047,
     "atkFaction": {
-      "id": 52,
-      "name": "Kota Administrasi Jakarta Selatan",
-      "province": "DKI Jakarta",
-      "color": "#9f3c8e",
-      "count": 2
+      "id": 137,
+      "name": "Wonosobo",
+      "province": "Jawa Tengah",
+      "color": "#40b33d",
+      "count": 3
     },
     "defFaction": {
-      "id": 51,
-      "name": "Kota Administrasi Jakarta Pusat",
-      "province": "DKI Jakarta",
-      "color": "#2b9c8f",
+      "id": 115,
+      "name": "Kebumen",
+      "province": "Jawa Tengah",
+      "color": "#ac2f67",
       "count": 0
     },
     "atkTerritory": {
-      "id": 52,
-      "name": "Kota Administrasi Jakarta Selatan",
-      "province": "DKI Jakarta",
+      "id": 129,
+      "name": "Purworejo",
+      "province": "Jawa Tengah",
       "cScreen": [
-        413,
-        561.9
+        506.8,
+        604.1
       ]
     },
     "defTerritory": {
-      "id": 51,
-      "name": "Kota Administrasi Jakarta Pusat",
-      "province": "DKI Jakarta",
+      "id": 115,
+      "name": "Kebumen",
+      "province": "Jawa Tengah",
       "cScreen": [
-        413.9,
-        559.3
+        495.8,
+        601.9
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 51,
-      "name": "Kota Administrasi Jakarta Pusat",
-      "province": "DKI Jakarta"
+      "id": 115,
+      "name": "Kebumen",
+      "province": "Jawa Tengah"
     },
-    "activeFactionsCount": 405,
+    "activeFactionsCount": 404,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Kepanikan di kawasan SCBD setelah IHSG anjlok bebas dan aturan bursa FCA bikin investor ritel demo di depan gedung BEI.",
-      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Kota Administrasi Jakarta Selatan sukses merebut tugu perbatasan dan gedung dinas Kota Administrasi Jakarta Pusat. Bendera Kota Administrasi Jakarta Pusat diturunkan dan diganti bendera kejayaan Kota Administrasi Jakarta Selatan.\n\n💀 NASIB AKHIR:\nBupati Kota Administrasi Jakarta Pusat dijemput helikopter KPK saat sarapan roti seharga 400 ribu; kantor dinas dilelang dan faksi Kota Administrasi Jakarta Pusat resmi BUBAR!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Administrasi Jakarta Pusat Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Kepanikan di kawasan SCBD setelah IHSG...] Kota Administrasi Jakarta Selatan menjebol Kota Administrasi Jakarta Pusat! 💀 Kota Administrasi Jakarta Pusat RUNTUH!",
+      "casusBelli": "Sengketa pembagian setoran makelar kasus perizinan tambang pasir yang macet di meja panitera.",
+      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Wonosobo sukses merebut tugu perbatasan dan gedung dinas Kebumen. Bendera Kebumen diturunkan dan diganti bendera kejayaan Wonosobo.\n\n💀 NASIB AKHIR:\nGelar kehormatan bupati Kebumen dicabut kampus, aset rekening dibekukan PPATK, dan wilayah Kebumen resmi diambil alih oleh Wonosobo!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kebumen Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Sengketa pembagian setoran makelar kas...] Wonosobo menjebol Kebumen! 💀 Kebumen RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 206,
+      "date": "Februari 2047",
+      "atk": "Wonosobo",
+      "def": "Kebumen",
+      "success": true,
+      "elim": "Kebumen",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kebumen Runtuh & Lenyap dari Peta",
+      "casusBelli": "Sengketa pembagian setoran makelar kasus perizinan tambang pasir yang macet di meja panitera."
+    },
     {
       "round": 205,
       "date": "Januari 2047",
@@ -6131,16 +6141,6 @@
       "elim": "Tolikara",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Tolikara Runtuh & Lenyap dari Peta",
       "casusBelli": "Antrean tiket kapal feri ASDP macet horor 24 jam di dermaga pelabuhan penyeberangan."
-    },
-    {
-      "round": 156,
-      "date": "Desember 2042",
-      "atk": "Kota Batam",
-      "def": "Lingga",
-      "success": true,
-      "elim": null,
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
     }
   ]
 }
