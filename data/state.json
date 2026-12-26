@@ -1,7 +1,7 @@
 {
-  "round": 209,
+  "round": 210,
   "year": 2047,
-  "month": 5,
+  "month": 6,
   "activeFactionsCount": 402,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 209,
-    "date": "Mei 2047",
-    "monthNumber": 5,
+    "round": 210,
+    "date": "Juni 2047",
+    "monthNumber": 6,
     "yearNumber": 2047,
     "atkFaction": {
-      "id": 201,
-      "name": "Tapin",
-      "province": "Kalimantan Selatan",
-      "color": "#723394",
-      "count": 3
+      "id": 455,
+      "name": "Sijunjung",
+      "province": "Sumatera Barat",
+      "color": "#9c34bc",
+      "count": 1
     },
     "defFaction": {
-      "id": 196,
-      "name": "Kota Banjarmasin",
-      "province": "Kalimantan Selatan",
-      "color": "#9f3c8c",
-      "count": 0
+      "id": 358,
+      "name": "Kampar",
+      "province": "Riau",
+      "color": "#6934a8",
+      "count": 1
     },
     "atkTerritory": {
-      "id": 190,
-      "name": "Banjar",
-      "province": "Kalimantan Selatan",
+      "id": 455,
+      "name": "Sijunjung",
+      "province": "Sumatera Barat",
       "cScreen": [
-        657,
-        474.6
+        245.2,
+        396.6
       ]
     },
     "defTerritory": {
-      "id": 196,
-      "name": "Kota Banjarmasin",
-      "province": "Kalimantan Selatan",
+      "id": 358,
+      "name": "Kampar",
+      "province": "Riau",
       "cScreen": [
-        642.5,
-        475.2
+        243.5,
+        369.8
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 196,
-      "name": "Kota Banjarmasin",
-      "province": "Kalimantan Selatan"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 402,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa jatah impor gula dan kuota beras Bulog yang malah ditimbun di gudang pupuk bupati.",
-      "story": "Pasukan elit Tapin melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Kota Banjarmasin kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.\n\n💀 NASIB AKHIR:\nSetelah kalah total, seluruh aparatur sipil Kota Banjarmasin menyatakan resign massal. Wilayah Kota Banjarmasin kini resmi turun derajat menjadi kecamatan bawahan Tapin!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Banjarmasin Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Sengketa jatah impor gula dan kuota be...] Tapin menjebol Kota Banjarmasin! 💀 Kota Banjarmasin RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Kapal nelayan dituduh melanggar batas zona tangkap cumi-cumi dan kepiting bakau tanpa izin.",
+      "story": "Upaya pendaratan laut Sijunjung digagalkan oleh ombak pasang dan hadangan calo tiket kapal penyeberangan Kampar yang memaksa bayar tunai.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Kapal nelayan dituduh melanggar batas ...] Kampar sukses menghalau serbuan Sijunjung!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 210,
+      "date": "Juni 2047",
+      "atk": "Sijunjung",
+      "def": "Kampar",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Kapal nelayan dituduh melanggar batas zona tangkap cumi-cumi dan kepiting bakau tanpa izin."
+    },
     {
       "round": 209,
       "date": "Mei 2047",
@@ -6131,16 +6137,6 @@
       "elim": "Halmahera Utara",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Halmahera Utara Runtuh & Lenyap dari Peta",
       "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
-    },
-    {
-      "round": 160,
-      "date": "April 2043",
-      "atk": "Tanggamus",
-      "def": "Pesawaran",
-      "success": true,
-      "elim": "Pesawaran",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Pesawaran Runtuh & Lenyap dari Peta",
-      "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah."
     }
   ]
 }
