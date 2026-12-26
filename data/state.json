@@ -1,8 +1,8 @@
 {
-  "round": 208,
+  "round": 209,
   "year": 2047,
-  "month": 4,
-  "activeFactionsCount": 403,
+  "month": 5,
+  "activeFactionsCount": 402,
   "territoryOwner": [
     0,
     1,
@@ -200,7 +200,7 @@
     193,
     194,
     195,
-    196,
+    201,
     224,
     198,
     199,
@@ -2478,10 +2478,10 @@
       "name": "Kota Banjarmasin",
       "province": "Kalimantan Selatan",
       "color": "#9f3c8c",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 209,
+      "eliminatedBy": 201
     },
     {
       "id": 197,
@@ -2528,7 +2528,7 @@
       "name": "Tapin",
       "province": "Kalimantan Selatan",
       "color": "#723394",
-      "territoryCount": 2,
+      "territoryCount": 3,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 208,
-    "date": "April 2047",
-    "monthNumber": 4,
+    "round": 209,
+    "date": "Mei 2047",
+    "monthNumber": 5,
     "yearNumber": 2047,
     "atkFaction": {
-      "id": 316,
-      "name": "Kepulauan Yapen",
-      "province": "Papua",
-      "color": "#513c9f",
-      "count": 2
+      "id": 201,
+      "name": "Tapin",
+      "province": "Kalimantan Selatan",
+      "color": "#723394",
+      "count": 3
     },
     "defFaction": {
-      "id": 313,
-      "name": "Biak Numfor",
-      "province": "Papua",
-      "color": "#3880a3",
+      "id": 196,
+      "name": "Kota Banjarmasin",
+      "province": "Kalimantan Selatan",
+      "color": "#9f3c8c",
       "count": 0
     },
     "atkTerritory": {
-      "id": 316,
-      "name": "Kepulauan Yapen",
-      "province": "Papua",
+      "id": 190,
+      "name": "Banjar",
+      "province": "Kalimantan Selatan",
       "cScreen": [
-        1276.5,
-        427.8
+        657,
+        474.6
       ]
     },
     "defTerritory": {
-      "id": 313,
-      "name": "Biak Numfor",
-      "province": "Papua",
+      "id": 196,
+      "name": "Kota Banjarmasin",
+      "province": "Kalimantan Selatan",
       "cScreen": [
-        1264.1,
-        406.7
+        642.5,
+        475.2
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 313,
-      "name": "Biak Numfor",
-      "province": "Papua"
+      "id": 196,
+      "name": "Kota Banjarmasin",
+      "province": "Kalimantan Selatan"
     },
-    "activeFactionsCount": 403,
+    "activeFactionsCount": 402,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Pengadaan suku cadang senjata dan bensin impor macet total karena importir minta dibayar pakai Dolar Amerika tunai.",
-      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Kepulauan Yapen sukses merebut tugu perbatasan dan gedung dinas Biak Numfor. Bendera Biak Numfor diturunkan dan diganti bendera kejayaan Kepulauan Yapen.\n\n💀 NASIB AKHIR:\nBupati Biak Numfor dijemput helikopter KPK saat sarapan roti seharga 400 ribu; kantor dinas dilelang dan faksi Biak Numfor resmi BUBAR!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Biak Numfor Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Pengadaan suku cadang senjata dan bens...] Kepulauan Yapen menjebol Biak Numfor! 💀 Biak Numfor RUNTUH!",
+      "casusBelli": "Sengketa jatah impor gula dan kuota beras Bulog yang malah ditimbun di gudang pupuk bupati.",
+      "story": "Pasukan elit Tapin melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Kota Banjarmasin kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.\n\n💀 NASIB AKHIR:\nSetelah kalah total, seluruh aparatur sipil Kota Banjarmasin menyatakan resign massal. Wilayah Kota Banjarmasin kini resmi turun derajat menjadi kecamatan bawahan Tapin!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Banjarmasin Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Sengketa jatah impor gula dan kuota be...] Tapin menjebol Kota Banjarmasin! 💀 Kota Banjarmasin RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 209,
+      "date": "Mei 2047",
+      "atk": "Tapin",
+      "def": "Kota Banjarmasin",
+      "success": true,
+      "elim": "Kota Banjarmasin",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Banjarmasin Runtuh & Lenyap dari Peta",
+      "casusBelli": "Sengketa jatah impor gula dan kuota beras Bulog yang malah ditimbun di gudang pupuk bupati."
+    },
     {
       "round": 208,
       "date": "April 2047",
@@ -6131,16 +6141,6 @@
       "elim": "Pesawaran",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Pesawaran Runtuh & Lenyap dari Peta",
       "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah."
-    },
-    {
-      "round": 159,
-      "date": "Maret 2043",
-      "atk": "Batanghari",
-      "def": "Sarolangun",
-      "success": true,
-      "elim": "Sarolangun",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sarolangun Runtuh & Lenyap dari Peta",
-      "casusBelli": "Sengketa jalur zonasi PPDB sekolah favorit yang membuat anak bupati terlempar ke sekolah swasta."
     }
   ]
 }
