@@ -1,8 +1,8 @@
 {
-  "round": 210,
+  "round": 211,
   "year": 2047,
-  "month": 6,
-  "activeFactionsCount": 402,
+  "month": 7,
+  "activeFactionsCount": 401,
   "territoryOwner": [
     0,
     1,
@@ -459,7 +459,7 @@
     452,
     453,
     454,
-    455,
+    450,
     454,
     457,
     458,
@@ -5018,7 +5018,7 @@
       "name": "Lima Puluh Kota",
       "province": "Sumatera Barat",
       "color": "#982f78",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5068,10 +5068,10 @@
       "name": "Sijunjung",
       "province": "Sumatera Barat",
       "color": "#9c34bc",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 211,
+      "eliminatedBy": 450
     },
     {
       "id": 456,
@@ -5585,25 +5585,34 @@
     }
   ],
   "lastBattle": {
-    "round": 210,
-    "date": "Juni 2047",
-    "monthNumber": 6,
+    "round": 211,
+    "date": "Juli 2047",
+    "monthNumber": 7,
     "yearNumber": 2047,
     "atkFaction": {
+      "id": 450,
+      "name": "Lima Puluh Kota",
+      "province": "Sumatera Barat",
+      "color": "#982f78",
+      "count": 2
+    },
+    "defFaction": {
       "id": 455,
       "name": "Sijunjung",
       "province": "Sumatera Barat",
       "color": "#9c34bc",
-      "count": 1
-    },
-    "defFaction": {
-      "id": 358,
-      "name": "Kampar",
-      "province": "Riau",
-      "color": "#6934a8",
-      "count": 1
+      "count": 0
     },
     "atkTerritory": {
+      "id": 450,
+      "name": "Lima Puluh Kota",
+      "province": "Sumatera Barat",
+      "cScreen": [
+        230.1,
+        377.3
+      ]
+    },
+    "defTerritory": {
       "id": 455,
       "name": "Sijunjung",
       "province": "Sumatera Barat",
@@ -5612,32 +5621,37 @@
         396.6
       ]
     },
-    "defTerritory": {
-      "id": 358,
-      "name": "Kampar",
-      "province": "Riau",
-      "cScreen": [
-        243.5,
-        369.8
-      ]
+    "success": true,
+    "eliminated": {
+      "id": 455,
+      "name": "Sijunjung",
+      "province": "Sumatera Barat"
     },
-    "success": false,
-    "eliminated": null,
-    "activeFactionsCount": 402,
+    "activeFactionsCount": 401,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Kapal nelayan dituduh melanggar batas zona tangkap cumi-cumi dan kepiting bakau tanpa izin.",
-      "story": "Upaya pendaratan laut Sijunjung digagalkan oleh ombak pasang dan hadangan calo tiket kapal penyeberangan Kampar yang memaksa bayar tunai.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Kapal nelayan dituduh melanggar batas ...] Kampar sukses menghalau serbuan Sijunjung!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Sengketa pembagian beras bansos yang ternyata isinya karung pasir dan mie instan kadaluarsa.",
+      "story": "Laskar Lima Puluh Kota memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Sijunjung. Tanpa stok sambal dan amunisi cadangan, garnisun Sijunjung lumpuh total dan menyatakan menyerah sukarela.\n\n💀 NASIB AKHIR:\nGelar kehormatan bupati Sijunjung dicabut kampus, aset rekening dibekukan PPATK, dan wilayah Sijunjung resmi diambil alih oleh Lima Puluh Kota!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sijunjung Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Sengketa pembagian beras bansos yang t...] Lima Puluh Kota menjebol Sijunjung! 💀 Sijunjung RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 211,
+      "date": "Juli 2047",
+      "atk": "Lima Puluh Kota",
+      "def": "Sijunjung",
+      "success": true,
+      "elim": "Sijunjung",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sijunjung Runtuh & Lenyap dari Peta",
+      "casusBelli": "Sengketa pembagian beras bansos yang ternyata isinya karung pasir dan mie instan kadaluarsa."
+    },
     {
       "round": 210,
       "date": "Juni 2047",
@@ -6127,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
       "casusBelli": "Pungli karcis masuk pulau wisata pantai pasir putih naik 5 kali lipat secara sepihak."
-    },
-    {
-      "round": 161,
-      "date": "Mei 2043",
-      "atk": "Kota Bitung",
-      "def": "Halmahera Utara",
-      "success": true,
-      "elim": "Halmahera Utara",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Halmahera Utara Runtuh & Lenyap dari Peta",
-      "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
     }
   ]
 }
