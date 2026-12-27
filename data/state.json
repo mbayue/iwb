@@ -1,7 +1,7 @@
 {
-  "round": 211,
+  "round": 212,
   "year": 2047,
-  "month": 7,
+  "month": 8,
   "activeFactionsCount": 401,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 211,
-    "date": "Juli 2047",
-    "monthNumber": 7,
+    "round": 212,
+    "date": "Agustus 2047",
+    "monthNumber": 8,
     "yearNumber": 2047,
     "atkFaction": {
-      "id": 450,
-      "name": "Lima Puluh Kota",
-      "province": "Sumatera Barat",
-      "color": "#982f78",
-      "count": 2
+      "id": 477,
+      "name": "Batu Bara",
+      "province": "Sumatera Utara",
+      "color": "#829433",
+      "count": 1
     },
     "defFaction": {
-      "id": 455,
-      "name": "Sijunjung",
-      "province": "Sumatera Barat",
-      "color": "#9c34bc",
-      "count": 0
+      "id": 490,
+      "name": "Labuhanbatu Utara",
+      "province": "Sumatera Utara",
+      "color": "#a8a534",
+      "count": 2
     },
     "atkTerritory": {
-      "id": 450,
-      "name": "Lima Puluh Kota",
-      "province": "Sumatera Barat",
+      "id": 477,
+      "name": "Batu Bara",
+      "province": "Sumatera Utara",
       "cScreen": [
-        230.1,
-        377.3
+        195.7,
+        282.1
       ]
     },
     "defTerritory": {
-      "id": 455,
-      "name": "Sijunjung",
-      "province": "Sumatera Barat",
+      "id": 476,
+      "name": "Asahan",
+      "province": "Sumatera Utara",
       "cScreen": [
-        245.2,
-        396.6
+        198.1,
+        293.5
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 455,
-      "name": "Sijunjung",
-      "province": "Sumatera Barat"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 401,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa pembagian beras bansos yang ternyata isinya karung pasir dan mie instan kadaluarsa.",
-      "story": "Laskar Lima Puluh Kota memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Sijunjung. Tanpa stok sambal dan amunisi cadangan, garnisun Sijunjung lumpuh total dan menyatakan menyerah sukarela.\n\n💀 NASIB AKHIR:\nGelar kehormatan bupati Sijunjung dicabut kampus, aset rekening dibekukan PPATK, dan wilayah Sijunjung resmi diambil alih oleh Lima Puluh Kota!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sijunjung Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Sengketa pembagian beras bansos yang t...] Lima Puluh Kota menjebol Sijunjung! 💀 Sijunjung RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Debt collector pinjol salah sita motor dinas milik komandan satpol PP perbatasan.",
+      "story": "Rencana serbuan Batu Bara bocor duluan ke garnisun Asahan gara-gara pejabat intelijen Batu Bara menjual dokumen taktik seharga kardus suap makelar kasus.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Debt collector pinjol salah sita motor...] Asahan sukses menghalau serbuan Batu Bara!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 212,
+      "date": "Agustus 2047",
+      "atk": "Batu Bara",
+      "def": "Asahan",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Debt collector pinjol salah sita motor dinas milik komandan satpol PP perbatasan."
+    },
     {
       "round": 211,
       "date": "Juli 2047",
@@ -6131,16 +6137,6 @@
       "elim": "Toba",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Toba Runtuh & Lenyap dari Peta",
       "casusBelli": "Pasukan penyerbu marah besar kena potongan Tapera dan rencana PPN naik 12%, lalu melampiaskannya ke kota sebelah."
-    },
-    {
-      "round": 162,
-      "date": "Juni 2043",
-      "atk": "Pegunungan Bintang",
-      "def": "Boven Digoel",
-      "success": true,
-      "elim": null,
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "casusBelli": "Pungli karcis masuk pulau wisata pantai pasir putih naik 5 kali lipat secara sepihak."
     }
   ]
 }
