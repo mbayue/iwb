@@ -1,8 +1,8 @@
 {
-  "round": 212,
+  "round": 213,
   "year": 2047,
-  "month": 8,
-  "activeFactionsCount": 401,
+  "month": 9,
+  "activeFactionsCount": 400,
   "territoryOwner": [
     0,
     1,
@@ -19,7 +19,7 @@
     12,
     491,
     14,
-    15,
+    6,
     16,
     17,
     18,
@@ -578,7 +578,7 @@
       "name": "Aceh Tamiang",
       "province": "Aceh",
       "color": "#49982f",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -668,10 +668,10 @@
       "name": "Kota Langsa",
       "province": "Aceh",
       "color": "#552b9c",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 213,
+      "eliminatedBy": 6
     },
     {
       "id": 16,
@@ -5585,59 +5585,73 @@
     }
   ],
   "lastBattle": {
-    "round": 212,
-    "date": "Agustus 2047",
-    "monthNumber": 8,
+    "round": 213,
+    "date": "September 2047",
+    "monthNumber": 9,
     "yearNumber": 2047,
     "atkFaction": {
-      "id": 477,
-      "name": "Batu Bara",
-      "province": "Sumatera Utara",
-      "color": "#829433",
-      "count": 1
-    },
-    "defFaction": {
-      "id": 490,
-      "name": "Labuhanbatu Utara",
-      "province": "Sumatera Utara",
-      "color": "#a8a534",
+      "id": 6,
+      "name": "Aceh Tamiang",
+      "province": "Aceh",
+      "color": "#49982f",
       "count": 2
     },
+    "defFaction": {
+      "id": 15,
+      "name": "Kota Langsa",
+      "province": "Aceh",
+      "color": "#552b9c",
+      "count": 0
+    },
     "atkTerritory": {
-      "id": 477,
-      "name": "Batu Bara",
-      "province": "Sumatera Utara",
+      "id": 6,
+      "name": "Aceh Tamiang",
+      "province": "Aceh",
       "cScreen": [
-        195.7,
-        282.1
+        153.6,
+        253
       ]
     },
     "defTerritory": {
-      "id": 476,
-      "name": "Asahan",
-      "province": "Sumatera Utara",
+      "id": 15,
+      "name": "Kota Langsa",
+      "province": "Aceh",
       "cScreen": [
-        198.1,
-        293.5
+        153.4,
+        244.6
       ]
     },
-    "success": false,
-    "eliminated": null,
-    "activeFactionsCount": 401,
+    "success": true,
+    "eliminated": {
+      "id": 15,
+      "name": "Kota Langsa",
+      "province": "Aceh"
+    },
+    "activeFactionsCount": 400,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Debt collector pinjol salah sita motor dinas milik komandan satpol PP perbatasan.",
-      "story": "Rencana serbuan Batu Bara bocor duluan ke garnisun Asahan gara-gara pejabat intelijen Batu Bara menjual dokumen taktik seharga kardus suap makelar kasus.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Debt collector pinjol salah sita motor...] Asahan sukses menghalau serbuan Batu Bara!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Sengketa pembagian beras bansos yang ternyata isinya karung pasir dan mie instan kadaluarsa.",
+      "story": "Konvoi pick-up dan motor brong Aceh Tamiang menerobos gerbang batas teritorial Kota Langsa saat subuh. Pasukan pertahanan Kota Langsa tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.\n\n💀 NASIB AKHIR:\nBupati Kota Langsa diciduk tim Kejaksaan Agung bersama sitaan brankas uang tunai 1 triliun dan 51 kg emas batangan di balik kasur! Faksi Kota Langsa resmi BUBAR dan disita negara!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Langsa Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Sengketa pembagian beras bansos yang t...] Aceh Tamiang menjebol Kota Langsa! 💀 Kota Langsa RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 213,
+      "date": "September 2047",
+      "atk": "Aceh Tamiang",
+      "def": "Kota Langsa",
+      "success": true,
+      "elim": "Kota Langsa",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Langsa Runtuh & Lenyap dari Peta",
+      "casusBelli": "Sengketa pembagian beras bansos yang ternyata isinya karung pasir dan mie instan kadaluarsa."
+    },
     {
       "round": 212,
       "date": "Agustus 2047",
@@ -6127,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "IHSG bursa anjlok parah hingga trading halt BEI, pialang saham panik dan melampiaskannya dengan menyerbu kota sebelah."
-    },
-    {
-      "round": 163,
-      "date": "Juli 2043",
-      "atk": "Humbang Hasundutan",
-      "def": "Toba",
-      "success": true,
-      "elim": "Toba",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Toba Runtuh & Lenyap dari Peta",
-      "casusBelli": "Pasukan penyerbu marah besar kena potongan Tapera dan rencana PPN naik 12%, lalu melampiaskannya ke kota sebelah."
     }
   ]
 }
