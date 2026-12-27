@@ -1,8 +1,8 @@
 {
-  "round": 213,
+  "round": 214,
   "year": 2047,
-  "month": 9,
-  "activeFactionsCount": 400,
+  "month": 10,
+  "activeFactionsCount": 399,
   "territoryOwner": [
     0,
     1,
@@ -409,7 +409,7 @@
     402,
     421,
     404,
-    405,
+    401,
     406,
     371,
     406,
@@ -4528,7 +4528,7 @@
       "name": "Donggala",
       "province": "Sulawesi Tengah",
       "color": "#b1b33d",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -4568,10 +4568,10 @@
       "name": "Parigi Moutong",
       "province": "Sulawesi Tengah",
       "color": "#443394",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 214,
+      "eliminatedBy": 401
     },
     {
       "id": 406,
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 213,
-    "date": "September 2047",
-    "monthNumber": 9,
+    "round": 214,
+    "date": "Oktober 2047",
+    "monthNumber": 10,
     "yearNumber": 2047,
     "atkFaction": {
-      "id": 6,
-      "name": "Aceh Tamiang",
-      "province": "Aceh",
-      "color": "#49982f",
+      "id": 401,
+      "name": "Donggala",
+      "province": "Sulawesi Tengah",
+      "color": "#b1b33d",
       "count": 2
     },
     "defFaction": {
-      "id": 15,
-      "name": "Kota Langsa",
-      "province": "Aceh",
-      "color": "#552b9c",
+      "id": 405,
+      "name": "Parigi Moutong",
+      "province": "Sulawesi Tengah",
+      "color": "#443394",
       "count": 0
     },
     "atkTerritory": {
-      "id": 6,
-      "name": "Aceh Tamiang",
-      "province": "Aceh",
+      "id": 401,
+      "name": "Donggala",
+      "province": "Sulawesi Tengah",
       "cScreen": [
-        153.6,
-        253
+        798,
+        386.2
       ]
     },
     "defTerritory": {
-      "id": 15,
-      "name": "Kota Langsa",
-      "province": "Aceh",
+      "id": 405,
+      "name": "Parigi Moutong",
+      "province": "Sulawesi Tengah",
       "cScreen": [
-        153.4,
-        244.6
+        813.8,
+        378.2
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 15,
-      "name": "Kota Langsa",
-      "province": "Aceh"
+      "id": 405,
+      "name": "Parigi Moutong",
+      "province": "Sulawesi Tengah"
     },
-    "activeFactionsCount": 400,
+    "activeFactionsCount": 399,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa pembagian beras bansos yang ternyata isinya karung pasir dan mie instan kadaluarsa.",
-      "story": "Konvoi pick-up dan motor brong Aceh Tamiang menerobos gerbang batas teritorial Kota Langsa saat subuh. Pasukan pertahanan Kota Langsa tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.\n\n💀 NASIB AKHIR:\nBupati Kota Langsa diciduk tim Kejaksaan Agung bersama sitaan brankas uang tunai 1 triliun dan 51 kg emas batangan di balik kasur! Faksi Kota Langsa resmi BUBAR dan disita negara!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Langsa Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Sengketa pembagian beras bansos yang t...] Aceh Tamiang menjebol Kota Langsa! 💀 Kota Langsa RUNTUH!",
+      "casusBelli": "Pengadaan suku cadang senjata dan bensin impor macet total karena importir minta dibayar pakai Dolar Amerika tunai.",
+      "story": "Laskar Donggala memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Parigi Moutong. Tanpa stok sambal dan amunisi cadangan, garnisun Parigi Moutong lumpuh total dan menyatakan menyerah sukarela.\n\n💀 NASIB AKHIR:\nKas daerah Parigi Moutong bangkrut total akibat bupati terjebak anjloknya bursa saham IHSG dan kurs Rupiah; seluruh aset dinas resmi disita faksi Donggala!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Parigi Moutong Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Pengadaan suku cadang senjata dan bens...] Donggala menjebol Parigi Moutong! 💀 Parigi Moutong RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 214,
+      "date": "Oktober 2047",
+      "atk": "Donggala",
+      "def": "Parigi Moutong",
+      "success": true,
+      "elim": "Parigi Moutong",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Parigi Moutong Runtuh & Lenyap dari Peta",
+      "casusBelli": "Pengadaan suku cadang senjata dan bensin impor macet total karena importir minta dibayar pakai Dolar Amerika tunai."
+    },
     {
       "round": 213,
       "date": "September 2047",
@@ -6131,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
-    },
-    {
-      "round": 164,
-      "date": "Agustus 2043",
-      "atk": "Pulau Morotai",
-      "def": "Kota Tidore Kepulauan",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "IHSG bursa anjlok parah hingga trading halt BEI, pialang saham panik dan melampiaskannya dengan menyerbu kota sebelah."
     }
   ]
 }
