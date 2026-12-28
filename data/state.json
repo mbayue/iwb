@@ -1,8 +1,8 @@
 {
-  "round": 216,
-  "year": 2047,
-  "month": 12,
-  "activeFactionsCount": 399,
+  "round": 217,
+  "year": 2048,
+  "month": 1,
+  "activeFactionsCount": 398,
   "territoryOwner": [
     0,
     1,
@@ -445,7 +445,7 @@
     438,
     439,
     440,
-    441,
+    436,
     453,
     443,
     444,
@@ -4878,7 +4878,7 @@
       "name": "Kota Manado",
       "province": "Sulawesi Utara",
       "color": "#3c899f",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -4928,10 +4928,10 @@
       "name": "Minahasa Utara",
       "province": "Sulawesi Utara",
       "color": "#339475",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 217,
+      "eliminatedBy": 436
     },
     {
       "id": 442,
@@ -5585,59 +5585,73 @@
     }
   ],
   "lastBattle": {
-    "round": 216,
-    "date": "Desember 2047",
-    "monthNumber": 12,
-    "yearNumber": 2047,
+    "round": 217,
+    "date": "Januari 2048",
+    "monthNumber": 1,
+    "yearNumber": 2048,
     "atkFaction": {
-      "id": 124,
-      "name": "Magelang",
-      "province": "Jawa Tengah",
-      "color": "#3c9f4e",
+      "id": 436,
+      "name": "Kota Manado",
+      "province": "Sulawesi Utara",
+      "color": "#3c899f",
       "count": 2
     },
     "defFaction": {
-      "id": 137,
-      "name": "Wonosobo",
-      "province": "Jawa Tengah",
-      "color": "#40b33d",
-      "count": 2
+      "id": 441,
+      "name": "Minahasa Utara",
+      "province": "Sulawesi Utara",
+      "color": "#339475",
+      "count": 0
     },
     "atkTerritory": {
-      "id": 58,
-      "name": "Kulon Progo",
-      "province": "Daerah Istimewa Yogyakarta",
+      "id": 436,
+      "name": "Kota Manado",
+      "province": "Sulawesi Utara",
       "cScreen": [
-        512.2,
-        607.6
+        945.5,
+        332.3
       ]
     },
     "defTerritory": {
-      "id": 129,
-      "name": "Purworejo",
-      "province": "Jawa Tengah",
+      "id": 441,
+      "name": "Minahasa Utara",
+      "province": "Sulawesi Utara",
       "cScreen": [
-        506.8,
-        604.1
+        950.1,
+        332.4
       ]
     },
     "success": true,
-    "eliminated": null,
-    "activeFactionsCount": 399,
+    "eliminated": {
+      "id": 441,
+      "name": "Minahasa Utara",
+      "province": "Sulawesi Utara"
+    },
+    "activeFactionsCount": 398,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Magelang melancarkan invasi setelah para menteri kabinet selesai digembleng baris-berbaris di Akmil.",
-      "story": "Laskar Magelang memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Purworejo. Tanpa stok sambal dan amunisi cadangan, garnisun Purworejo lumpuh total dan menyatakan menyerah sukarela.",
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "bannerText": "⚔️ [PEMICU: Magelang melancarkan invasi setelah pa...] Magelang berhasil menaklukkan sektor Purworejo!",
-      "impact": "Wilayah Berpindah Tangan",
-      "atmosphere": "Penyerbuan Berhasil"
+      "casusBelli": "Sengketa jalur zonasi PPDB sekolah favorit yang membuat anak bupati terlempar ke sekolah swasta.",
+      "story": "Konvoi pick-up dan motor brong Kota Manado menerobos gerbang batas teritorial Minahasa Utara saat subuh. Pasukan pertahanan Minahasa Utara tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.\n\n💀 NASIB AKHIR:\nFaksi Minahasa Utara resmi BUBAR! Seluruh warga Minahasa Utara kini wajib ganti KTP, bayar retribusi ke dinasti Kota Manado, dan dilarang membanggakan kuliner asalnya.",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Minahasa Utara Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Sengketa jalur zonasi PPDB sekolah fav...] Kota Manado menjebol Minahasa Utara! 💀 Minahasa Utara RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 217,
+      "date": "Januari 2048",
+      "atk": "Kota Manado",
+      "def": "Minahasa Utara",
+      "success": true,
+      "elim": "Minahasa Utara",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Minahasa Utara Runtuh & Lenyap dari Peta",
+      "casusBelli": "Sengketa jalur zonasi PPDB sekolah favorit yang membuat anak bupati terlempar ke sekolah swasta."
+    },
     {
       "round": 216,
       "date": "Desember 2047",
@@ -6127,16 +6141,6 @@
       "elim": "Padang Pariaman",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Padang Pariaman Runtuh & Lenyap dari Peta",
       "casusBelli": "Kabel fiber optic WiFi perbatasan putus tersangkut truk kontainer ODOL (Over Dimension Over Load)."
-    },
-    {
-      "round": 167,
-      "date": "November 2043",
-      "atk": "Wonosobo",
-      "def": "Purworejo",
-      "success": true,
-      "elim": "Purworejo",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Purworejo Runtuh & Lenyap dari Peta",
-      "casusBelli": "Pejabat perbatasan dipaksa ikut retret ala Akmil Magelang dan push-up di tengah sawah berlumpur."
     }
   ]
 }
