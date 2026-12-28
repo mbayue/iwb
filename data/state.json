@@ -1,7 +1,7 @@
 {
-  "round": 217,
+  "round": 218,
   "year": 2048,
-  "month": 1,
+  "month": 2,
   "activeFactionsCount": 398,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 217,
-    "date": "Januari 2048",
-    "monthNumber": 1,
+    "round": 218,
+    "date": "Februari 2048",
+    "monthNumber": 2,
     "yearNumber": 2048,
     "atkFaction": {
-      "id": 436,
-      "name": "Kota Manado",
-      "province": "Sulawesi Utara",
-      "color": "#3c899f",
-      "count": 2
+      "id": 370,
+      "name": "Mamuju Tengah",
+      "province": "Sulawesi Barat",
+      "color": "#38a834",
+      "count": 1
     },
     "defFaction": {
-      "id": 441,
-      "name": "Minahasa Utara",
-      "province": "Sulawesi Utara",
-      "color": "#339475",
-      "count": 0
+      "id": 371,
+      "name": "Pasangkayu",
+      "province": "Sulawesi Barat",
+      "color": "#5734bc",
+      "count": 2
     },
     "atkTerritory": {
-      "id": 436,
-      "name": "Kota Manado",
-      "province": "Sulawesi Utara",
+      "id": 370,
+      "name": "Mamuju Tengah",
+      "province": "Sulawesi Barat",
       "cScreen": [
-        945.5,
-        332.3
+        788.1,
+        436.7
       ]
     },
     "defTerritory": {
-      "id": 441,
-      "name": "Minahasa Utara",
-      "province": "Sulawesi Utara",
+      "id": 371,
+      "name": "Pasangkayu",
+      "province": "Sulawesi Barat",
       "cScreen": [
-        950.1,
-        332.4
+        788.3,
+        418.1
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 441,
-      "name": "Minahasa Utara",
-      "province": "Sulawesi Utara"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 398,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa jalur zonasi PPDB sekolah favorit yang membuat anak bupati terlempar ke sekolah swasta.",
-      "story": "Konvoi pick-up dan motor brong Kota Manado menerobos gerbang batas teritorial Minahasa Utara saat subuh. Pasukan pertahanan Minahasa Utara tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.\n\n💀 NASIB AKHIR:\nFaksi Minahasa Utara resmi BUBAR! Seluruh warga Minahasa Utara kini wajib ganti KTP, bayar retribusi ke dinasti Kota Manado, dan dilarang membanggakan kuliner asalnya.",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Minahasa Utara Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Sengketa jalur zonasi PPDB sekolah fav...] Kota Manado menjebol Minahasa Utara! 💀 Minahasa Utara RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Sengketa gelar doktor kilat 1 tahun 8 bulan milik bupati yang mendadak ditangguhkan senat kampus.",
+      "story": "Konvoi penyerbu Mamuju Tengah tersesat dan saling tabrak sendiri karena terhalang kabut asap karhutla pekat dengan jarak pandang cuma 5 meter.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Sengketa gelar doktor kilat 1 tahun 8 ...] Pasangkayu sukses menghalau serbuan Mamuju Tengah!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 218,
+      "date": "Februari 2048",
+      "atk": "Mamuju Tengah",
+      "def": "Pasangkayu",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Sengketa gelar doktor kilat 1 tahun 8 bulan milik bupati yang mendadak ditangguhkan senat kampus."
+    },
     {
       "round": 217,
       "date": "Januari 2048",
@@ -6131,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Sengketa jalur zonasi PPDB sekolah favorit yang membuat anak bupati terlempar ke sekolah swasta."
-    },
-    {
-      "round": 168,
-      "date": "Desember 2043",
-      "atk": "Kota Pariaman",
-      "def": "Padang Pariaman",
-      "success": true,
-      "elim": "Padang Pariaman",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Padang Pariaman Runtuh & Lenyap dari Peta",
-      "casusBelli": "Kabel fiber optic WiFi perbatasan putus tersangkut truk kontainer ODOL (Over Dimension Over Load)."
     }
   ]
 }
