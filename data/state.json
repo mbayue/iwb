@@ -1,8 +1,8 @@
 {
-  "round": 219,
+  "round": 220,
   "year": 2048,
-  "month": 3,
-  "activeFactionsCount": 397,
+  "month": 4,
+  "activeFactionsCount": 396,
   "territoryOwner": [
     0,
     1,
@@ -302,7 +302,7 @@
     295,
     296,
     297,
-    298,
+    292,
     299,
     300,
     301,
@@ -3438,7 +3438,7 @@
       "name": "Belu",
       "province": "Nusa Tenggara Timur",
       "color": "#3c8b9f",
-      "territoryCount": 2,
+      "territoryCount": 3,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -3498,10 +3498,10 @@
       "name": "Malaka",
       "province": "Nusa Tenggara Timur",
       "color": "#a334a8",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 220,
+      "eliminatedBy": 292
     },
     {
       "id": 299,
@@ -5585,56 +5585,56 @@
     }
   ],
   "lastBattle": {
-    "round": 219,
-    "date": "Maret 2048",
-    "monthNumber": 3,
+    "round": 220,
+    "date": "April 2048",
+    "monthNumber": 4,
     "yearNumber": 2048,
     "atkFaction": {
-      "id": 310,
-      "name": "Sumba Timur",
+      "id": 292,
+      "name": "Belu",
       "province": "Nusa Tenggara Timur",
-      "color": "#34a869",
-      "count": 2
+      "color": "#3c8b9f",
+      "count": 3
     },
     "defFaction": {
-      "id": 309,
-      "name": "Sumba Tengah",
+      "id": 298,
+      "name": "Malaka",
       "province": "Nusa Tenggara Timur",
-      "color": "#944333",
+      "color": "#a334a8",
       "count": 0
     },
     "atkTerritory": {
-      "id": 310,
-      "name": "Sumba Timur",
+      "id": 292,
+      "name": "Belu",
       "province": "Nusa Tenggara Timur",
       "cScreen": [
-        808.8,
-        666.9
+        948.8,
+        647.7
       ]
     },
     "defTerritory": {
-      "id": 309,
-      "name": "Sumba Tengah",
+      "id": 298,
+      "name": "Malaka",
       "province": "Nusa Tenggara Timur",
       "cScreen": [
-        792.9,
-        659.1
+        946,
+        658.4
       ]
     },
     "success": true,
     "eliminated": {
-      "id": 309,
-      "name": "Sumba Tengah",
+      "id": 298,
+      "name": "Malaka",
       "province": "Nusa Tenggara Timur"
     },
-    "activeFactionsCount": 397,
+    "activeFactionsCount": 396,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Debt collector pinjol salah sita motor dinas milik komandan satpol PP perbatasan.",
-      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Sumba Timur sukses merebut tugu perbatasan dan gedung dinas Sumba Tengah. Bendera Sumba Tengah diturunkan dan diganti bendera kejayaan Sumba Timur.\n\n💀 NASIB AKHIR:\nFaksi Sumba Tengah resmi BUBAR! Seluruh warga Sumba Tengah kini wajib ganti KTP, bayar retribusi ke dinasti Sumba Timur, dan dilarang membanggakan kuliner asalnya.",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sumba Tengah Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Debt collector pinjol salah sita motor...] Sumba Timur menjebol Sumba Tengah! 💀 Sumba Tengah RUNTUH!",
+      "casusBelli": "Konflik ormas razia lisensi Rumah Makan Padang yang juru masaknya ternyata bukan orang Minang asli.",
+      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Belu sukses merebut tugu perbatasan dan gedung dinas Malaka. Bendera Malaka diturunkan dan diganti bendera kejayaan Belu.\n\n💀 NASIB AKHIR:\nSetelah kalah total, seluruh aparatur sipil Malaka menyatakan resign massal. Wilayah Malaka kini resmi turun derajat menjadi kecamatan bawahan Belu!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Malaka Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Konflik ormas razia lisensi Rumah Maka...] Belu menjebol Malaka! 💀 Malaka RUNTUH!",
       "impact": "Kekalahan Total (Bupati Kabur)",
       "atmosphere": "Dikuasai Penuh"
     }
@@ -5642,6 +5642,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 220,
+      "date": "April 2048",
+      "atk": "Belu",
+      "def": "Malaka",
+      "success": true,
+      "elim": "Malaka",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Malaka Runtuh & Lenyap dari Peta",
+      "casusBelli": "Konflik ormas razia lisensi Rumah Makan Padang yang juru masaknya ternyata bukan orang Minang asli."
+    },
     {
       "round": 219,
       "date": "Maret 2048",
@@ -6131,16 +6141,6 @@
       "elim": "Gorontalo",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Gorontalo Runtuh & Lenyap dari Peta",
       "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah."
-    },
-    {
-      "round": 170,
-      "date": "Februari 2044",
-      "atk": "Ogan Ilir",
-      "def": "Kota Prabumulih",
-      "success": true,
-      "elim": "Kota Prabumulih",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Prabumulih Runtuh & Lenyap dari Peta",
-      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita."
     }
   ]
 }
