@@ -1,8 +1,8 @@
 {
-  "round": 218,
+  "round": 219,
   "year": 2048,
-  "month": 2,
-  "activeFactionsCount": 398,
+  "month": 3,
+  "activeFactionsCount": 397,
   "territoryOwner": [
     0,
     1,
@@ -313,7 +313,7 @@
     306,
     308,
     308,
-    309,
+    310,
     310,
     311,
     312,
@@ -3608,17 +3608,17 @@
       "name": "Sumba Tengah",
       "province": "Nusa Tenggara Timur",
       "color": "#944333",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 219,
+      "eliminatedBy": 310
     },
     {
       "id": 310,
       "name": "Sumba Timur",
       "province": "Nusa Tenggara Timur",
       "color": "#34a869",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,59 +5585,73 @@
     }
   ],
   "lastBattle": {
-    "round": 218,
-    "date": "Februari 2048",
-    "monthNumber": 2,
+    "round": 219,
+    "date": "Maret 2048",
+    "monthNumber": 3,
     "yearNumber": 2048,
     "atkFaction": {
-      "id": 370,
-      "name": "Mamuju Tengah",
-      "province": "Sulawesi Barat",
-      "color": "#38a834",
-      "count": 1
-    },
-    "defFaction": {
-      "id": 371,
-      "name": "Pasangkayu",
-      "province": "Sulawesi Barat",
-      "color": "#5734bc",
+      "id": 310,
+      "name": "Sumba Timur",
+      "province": "Nusa Tenggara Timur",
+      "color": "#34a869",
       "count": 2
     },
+    "defFaction": {
+      "id": 309,
+      "name": "Sumba Tengah",
+      "province": "Nusa Tenggara Timur",
+      "color": "#944333",
+      "count": 0
+    },
     "atkTerritory": {
-      "id": 370,
-      "name": "Mamuju Tengah",
-      "province": "Sulawesi Barat",
+      "id": 310,
+      "name": "Sumba Timur",
+      "province": "Nusa Tenggara Timur",
       "cScreen": [
-        788.1,
-        436.7
+        808.8,
+        666.9
       ]
     },
     "defTerritory": {
-      "id": 371,
-      "name": "Pasangkayu",
-      "province": "Sulawesi Barat",
+      "id": 309,
+      "name": "Sumba Tengah",
+      "province": "Nusa Tenggara Timur",
       "cScreen": [
-        788.3,
-        418.1
+        792.9,
+        659.1
       ]
     },
-    "success": false,
-    "eliminated": null,
-    "activeFactionsCount": 398,
+    "success": true,
+    "eliminated": {
+      "id": 309,
+      "name": "Sumba Tengah",
+      "province": "Nusa Tenggara Timur"
+    },
+    "activeFactionsCount": 397,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Sengketa gelar doktor kilat 1 tahun 8 bulan milik bupati yang mendadak ditangguhkan senat kampus.",
-      "story": "Konvoi penyerbu Mamuju Tengah tersesat dan saling tabrak sendiri karena terhalang kabut asap karhutla pekat dengan jarak pandang cuma 5 meter.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Sengketa gelar doktor kilat 1 tahun 8 ...] Pasangkayu sukses menghalau serbuan Mamuju Tengah!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Debt collector pinjol salah sita motor dinas milik komandan satpol PP perbatasan.",
+      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Sumba Timur sukses merebut tugu perbatasan dan gedung dinas Sumba Tengah. Bendera Sumba Tengah diturunkan dan diganti bendera kejayaan Sumba Timur.\n\n💀 NASIB AKHIR:\nFaksi Sumba Tengah resmi BUBAR! Seluruh warga Sumba Tengah kini wajib ganti KTP, bayar retribusi ke dinasti Sumba Timur, dan dilarang membanggakan kuliner asalnya.",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sumba Tengah Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Debt collector pinjol salah sita motor...] Sumba Timur menjebol Sumba Tengah! 💀 Sumba Tengah RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 219,
+      "date": "Maret 2048",
+      "atk": "Sumba Timur",
+      "def": "Sumba Tengah",
+      "success": true,
+      "elim": "Sumba Tengah",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sumba Tengah Runtuh & Lenyap dari Peta",
+      "casusBelli": "Debt collector pinjol salah sita motor dinas milik komandan satpol PP perbatasan."
+    },
     {
       "round": 218,
       "date": "Februari 2048",
@@ -6127,16 +6141,6 @@
       "elim": "Kota Prabumulih",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Prabumulih Runtuh & Lenyap dari Peta",
       "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita."
-    },
-    {
-      "round": 169,
-      "date": "Januari 2044",
-      "atk": "Tapanuli Utara",
-      "def": "Humbang Hasundutan",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Sengketa jalur zonasi PPDB sekolah favorit yang membuat anak bupati terlempar ke sekolah swasta."
     }
   ]
 }
