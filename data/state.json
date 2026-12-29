@@ -1,7 +1,7 @@
 {
-  "round": 220,
+  "round": 221,
   "year": 2048,
-  "month": 4,
+  "month": 5,
   "activeFactionsCount": 396,
   "territoryOwner": [
     0,
@@ -392,7 +392,7 @@
     418,
     418,
     387,
-    387,
+    374,
     389,
     390,
     391,
@@ -4258,7 +4258,7 @@
       "name": "Barru",
       "province": "Sulawesi Selatan",
       "color": "#b738a7",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -4388,7 +4388,7 @@
       "name": "Maros",
       "province": "Sulawesi Selatan",
       "color": "#942b9c",
-      "territoryCount": 2,
+      "territoryCount": 1,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 220,
-    "date": "April 2048",
-    "monthNumber": 4,
+    "round": 221,
+    "date": "Mei 2048",
+    "monthNumber": 5,
     "yearNumber": 2048,
     "atkFaction": {
-      "id": 292,
-      "name": "Belu",
-      "province": "Nusa Tenggara Timur",
-      "color": "#3c8b9f",
-      "count": 3
+      "id": 374,
+      "name": "Barru",
+      "province": "Sulawesi Selatan",
+      "color": "#b738a7",
+      "count": 2
     },
     "defFaction": {
-      "id": 298,
-      "name": "Malaka",
-      "province": "Nusa Tenggara Timur",
-      "color": "#a334a8",
-      "count": 0
+      "id": 387,
+      "name": "Maros",
+      "province": "Sulawesi Selatan",
+      "color": "#942b9c",
+      "count": 1
     },
     "atkTerritory": {
-      "id": 292,
-      "name": "Belu",
-      "province": "Nusa Tenggara Timur",
+      "id": 374,
+      "name": "Barru",
+      "province": "Sulawesi Selatan",
       "cScreen": [
-        948.8,
-        647.7
+        793.6,
+        509.6
       ]
     },
     "defTerritory": {
-      "id": 298,
-      "name": "Malaka",
-      "province": "Nusa Tenggara Timur",
+      "id": 388,
+      "name": "Pangkajene Kepulauan",
+      "province": "Sulawesi Selatan",
       "cScreen": [
-        946,
-        658.4
+        792.3,
+        517.7
       ]
     },
     "success": true,
-    "eliminated": {
-      "id": 298,
-      "name": "Malaka",
-      "province": "Nusa Tenggara Timur"
-    },
+    "eliminated": null,
     "activeFactionsCount": 396,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Konflik ormas razia lisensi Rumah Makan Padang yang juru masaknya ternyata bukan orang Minang asli.",
-      "story": "Mengandalkan serbuan kilat di jalur bypass, divisi komando Belu sukses merebut tugu perbatasan dan gedung dinas Malaka. Bendera Malaka diturunkan dan diganti bendera kejayaan Belu.\n\n💀 NASIB AKHIR:\nSetelah kalah total, seluruh aparatur sipil Malaka menyatakan resign massal. Wilayah Malaka kini resmi turun derajat menjadi kecamatan bawahan Belu!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Malaka Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Konflik ormas razia lisensi Rumah Maka...] Belu menjebol Malaka! 💀 Malaka RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Bupati tekor ratusan miliar akibat nyangkut di saham gorengan yang kena ARB berjilid-jilid setelah termakan rekomendasi influencer.",
+      "story": "Laskar Barru memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Pangkajene Kepulauan. Tanpa stok sambal dan amunisi cadangan, garnisun Pangkajene Kepulauan lumpuh total dan menyatakan menyerah sukarela.",
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "bannerText": "⚔️ [PEMICU: Bupati tekor ratusan miliar akibat nya...] Barru berhasil menaklukkan sektor Pangkajene Kepulauan!",
+      "impact": "Wilayah Berpindah Tangan",
+      "atmosphere": "Penyerbuan Berhasil"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 221,
+      "date": "Mei 2048",
+      "atk": "Barru",
+      "def": "Pangkajene Kepulauan",
+      "success": true,
+      "elim": null,
+      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
+      "casusBelli": "Bupati tekor ratusan miliar akibat nyangkut di saham gorengan yang kena ARB berjilid-jilid setelah termakan rekomendasi influencer."
+    },
     {
       "round": 220,
       "date": "April 2048",
@@ -6131,16 +6137,6 @@
       "elim": "Kerinci",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Kerinci Runtuh & Lenyap dari Peta",
       "casusBelli": "Sengketa kepemilikan karang pulau tak berpenghuni yang ternyata kaya tambang pasir laut."
-    },
-    {
-      "round": 171,
-      "date": "Maret 2044",
-      "atk": "Kota Gorontalo",
-      "def": "Gorontalo",
-      "success": true,
-      "elim": "Gorontalo",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Gorontalo Runtuh & Lenyap dari Peta",
-      "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah."
     }
   ]
 }
