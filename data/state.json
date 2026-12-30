@@ -1,7 +1,7 @@
 {
-  "round": 222,
+  "round": 223,
   "year": 2048,
-  "month": 6,
+  "month": 7,
   "activeFactionsCount": 395,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 222,
-    "date": "Juni 2048",
-    "monthNumber": 6,
+    "round": 223,
+    "date": "Juli 2048",
+    "monthNumber": 7,
     "yearNumber": 2048,
     "atkFaction": {
-      "id": 292,
-      "name": "Belu",
-      "province": "Nusa Tenggara Timur",
-      "color": "#3c8b9f",
-      "count": 4
+      "id": 232,
+      "name": "Bangka Barat",
+      "province": "Kepulauan Bangka Belitung",
+      "color": "#3c5a9f",
+      "count": 1
     },
     "defFaction": {
-      "id": 297,
-      "name": "Lembata",
-      "province": "Nusa Tenggara Timur",
-      "color": "#339473",
-      "count": 0
+      "id": 231,
+      "name": "Bangka",
+      "province": "Kepulauan Bangka Belitung",
+      "color": "#6e9c2b",
+      "count": 2
     },
     "atkTerritory": {
-      "id": 291,
-      "name": "Alor",
-      "province": "Nusa Tenggara Timur",
+      "id": 232,
+      "name": "Bangka Barat",
+      "province": "Kepulauan Bangka Belitung",
       "cScreen": [
-        933.7,
-        622.5
+        375.4,
+        432.6
       ]
     },
     "defTerritory": {
-      "id": 297,
-      "name": "Lembata",
-      "province": "Nusa Tenggara Timur",
+      "id": 231,
+      "name": "Bangka",
+      "province": "Kepulauan Bangka Belitung",
       "cScreen": [
-        907.3,
-        624.1
+        387,
+        434.5
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 297,
-      "name": "Lembata",
-      "province": "Nusa Tenggara Timur"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 395,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "IHSG bursa anjlok parah hingga trading halt BEI, pialang saham panik dan melampiaskannya dengan menyerbu kota sebelah.",
-      "story": "Laskar Belu memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Lembata. Tanpa stok sambal dan amunisi cadangan, garnisun Lembata lumpuh total dan menyatakan menyerah sukarela.\n\n💀 NASIB AKHIR:\nKas daerah Lembata bangkrut total akibat bupati terjebak anjloknya bursa saham IHSG dan kurs Rupiah; seluruh aset dinas resmi disita faksi Belu!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Lembata Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: IHSG bursa anjlok parah hingga trading...] Belu menjebol Lembata! 💀 Lembata RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Sengketa pembagian royalti tambang timah 300 triliun dan perebutan kapal isap pasir timah ilegal.",
+      "story": "Helikopter penyerbu Bangka Barat batal mendarat setelah dihantam guyuran bom air (water bombing) salah sasaran dari satgas karhutla.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Sengketa pembagian royalti tambang tim...] Bangka sukses menghalau serbuan Bangka Barat!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 223,
+      "date": "Juli 2048",
+      "atk": "Bangka Barat",
+      "def": "Bangka",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Sengketa pembagian royalti tambang timah 300 triliun dan perebutan kapal isap pasir timah ilegal."
+    },
     {
       "round": 222,
       "date": "Juni 2048",
@@ -6130,16 +6136,6 @@
       "success": true,
       "elim": null,
       "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "casusBelli": "Kabut asap karhutla pekat kiriman kebun sawit kabupaten sebelah bikin jarak pandang tinggal 10 meter dan langit berubah oranye."
-    },
-    {
-      "round": 173,
-      "date": "Mei 2044",
-      "atk": "Kotawaringin Timur",
-      "def": "Katingan",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Kabut asap karhutla pekat kiriman kebun sawit kabupaten sebelah bikin jarak pandang tinggal 10 meter dan langit berubah oranye."
     }
   ]
