@@ -1,8 +1,8 @@
 {
-  "round": 224,
+  "round": 225,
   "year": 2048,
-  "month": 8,
-  "activeFactionsCount": 395,
+  "month": 9,
+  "activeFactionsCount": 394,
   "territoryOwner": [
     0,
     1,
@@ -370,7 +370,7 @@
     363,
     364,
     365,
-    366,
+    359,
     367,
     368,
     369,
@@ -4108,7 +4108,7 @@
       "name": "Kepulauan Meranti",
       "province": "Riau",
       "color": "#bc9b34",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -4178,10 +4178,10 @@
       "name": "Siak",
       "province": "Riau",
       "color": "#832f98",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 225,
+      "eliminatedBy": 359
     },
     {
       "id": 367,
@@ -5585,59 +5585,73 @@
     }
   ],
   "lastBattle": {
-    "round": 224,
-    "date": "Agustus 2048",
-    "monthNumber": 8,
+    "round": 225,
+    "date": "September 2048",
+    "monthNumber": 9,
     "yearNumber": 2048,
     "atkFaction": {
-      "id": 202,
-      "name": "Barito Selatan",
-      "province": "Kalimantan Tengah",
-      "color": "#a8a134",
-      "count": 1
+      "id": 359,
+      "name": "Kepulauan Meranti",
+      "province": "Riau",
+      "color": "#bc9b34",
+      "count": 2
     },
     "defFaction": {
-      "id": 191,
-      "name": "Barito Kuala",
-      "province": "Kalimantan Selatan",
-      "color": "#bc3458",
-      "count": 1
+      "id": 366,
+      "name": "Siak",
+      "province": "Riau",
+      "color": "#832f98",
+      "count": 0
     },
     "atkTerritory": {
-      "id": 202,
-      "name": "Barito Selatan",
-      "province": "Kalimantan Tengah",
+      "id": 359,
+      "name": "Kepulauan Meranti",
+      "province": "Riau",
       "cScreen": [
-        654.5,
-        430.9
+        291.6,
+        348
       ]
     },
     "defTerritory": {
-      "id": 191,
-      "name": "Barito Kuala",
-      "province": "Kalimantan Selatan",
+      "id": 366,
+      "name": "Siak",
+      "province": "Riau",
       "cScreen": [
-        644.2,
-        467.1
+        265.6,
+        352.7
       ]
     },
-    "success": false,
-    "eliminated": null,
-    "activeFactionsCount": 395,
+    "success": true,
+    "eliminated": {
+      "id": 366,
+      "name": "Siak",
+      "province": "Riau"
+    },
+    "activeFactionsCount": 394,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Pungli karcis masuk pulau wisata pantai pasir putih naik 5 kali lipat secara sepihak.",
-      "story": "Kapal penyerbu Barito Selatan terdampar di karang dangkal akibat nakhoda sibuk live TikTok, memudahkan penjaga pantai Barito Kuala mengusir mereka dengan mercon.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Pungli karcis masuk pulau wisata panta...] Barito Kuala sukses menghalau serbuan Barito Selatan!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Bupati murka jatah mobil dinas Maung Garuda Pindad tertukar dengan mobil pick-up sayur.",
+      "story": "Konvoi pick-up dan motor brong Kepulauan Meranti menerobos gerbang batas teritorial Siak saat subuh. Pasukan pertahanan Siak tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.\n\n💀 NASIB AKHIR:\nFaksi Siak resmi BUBAR! Seluruh warga Siak kini wajib ganti KTP, bayar retribusi ke dinasti Kepulauan Meranti, dan dilarang membanggakan kuliner asalnya.",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Siak Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Bupati murka jatah mobil dinas Maung G...] Kepulauan Meranti menjebol Siak! 💀 Siak RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 225,
+      "date": "September 2048",
+      "atk": "Kepulauan Meranti",
+      "def": "Siak",
+      "success": true,
+      "elim": "Siak",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Siak Runtuh & Lenyap dari Peta",
+      "casusBelli": "Bupati murka jatah mobil dinas Maung Garuda Pindad tertukar dengan mobil pick-up sayur."
+    },
     {
       "round": 224,
       "date": "Agustus 2048",
@@ -6127,16 +6141,6 @@
       "elim": "Sukoharjo",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Sukoharjo Runtuh & Lenyap dari Peta",
       "casusBelli": "Sengketa warisan dinasti politik dan kepemilikan akun Kaskus legendaris Fufufafa."
-    },
-    {
-      "round": 175,
-      "date": "Juli 2044",
-      "atk": "Karo",
-      "def": "Simalungun",
-      "success": true,
-      "elim": "Simalungun",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Simalungun Runtuh & Lenyap dari Peta",
-      "casusBelli": "Bupati murka jatah mobil dinas Maung Garuda Pindad tertukar dengan mobil pick-up sayur."
     }
   ]
 }
