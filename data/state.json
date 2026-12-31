@@ -1,7 +1,7 @@
 {
-  "round": 225,
+  "round": 226,
   "year": 2048,
-  "month": 9,
+  "month": 10,
   "activeFactionsCount": 394,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 225,
-    "date": "September 2048",
-    "monthNumber": 9,
+    "round": 226,
+    "date": "Oktober 2048",
+    "monthNumber": 10,
     "yearNumber": 2048,
     "atkFaction": {
-      "id": 359,
-      "name": "Kepulauan Meranti",
-      "province": "Riau",
-      "color": "#bc9b34",
-      "count": 2
+      "id": 398,
+      "name": "Banggai Kepulauan",
+      "province": "Sulawesi Tengah",
+      "color": "#b74938",
+      "count": 1
     },
     "defFaction": {
-      "id": 366,
-      "name": "Siak",
-      "province": "Riau",
-      "color": "#832f98",
-      "count": 0
+      "id": 399,
+      "name": "Banggai Laut",
+      "province": "Sulawesi Tengah",
+      "color": "#2b9c5b",
+      "count": 1
     },
     "atkTerritory": {
-      "id": 359,
-      "name": "Kepulauan Meranti",
-      "province": "Riau",
+      "id": 398,
+      "name": "Banggai Kepulauan",
+      "province": "Sulawesi Tengah",
       "cScreen": [
-        291.6,
-        348
+        896.1,
+        417.5
       ]
     },
     "defTerritory": {
-      "id": 366,
-      "name": "Siak",
-      "province": "Riau",
+      "id": 399,
+      "name": "Banggai Laut",
+      "province": "Sulawesi Tengah",
       "cScreen": [
-        265.6,
-        352.7
+        904.1,
+        429.1
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 366,
-      "name": "Siak",
-      "province": "Riau"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 394,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Bupati murka jatah mobil dinas Maung Garuda Pindad tertukar dengan mobil pick-up sayur.",
-      "story": "Konvoi pick-up dan motor brong Kepulauan Meranti menerobos gerbang batas teritorial Siak saat subuh. Pasukan pertahanan Siak tertidur pulas akibat begadang nonton bola, sehingga kantor pemda berhasil diduduki tanpa perlawanan berarti.\n\n💀 NASIB AKHIR:\nFaksi Siak resmi BUBAR! Seluruh warga Siak kini wajib ganti KTP, bayar retribusi ke dinasti Kepulauan Meranti, dan dilarang membanggakan kuliner asalnya.",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Siak Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Bupati murka jatah mobil dinas Maung G...] Kepulauan Meranti menjebol Siak! 💀 Siak RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Kabel fiber optic WiFi perbatasan putus tersangkut truk kontainer ODOL (Over Dimension Over Load).",
+      "story": "Serangan Banggai Kepulauan terpaksa ditarik mundur setelah seluruh kompi terkena diare massal akibat jajan cilok berformalin di pos batas.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Kabel fiber optic WiFi perbatasan putu...] Banggai Laut sukses menghalau serbuan Banggai Kepulauan!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 226,
+      "date": "Oktober 2048",
+      "atk": "Banggai Kepulauan",
+      "def": "Banggai Laut",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Kabel fiber optic WiFi perbatasan putus tersangkut truk kontainer ODOL (Over Dimension Over Load)."
+    },
     {
       "round": 225,
       "date": "September 2048",
@@ -6131,16 +6137,6 @@
       "elim": "Kota Jayapura",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Jayapura Runtuh & Lenyap dari Peta",
       "casusBelli": "Dinas PUPR kota sebelah salah pasang plang batas wilayah sejauh 5 kilometer ke arah sawah warga."
-    },
-    {
-      "round": 176,
-      "date": "Agustus 2044",
-      "atk": "Kota Surakarta",
-      "def": "Sukoharjo",
-      "success": true,
-      "elim": "Sukoharjo",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Sukoharjo Runtuh & Lenyap dari Peta",
-      "casusBelli": "Sengketa warisan dinasti politik dan kepemilikan akun Kaskus legendaris Fufufafa."
     }
   ]
 }
