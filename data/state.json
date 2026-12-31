@@ -1,7 +1,7 @@
 {
-  "round": 226,
+  "round": 227,
   "year": 2048,
-  "month": 10,
+  "month": 11,
   "activeFactionsCount": 394,
   "territoryOwner": [
     0,
@@ -5585,40 +5585,40 @@
     }
   ],
   "lastBattle": {
-    "round": 226,
-    "date": "Oktober 2048",
-    "monthNumber": 10,
+    "round": 227,
+    "date": "November 2048",
+    "monthNumber": 11,
     "yearNumber": 2048,
     "atkFaction": {
-      "id": 398,
-      "name": "Banggai Kepulauan",
-      "province": "Sulawesi Tengah",
-      "color": "#b74938",
+      "id": 485,
+      "name": "Kota Padang Sidempuan",
+      "province": "Sumatera Utara",
+      "color": "#75b33d",
       "count": 1
     },
     "defFaction": {
-      "id": 399,
-      "name": "Banggai Laut",
-      "province": "Sulawesi Tengah",
-      "color": "#2b9c5b",
+      "id": 503,
+      "name": "Tapanuli Selatan",
+      "province": "Sumatera Utara",
+      "color": "#bc9d34",
       "count": 1
     },
     "atkTerritory": {
-      "id": 398,
-      "name": "Banggai Kepulauan",
-      "province": "Sulawesi Tengah",
+      "id": 485,
+      "name": "Kota Padang Sidempuan",
+      "province": "Sumatera Utara",
       "cScreen": [
-        896.1,
-        417.5
+        191.6,
+        336.6
       ]
     },
     "defTerritory": {
-      "id": 399,
-      "name": "Banggai Laut",
-      "province": "Sulawesi Tengah",
+      "id": 503,
+      "name": "Tapanuli Selatan",
+      "province": "Sumatera Utara",
       "cScreen": [
-        904.1,
-        429.1
+        190.9,
+        333
       ]
     },
     "success": false,
@@ -5627,10 +5627,10 @@
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Kabel fiber optic WiFi perbatasan putus tersangkut truk kontainer ODOL (Over Dimension Over Load).",
-      "story": "Serangan Banggai Kepulauan terpaksa ditarik mundur setelah seluruh kompi terkena diare massal akibat jajan cilok berformalin di pos batas.",
+      "casusBelli": "Sengketa pembagian setoran makelar kasus perizinan tambang pasir yang macet di meja panitera.",
+      "story": "Operasi invasi Kota Padang Sidempuan macet total karena harga bensin impor melambung tinggi akibat kurs Rupiah jebol, membuat konvoi mogok massal di SPBU.",
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Kabel fiber optic WiFi perbatasan putu...] Banggai Laut sukses menghalau serbuan Banggai Kepulauan!",
+      "bannerText": "🛡️ [PEMICU: Sengketa pembagian setoran makelar kas...] Tapanuli Selatan sukses menghalau serbuan Kota Padang Sidempuan!",
       "impact": "Kerugian Logistik Penyerbu",
       "atmosphere": "Garnisun Sukses Bertahan"
     }
@@ -5638,6 +5638,16 @@
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 227,
+      "date": "November 2048",
+      "atk": "Kota Padang Sidempuan",
+      "def": "Tapanuli Selatan",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Sengketa pembagian setoran makelar kasus perizinan tambang pasir yang macet di meja panitera."
+    },
     {
       "round": 226,
       "date": "Oktober 2048",
@@ -6127,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
       "casusBelli": "Komandan pos perbatasan kalah judi online (judol) lalu mengerahkan anak buahnya merampas kas kota tetangga."
-    },
-    {
-      "round": 177,
-      "date": "September 2044",
-      "atk": "Keerom",
-      "def": "Kota Jayapura",
-      "success": true,
-      "elim": "Kota Jayapura",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Kota Jayapura Runtuh & Lenyap dari Peta",
-      "casusBelli": "Dinas PUPR kota sebelah salah pasang plang batas wilayah sejauh 5 kilometer ke arah sawah warga."
     }
   ]
 }
