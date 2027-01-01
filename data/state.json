@@ -1,7 +1,7 @@
 {
-  "round": 228,
-  "year": 2048,
-  "month": 12,
+  "round": 229,
+  "year": 2049,
+  "month": 1,
   "activeFactionsCount": 393,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 228,
-    "date": "Desember 2048",
-    "monthNumber": 12,
-    "yearNumber": 2048,
+    "round": 229,
+    "date": "Januari 2049",
+    "monthNumber": 1,
+    "yearNumber": 2049,
     "atkFaction": {
-      "id": 11,
-      "name": "Bener Meriah",
-      "province": "Aceh",
-      "color": "#a0bc34",
-      "count": 3
+      "id": 335,
+      "name": "Jayawijaya",
+      "province": "Papua Pegunungan",
+      "color": "#bc3455",
+      "count": 1
     },
     "defFaction": {
-      "id": 12,
-      "name": "Bireuen",
-      "province": "Aceh",
-      "color": "#376390",
-      "count": 0
+      "id": 336,
+      "name": "Lanny Jaya",
+      "province": "Papua Pegunungan",
+      "color": "#37903b",
+      "count": 1
     },
     "atkTerritory": {
-      "id": 11,
-      "name": "Bener Meriah",
-      "province": "Aceh",
+      "id": 335,
+      "name": "Jayawijaya",
+      "province": "Papua Pegunungan",
       "cScreen": [
-        123.5,
-        236.1
+        1358.8,
+        498.3
       ]
     },
     "defTerritory": {
-      "id": 12,
-      "name": "Bireuen",
-      "province": "Aceh",
+      "id": 336,
+      "name": "Lanny Jaya",
+      "province": "Papua Pegunungan",
       "cScreen": [
-        112.1,
-        227.2
+        1344.2,
+        494.3
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 12,
-      "name": "Bireuen",
-      "province": "Aceh"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 393,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Debt collector pinjol salah sita motor dinas milik komandan satpol PP perbatasan.",
-      "story": "Laskar Bener Meriah memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Bireuen. Tanpa stok sambal dan amunisi cadangan, garnisun Bireuen lumpuh total dan menyatakan menyerah sukarela.\n\n💀 NASIB AKHIR:\nBupati Bireuen dijemput helikopter KPK saat sarapan roti seharga 400 ribu; kantor dinas dilelang dan faksi Bireuen resmi BUBAR!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Bireuen Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Debt collector pinjol salah sita motor...] Bener Meriah menjebol Bireuen! 💀 Bireuen RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Bupati merasa tidak dihargai karena fotonya di baliho selamat datang perbatasan dipasang miring.",
+      "story": "Pasukan penyerbu Jayawijaya kehilangan semangat tempur dan mogok setelah tahu dana pensiun tentara ludes nyangkut di saham gorengan ARB 7 hari berturut-turut.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Bupati merasa tidak dihargai karena fo...] Lanny Jaya sukses menghalau serbuan Jayawijaya!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 229,
+      "date": "Januari 2049",
+      "atk": "Jayawijaya",
+      "def": "Lanny Jaya",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Bupati merasa tidak dihargai karena fotonya di baliho selamat datang perbatasan dipasang miring."
+    },
     {
       "round": 228,
       "date": "Desember 2048",
@@ -6131,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Preman simpang menolak bayar uang koordinasi ke pos perbatasan, memicu perang terbuka antar-lorong."
-    },
-    {
-      "round": 179,
-      "date": "November 2044",
-      "atk": "Kota Administrasi Jakarta Timur",
-      "def": "Kota Administrasi Jakarta Selatan",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Kepanikan di kawasan SCBD setelah IHSG anjlok bebas dan aturan bursa FCA bikin investor ritel demo di depan gedung BEI."
     }
   ]
 }
