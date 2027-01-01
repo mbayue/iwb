@@ -1,7 +1,7 @@
 {
-  "round": 231,
+  "round": 232,
   "year": 2049,
-  "month": 3,
+  "month": 4,
   "activeFactionsCount": 391,
   "territoryOwner": [
     0,
@@ -5585,63 +5585,69 @@
     }
   ],
   "lastBattle": {
-    "round": 231,
-    "date": "Maret 2049",
-    "monthNumber": 3,
+    "round": 232,
+    "date": "April 2049",
+    "monthNumber": 4,
     "yearNumber": 2049,
     "atkFaction": {
-      "id": 410,
-      "name": "Bombana",
-      "province": "Sulawesi Tenggara",
-      "color": "#3867b7",
+      "id": 165,
+      "name": "Pasuruan",
+      "province": "Jawa Timur",
+      "color": "#944133",
       "count": 2
     },
     "defFaction": {
-      "id": 420,
-      "name": "Konawe Selatan",
-      "province": "Sulawesi Tenggara",
-      "color": "#379068",
-      "count": 0
+      "id": 167,
+      "name": "Probolinggo",
+      "province": "Jawa Timur",
+      "color": "#9734bc",
+      "count": 1
     },
     "atkTerritory": {
-      "id": 410,
-      "name": "Bombana",
-      "province": "Sulawesi Tenggara",
+      "id": 165,
+      "name": "Pasuruan",
+      "province": "Jawa Timur",
       "cScreen": [
-        857.5,
-        520.6
+        591.2,
+        604.7
       ]
     },
     "defTerritory": {
-      "id": 420,
-      "name": "Konawe Selatan",
-      "province": "Sulawesi Tenggara",
+      "id": 167,
+      "name": "Probolinggo",
+      "province": "Jawa Timur",
       "cScreen": [
-        875.5,
-        503.3
+        604.3,
+        609.5
       ]
     },
-    "success": true,
-    "eliminated": {
-      "id": 420,
-      "name": "Konawe Selatan",
-      "province": "Sulawesi Tenggara"
-    },
+    "success": false,
+    "eliminated": null,
     "activeFactionsCount": 391,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Skandal suap vonis bebas 3 hakim perbatasan terbongkar; kardus isi uang miliaran disita berujung perang terbuka antar-daerah.",
-      "story": "Pasukan elit Bombana melancarkan infiltrasi senyap lewat jalur tikus sambil membunyikan sound horeg. Pertahanan Konawe Selatan kocar-kacir setelah kaca pos penjagaan retak bergetar dan garnisun lokal memilih nobar ketimbang bertempur.\n\n💀 NASIB AKHIR:\nSeluruh kantor dinas Konawe Selatan terkepung kabut asap karhutla level berbahaya; aparatur pemda mengungsi permanen menyerahkan kekuasaan kota ke Bombana!",
-      "shortOutcome": "JATUH & DIANEKSASI | 💀 Konawe Selatan Runtuh & Lenyap dari Peta",
-      "bannerText": "⚔️ [PEMICU: Skandal suap vonis bebas 3 hakim perba...] Bombana menjebol Konawe Selatan! 💀 Konawe Selatan RUNTUH!",
-      "impact": "Kekalahan Total (Bupati Kabur)",
-      "atmosphere": "Dikuasai Penuh"
+      "casusBelli": "Komandan pos perbatasan kalah judi online (judol) lalu mengerahkan anak buahnya merampas kas kota tetangga.",
+      "story": "Rencana serbuan Pasuruan bocor duluan ke garnisun Probolinggo gara-gara pejabat intelijen Pasuruan menjual dokumen taktik seharga kardus suap makelar kasus.",
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "bannerText": "🛡️ [PEMICU: Komandan pos perbatasan kalah judi onl...] Probolinggo sukses menghalau serbuan Pasuruan!",
+      "impact": "Kerugian Logistik Penyerbu",
+      "atmosphere": "Garnisun Sukses Bertahan"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 232,
+      "date": "April 2049",
+      "atk": "Pasuruan",
+      "def": "Probolinggo",
+      "success": false,
+      "elim": null,
+      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
+      "casusBelli": "Komandan pos perbatasan kalah judi online (judol) lalu mengerahkan anak buahnya merampas kas kota tetangga."
+    },
     {
       "round": 231,
       "date": "Maret 2049",
@@ -6131,16 +6137,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Magelang melancarkan invasi setelah para menteri kabinet selesai digembleng baris-berbaris di Akmil."
-    },
-    {
-      "round": 182,
-      "date": "Februari 2045",
-      "atk": "Way Kanan",
-      "def": "Ogan Komering Ulu Selatan",
-      "success": true,
-      "elim": null,
-      "shortOutcome": "JATUH & DIANEKSASI (Pos batas & pemda diduduki)",
-      "casusBelli": "Warga murka kabut asap pekat karhutla dari kebun sawit perbatasan membuat langit berubah oranye gelap gulita."
     }
   ]
 }
