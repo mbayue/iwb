@@ -1,8 +1,8 @@
 {
-  "round": 229,
+  "round": 230,
   "year": 2049,
-  "month": 1,
-  "activeFactionsCount": 393,
+  "month": 2,
+  "activeFactionsCount": 392,
   "territoryOwner": [
     0,
     1,
@@ -456,7 +456,7 @@
     449,
     450,
     446,
-    452,
+    453,
     453,
     454,
     450,
@@ -5038,17 +5038,17 @@
       "name": "Pasaman",
       "province": "Sumatera Barat",
       "color": "#424eae",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 230,
+      "eliminatedBy": 453
     },
     {
       "id": 453,
       "name": "Pasaman Barat",
       "province": "Sumatera Barat",
       "color": "#944533",
-      "territoryCount": 2,
+      "territoryCount": 3,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,59 +5585,73 @@
     }
   ],
   "lastBattle": {
-    "round": 229,
-    "date": "Januari 2049",
-    "monthNumber": 1,
+    "round": 230,
+    "date": "Februari 2049",
+    "monthNumber": 2,
     "yearNumber": 2049,
     "atkFaction": {
-      "id": 335,
-      "name": "Jayawijaya",
-      "province": "Papua Pegunungan",
-      "color": "#bc3455",
-      "count": 1
+      "id": 453,
+      "name": "Pasaman Barat",
+      "province": "Sumatera Barat",
+      "color": "#944533",
+      "count": 3
     },
     "defFaction": {
-      "id": 336,
-      "name": "Lanny Jaya",
-      "province": "Papua Pegunungan",
-      "color": "#37903b",
-      "count": 1
+      "id": 452,
+      "name": "Pasaman",
+      "province": "Sumatera Barat",
+      "color": "#424eae",
+      "count": 0
     },
     "atkTerritory": {
-      "id": 335,
-      "name": "Jayawijaya",
-      "province": "Papua Pegunungan",
+      "id": 453,
+      "name": "Pasaman Barat",
+      "province": "Sumatera Barat",
       "cScreen": [
-        1358.8,
-        498.3
+        203,
+        370
       ]
     },
     "defTerritory": {
-      "id": 336,
-      "name": "Lanny Jaya",
-      "province": "Papua Pegunungan",
+      "id": 452,
+      "name": "Pasaman",
+      "province": "Sumatera Barat",
       "cScreen": [
-        1344.2,
-        494.3
+        214,
+        365.4
       ]
     },
-    "success": false,
-    "eliminated": null,
-    "activeFactionsCount": 393,
+    "success": true,
+    "eliminated": {
+      "id": 452,
+      "name": "Pasaman",
+      "province": "Sumatera Barat"
+    },
+    "activeFactionsCount": 392,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Bupati merasa tidak dihargai karena fotonya di baliho selamat datang perbatasan dipasang miring.",
-      "story": "Pasukan penyerbu Jayawijaya kehilangan semangat tempur dan mogok setelah tahu dana pensiun tentara ludes nyangkut di saham gorengan ARB 7 hari berturut-turut.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Bupati merasa tidak dihargai karena fo...] Lanny Jaya sukses menghalau serbuan Jayawijaya!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Sengketa jatah impor gula dan kuota beras Bulog yang malah ditimbun di gudang pupuk bupati.",
+      "story": "Laskar Pasaman Barat memblokade pasar induk dan menyita seluruh pasokan cabai rawit ke Pasaman. Tanpa stok sambal dan amunisi cadangan, garnisun Pasaman lumpuh total dan menyatakan menyerah sukarela.\n\n💀 NASIB AKHIR:\nBupati Pasaman diciduk tim Kejaksaan Agung bersama sitaan brankas uang tunai 1 triliun dan 51 kg emas batangan di balik kasur! Faksi Pasaman resmi BUBAR dan disita negara!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Pasaman Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Sengketa jatah impor gula dan kuota be...] Pasaman Barat menjebol Pasaman! 💀 Pasaman RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 230,
+      "date": "Februari 2049",
+      "atk": "Pasaman Barat",
+      "def": "Pasaman",
+      "success": true,
+      "elim": "Pasaman",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Pasaman Runtuh & Lenyap dari Peta",
+      "casusBelli": "Sengketa jatah impor gula dan kuota beras Bulog yang malah ditimbun di gudang pupuk bupati."
+    },
     {
       "round": 229,
       "date": "Januari 2049",
@@ -6127,16 +6141,6 @@
       "elim": null,
       "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
       "casusBelli": "Konflik ormas razia lisensi Rumah Makan Padang yang juru masaknya ternyata bukan orang Minang asli."
-    },
-    {
-      "round": 180,
-      "date": "Desember 2044",
-      "atk": "Karo",
-      "def": "Deli Serdang",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Preman simpang menolak bayar uang koordinasi ke pos perbatasan, memicu perang terbuka antar-lorong."
     }
   ]
 }
