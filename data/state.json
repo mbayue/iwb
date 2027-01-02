@@ -1,8 +1,8 @@
 {
-  "round": 232,
+  "round": 233,
   "year": 2049,
-  "month": 4,
-  "activeFactionsCount": 391,
+  "month": 5,
+  "activeFactionsCount": 390,
   "territoryOwner": [
     0,
     1,
@@ -380,7 +380,7 @@
     373,
     374,
     375,
-    376,
+    380,
     377,
     378,
     373,
@@ -4278,10 +4278,10 @@
       "name": "Bulukumba",
       "province": "Sulawesi Selatan",
       "color": "#3c589f",
-      "territoryCount": 1,
-      "eliminated": false,
-      "eliminatedInRound": null,
-      "eliminatedBy": null
+      "territoryCount": 0,
+      "eliminated": true,
+      "eliminatedInRound": 233,
+      "eliminatedBy": 380
     },
     {
       "id": 377,
@@ -4318,7 +4318,7 @@
       "name": "Kepulauan Selayar",
       "province": "Sulawesi Selatan",
       "color": "#aea142",
-      "territoryCount": 1,
+      "territoryCount": 2,
       "eliminated": false,
       "eliminatedInRound": null,
       "eliminatedBy": null
@@ -5585,59 +5585,73 @@
     }
   ],
   "lastBattle": {
-    "round": 232,
-    "date": "April 2049",
-    "monthNumber": 4,
+    "round": 233,
+    "date": "Mei 2049",
+    "monthNumber": 5,
     "yearNumber": 2049,
     "atkFaction": {
-      "id": 165,
-      "name": "Pasuruan",
-      "province": "Jawa Timur",
-      "color": "#944133",
+      "id": 380,
+      "name": "Kepulauan Selayar",
+      "province": "Sulawesi Selatan",
+      "color": "#aea142",
       "count": 2
     },
     "defFaction": {
-      "id": 167,
-      "name": "Probolinggo",
-      "province": "Jawa Timur",
-      "color": "#9734bc",
-      "count": 1
+      "id": 376,
+      "name": "Bulukumba",
+      "province": "Sulawesi Selatan",
+      "color": "#3c589f",
+      "count": 0
     },
     "atkTerritory": {
-      "id": 165,
-      "name": "Pasuruan",
-      "province": "Jawa Timur",
+      "id": 380,
+      "name": "Kepulauan Selayar",
+      "province": "Sulawesi Selatan",
       "cScreen": [
-        591.2,
-        604.7
+        828.2,
+        578.7
       ]
     },
     "defTerritory": {
-      "id": 167,
-      "name": "Probolinggo",
-      "province": "Jawa Timur",
+      "id": 376,
+      "name": "Bulukumba",
+      "province": "Sulawesi Selatan",
       "cScreen": [
-        604.3,
-        609.5
+        808.8,
+        537.9
       ]
     },
-    "success": false,
-    "eliminated": null,
-    "activeFactionsCount": 391,
+    "success": true,
+    "eliminated": {
+      "id": 376,
+      "name": "Bulukumba",
+      "province": "Sulawesi Selatan"
+    },
+    "activeFactionsCount": 390,
     "gameOver": false,
     "winner": null,
     "warReport": {
-      "casusBelli": "Komandan pos perbatasan kalah judi online (judol) lalu mengerahkan anak buahnya merampas kas kota tetangga.",
-      "story": "Rencana serbuan Pasuruan bocor duluan ke garnisun Probolinggo gara-gara pejabat intelijen Pasuruan menjual dokumen taktik seharga kardus suap makelar kasus.",
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "bannerText": "🛡️ [PEMICU: Komandan pos perbatasan kalah judi onl...] Probolinggo sukses menghalau serbuan Pasuruan!",
-      "impact": "Kerugian Logistik Penyerbu",
-      "atmosphere": "Garnisun Sukses Bertahan"
+      "casusBelli": "Kapal nelayan dituduh melanggar batas zona tangkap cumi-cumi dan kepiting bakau tanpa izin.",
+      "story": "Pasukan marinir Kepulauan Selayar menerobos selat di tengah kabut fajar. Dengan bantuan nelayan lokal yang diberi sembako gratis, seluruh pangkalan pantai Bulukumba berhasil diamankan.\n\n💀 NASIB AKHIR:\nBupati dan seluruh pejabat Bulukumba resmi kabur ke luar negeri dengan modus dinas studi banding. Kantor Pemda Bulukumba resmi disita dan diubah jadi gerai Mie Gacoan cabang Kepulauan Selayar!",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Bulukumba Runtuh & Lenyap dari Peta",
+      "bannerText": "⚔️ [PEMICU: Kapal nelayan dituduh melanggar batas ...] Kepulauan Selayar menjebol Bulukumba! 💀 Bulukumba RUNTUH!",
+      "impact": "Kekalahan Total (Bupati Kabur)",
+      "atmosphere": "Dikuasai Penuh"
     }
   },
   "gameOver": false,
   "winner": null,
   "history": [
+    {
+      "round": 233,
+      "date": "Mei 2049",
+      "atk": "Kepulauan Selayar",
+      "def": "Bulukumba",
+      "success": true,
+      "elim": "Bulukumba",
+      "shortOutcome": "JATUH & DIANEKSASI | 💀 Bulukumba Runtuh & Lenyap dari Peta",
+      "casusBelli": "Kapal nelayan dituduh melanggar batas zona tangkap cumi-cumi dan kepiting bakau tanpa izin."
+    },
     {
       "round": 232,
       "date": "April 2049",
@@ -6127,16 +6141,6 @@
       "elim": "Aceh Timur",
       "shortOutcome": "JATUH & DIANEKSASI | 💀 Aceh Timur Runtuh & Lenyap dari Peta",
       "casusBelli": "Kurs Rupiah anjlok melemah tembus 17.000 per Dolar AS, bupati panik anggaran tekor lalu nekat merampas kas valas kota sebelah."
-    },
-    {
-      "round": 183,
-      "date": "Maret 2045",
-      "atk": "Magelang",
-      "def": "Purworejo",
-      "success": false,
-      "elim": null,
-      "shortOutcome": "SERANGAN GAGAL (Dipukul mundur / terjebak jalan rusak)",
-      "casusBelli": "Magelang melancarkan invasi setelah para menteri kabinet selesai digembleng baris-berbaris di Akmil."
     }
   ]
 }
